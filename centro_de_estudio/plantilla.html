@@ -1,4 +1,5 @@
 <title>Centro de estudio</title>
+<meta name="claude:search" content="Centro de estudio de Derecho con cuatro materias: temas explicados en palabras sencillas, glosario, mapas y cuadros comparativos, resúmenes de clase, tarjetas de repaso, simulacros de examen, lista de tareas con casillas y apuntes propios. Funciona como un cuaderno de estudio o una guía de repaso universitaria, con cuentas regresivas a las evaluaciones.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Mono:wght@400;500&family=Literata:opsz,wght@7..72,400..700&display=swap">
@@ -487,12 +488,12 @@ mark { background: color-mix(in srgb, var(--warn) 35%, transparent); color: inhe
   function vistaInicio() {
     var now = new Date(), evs = D.materias.map(function (m) { return { m: m, i: dt(m.evaluacion.inicio), f: dt(m.evaluacion.fin) }; }).sort(function (a, b) { return a.i - b.i; });
     var prox = evs.filter(function (e) { return e.f > now; })[0];
-    var h = '<div class="vh"><div><div class="kicker">' + esc(diaEc(now)) + '</div><h1>Centro de estudio</h1><p>Unidad 1 en la recta final. Todo tu material, tus tareas y tus apuntes en un solo lugar.</p></div></div>';
-    h += '<section class="sec" style="margin-top:0"><h2>Evaluaciones de la unidad 1</h2><div class="evs">';
+    var h = '<div class="vh"><div><div class="kicker">' + esc(diaEc(now)) + '</div><h1>Centro de estudio</h1><p>Unidad 2: entregas hasta el 13 de diciembre y exámenes del 14 en adelante. Todo tu material, tus tareas y tus apuntes en un solo lugar.</p></div></div>';
+    h += '<section class="sec" style="margin-top:0"><h2>Evaluaciones de la unidad 2</h2><div class="evs">';
     evs.forEach(function (e) {
       var ms = e.i - now, fin = e.f <= now, enCurso = e.i <= now && e.f > now;
       var txt = fin ? "Terminada" : (enCurso ? "En curso" : "en " + faltan(ms));
-      h += '<button class="ev mt' + (prox && prox.m.id === e.m.id ? " next" : "") + (fin ? " done" : "") + '" style="' + mstyle(e.m.id) + '" data-a="mat" data-m="' + e.m.id + '">' + (prox && prox.m.id === e.m.id && !fin ? '<span class="tag">Sigue</span>' : "") + "<b>" + esc(e.m.corto) + '</b><span class="cuando">' + esc(diaEc(e.i)) + " · " + horaEc(e.i) + " a " + horaEc(e.f) + '</span><span class="falta" data-cd="' + e.m.id + '">' + txt + "</span></button>";
+      h += '<button class="ev mt' + (prox && prox.m.id === e.m.id ? " next" : "") + (fin ? " done" : "") + '" style="' + mstyle(e.m.id) + '" data-a="mat" data-m="' + e.m.id + '">' + (prox && prox.m.id === e.m.id && !fin ? '<span class="tag">Sigue</span>' : "") + "<b>" + esc(e.m.corto) + '</b><span class="cuando">' + (e.m.evaluacion.nota ? esc(e.m.evaluacion.nota) : esc(diaEc(e.i)) + " · " + horaEc(e.i) + " a " + horaEc(e.f)) + '</span><span class="falta" data-cd="' + e.m.id + '">' + txt + "</span></button>";
     });
     h += "</div></section>";
     var pend = tareas().filter(function (t) { return !t.hecho; }), hoy = hoyStr();
@@ -549,7 +550,7 @@ mark { background: color-mix(in srgb, var(--warn) 35%, transparent); color: inhe
   function vistaMateria() {
     var m = MAT[nav.mat]; if (!m) return vistaMaterias();
     var ev = dt(m.evaluacion.inicio), evf = dt(m.evaluacion.fin);
-    var h = '<div class="mt" style="' + mstyle(m.id) + '"><div class="mh"><div><div class="kicker" style="color:inherit;opacity:.85">' + esc(m.docente) + "</div><h1>" + esc(m.nombre) + "</h1></div><div class=\"ex\">Evaluación<br>" + esc(diaEc(ev)) + "<br>" + horaEc(ev) + " a " + horaEc(evf) + "</div></div>";
+    var h = '<div class="mt" style="' + mstyle(m.id) + '"><div class="mh"><div><div class="kicker" style="color:inherit;opacity:.85">' + esc(m.docente) + "</div><h1>" + esc(m.nombre) + "</h1></div><div class=\"ex\">Evaluación<br>" + (m.evaluacion.nota ? esc(diaEc(ev)) + "<br>" + esc(m.evaluacion.nota) : esc(diaEc(ev)) + "<br>" + horaEc(ev) + " a " + horaEc(evf)) + "</div></div>";
     h += '<div class="tabs" role="tablist">' + TABS.map(function (t) { return '<button class="tab" role="tab" data-a="tab" data-t="' + t[0] + '" aria-selected="' + (nav.tab === t[0]) + '">' + t[1] + "</button>"; }).join("") + "</div>";
     h += "<div>" + ({ mapas: tabMapas, temas: tabTemas, glosario: tabGlosario, clases: tabClases, tarjetas: tabTarjetas, repaso: tabRepaso, simulacro: tabSimulacro, tareas: tabTareas, guia: tabGuia, notas: tabNotas }[nav.tab] || tabMapas)(m) + "</div></div>";
     return h;

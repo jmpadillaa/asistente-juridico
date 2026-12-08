@@ -5,6 +5,7 @@
 ## 1. Reglas que ya están acordadas
 
 - Todo en español. **Desde la unidad 2:** foros, APE y AA en **Word** (`.docx`), en dos ejemplares con redacción distinta (A y B) para que el estudiante elija; el PDF se saca desde Word cuando se pide (carpeta `PDF/`). En la unidad 1 los APE y AA se hicieron en PDF desde HTML y los foros como texto para pegar; queda como alternativa.
+- Todo entregable en archivo lleva la carátula de la sección 9.
 - El estudiante revisa y aprueba antes de pasar a lo siguiente. Un entregable no se da por cerrado hasta que lo dice.
 - Estilo: sin "crucial", "fundamental", "clave", sin "en conclusión", pocos guiones largos y pocas negritas, sin emojis decorativos. Escribir como escribiría el estudiante: directo, sin cadencia uniforme.
 - **Cuando la norma y la diapositiva difieren, gana el texto de la norma.** Pasó en Procesal (arts. 166 y 168 del COGEP): se responde con la norma, se avisa y se anota la contradicción en `conocimiento/`.
@@ -89,3 +90,19 @@ Las fechas son las de cada guía (unidad 2: 9 de noviembre al 13 de diciembre, e
 | Medicina Legal | Ver `salida/analisis_guias/medicina_legal_analisis_guia.md` (medicina forense materno infantil y sexológica) | Idem |
 
 Orden recomendado por unidad: primero lo que vale más y vence antes (APE 2,50), luego los foros, luego AA; reservar tiempo para consultar normas y para la citación APA 7.
+
+## 9. Carátula (obligatoria en todo entregable que se sube como archivo)
+
+Modelo: la portada de la plantilla LaTeX del estudiante (`Documentos\Universidad\Derecho\latex\Secciones\portada.tex`, fondo `Imagenes/portada.png`), usada en todos los PDF de la unidad 1 (`salida/material_estudio/<Materia>/Entregables/`). Hoja propia, sin número de página, centrada, en este orden:
+
+1. Fondo `portada.png` (logo UNL arriba, sello de agua, esquinas decorativas y pie «Educamos para Transformar»), dentro de márgenes de 1 pulgada.
+2. **Universidad Nacional de Loja** (grande, negrita).
+3. **Unidad de Educación a Distancia y en Línea** (negrita).
+4. **Carrera de Derecho** (negrita).
+5. Tema del trabajo (texto normal).
+6. A la derecha, un **recuadro** con la actividad: «Unidad N - Aprendizaje en contacto con el docente (ACD)», «Unidad N - Aprendizaje autónomo (AA)» o «Aprendizaje práctico experimental (APE)».
+7. **AUTOR:** Jhonny Padilla (en trabajos de grupo, **AUTORES:** con cada nombre en su línea).
+8. **DOCENTE:** nombre y título como en el horario (p. ej., «Abg. Claudia Patiño Izquierdo, Mgt.»). En Penal, usar «Mgtr. Wilson Rafael Rodas Mogrovejo»: en la unidad 1 salió de dos formas distintas.
+9. **Loja - Ecuador** y la fecha de entrega, en negrita, al pie.
+
+No lleva facultad, materia ni paralelo. Las actividades que se pegan como texto en el EVA (foros, ACP) no llevan carátula; ahí va un encabezado corto con nombre, materia, ciclo, paralelo y actividad.

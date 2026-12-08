@@ -162,7 +162,7 @@ def main():
             "unidades": unidades,
             "normas": normas,
             "resumenes": construir_resumenes(m["resumenes"]),
-            "tarjetas": construir_tarjetas(m["flashcards"]),
+            "tarjetas": [c for f in ([m["flashcards"]] if isinstance(m["flashcards"], str) else m["flashcards"]) for c in construir_tarjetas(f)],
             "simulacro": leer(m["simulacro"]),
             "repaso": leer(m["repaso"]),
             "guia": leer(m["guia"]),

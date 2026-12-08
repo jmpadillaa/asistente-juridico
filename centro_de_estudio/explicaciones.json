@@ -1,170 +1,587 @@
 {
-  "civil:clasificacion_de_los_bienes": {
-    "corto": "El Código Civil ordena todo lo que se puede tener en grupos: lo que se toca y lo que no, lo que se mueve y lo que no. Según el grupo cambian las reglas para comprarlo, regalarlo o darlo en garantía.",
-    "texto": [
-      "Piensa en una casa llena de cosas. El terreno y las paredes no se pueden llevar a otro lugar: son inmuebles. La laptop, la cama y el perro sí se pueden llevar: son muebles. Hasta ahí es fácil.",
-      "Lo difícil son los casos intermedios, y ahí se concentra el examen. La ley a veces trata como inmueble algo que físicamente se puede mover (el tractor de una finca, el espejo embutido en la pared) y como mueble algo que físicamente está pegado a la tierra (las naranjas aún en el árbol, cuando se venden antes de cosecharlas). Se mira para qué sirve la cosa y qué decidió su dueño, no solo si pesa o se mueve.",
-      "¿Por qué importa? Porque un mueble se transfiere entregándolo y un inmueble exige escritura pública e inscripción. Porque el mueble se da en prenda y el inmueble en hipoteca. Y porque la prescripción tarda menos en los muebles. Clasificar mal una cosa puede dejar sin valor un contrato."
-    ],
-    "ejemplo": "Compras una finca «con todo». Entran el terreno y la casa (inmuebles), el tractor y las vacas que el dueño usaba para trabajarla (muebles que la ley trata como inmuebles por destino) y un espejo embutido en la pared. No entran el cuadro colgado de un clavo ni un tractor que alguien alquiló por una semana.",
-    "ojo": "El destino exige tres cosas a la vez: servir a la finca, de forma permanente y puesto por el dueño. Si falta una, sigue siendo mueble. Y sacar algo un rato para repararlo (separación momentánea) no le quita la calidad de inmueble.",
-    "terminos": ["mueble","inmueble","inmueble-adherencia","inmueble-destino","mueble-anticipacion","separacion-momentanea","fungible","hipoteca","prenda","escritura-publica","registro-propiedad","prescripcion"]
-  },
-  "civil:cosas_incorporales_derechos_reales_y_personales": {
-    "corto": "Además de las cosas que se tocan, la ley protege derechos. Hay dos clases: los que tienes sobre una cosa y los que tienes frente a una persona.",
-    "texto": [
-      "Un derecho real es un poder directo sobre una cosa. Si eres dueño de una casa, nadie puede entrar sin tu permiso y puedes reclamarle a cualquiera que lo haga. No depende de una persona concreta.",
-      "Un derecho personal, o crédito, es la facultad de exigir algo a una persona que se obligó contigo. Si le prestaste dinero a Juan, solo se lo puedes cobrar a Juan. No puedes ir contra su vecino.",
-      "De cada derecho nace su demanda: la acción real o la acción personal. Y los derechos también se cuentan como muebles o inmuebles según la cosa sobre la que se ejercen: el usufructo de una casa es inmueble y el crédito en dinero es mueble."
-    ],
-    "ejemplo": "Caso de la casa de María. Rosa tiene el usufructo de la casa: es un derecho real, y lo puede defender frente a cualquiera. María le prestó USD 500 a Juan: es un derecho personal, y solo se los puede reclamar a Juan.",
-    "ojo": "Que Rosa no sea dueña no cambia que su derecho sea real. La dueña es María, que en este caso es la nuda propietaria.",
-    "terminos": ["derecho-real","derecho-personal","accion-real","accion-personal","erga-omnes","usufructo","nuda-propiedad","acreedor-deudor","servidumbre","hipoteca"]
-  },
-  "civil:posesion_y_acciones_posesorias": {
-    "corto": "La posesión es comportarse como dueño de una cosa. La ley la protege aunque todavía no se pruebe que eres el dueño, para que nadie se haga justicia por su mano.",
-    "texto": [
-      "Poseer no es lo mismo que ser dueño. Poseer es tener la cosa con ánimo de señor y dueño: la cuidas, la cercas, la usas como tuya. Puede que además seas el dueño, o que no.",
-      "Si alguien te perturba, puedes pedir amparo posesorio para que te sigan respetando. Si te quitaron la posesión, pides restitución. Si te despojaron con violencia, el restablecimiento es una vía rápida con plazo de seis meses.",
-      "En estos juicios no se discute quién es el dueño, solo quién posee. Por eso se llaman juicios posesorios."
-    ],
-    "ejemplo": "Tu vecino retira el cerramiento de tu terreno para pasar su camioneta: es una turbación, y lo que pides es amparo posesorio. Si en cambio te saca con violencia y se queda con el lote, pides restablecimiento dentro de seis meses.",
-    "ojo": "Tres demandas para tres situaciones: perturbar (amparo), quitar injustamente (restitución) y despojar con violencia (restablecimiento). La demanda de amparo se evalúa en la tutoría presencial.",
-    "terminos": ["posesion","amparo-posesorio","turbacion","restitucion","restablecimiento","juicio-posesorio","dominio"]
-  },
-  "civil:bienes_publicos_y_derecho_de_propiedad": {
-    "corto": "No todo tiene un dueño particular: hay bienes que son de toda la Nación y otros que todos pueden usar. Y el derecho de propiedad tiene límites.",
-    "texto": [
-      "Los bienes nacionales son los que pertenecen a toda la Nación (art. 604). Dentro de ellos, los de uso público los puede usar cualquier persona, como los ríos y los lagos naturales (art. 612).",
-      "Los bienes del Estado son las tierras sin otro dueño dentro del territorio (art. 605).",
-      "El derecho de propiedad, o dominio, permite gozar y disponer de una cosa, pero respetando la ley y los derechos de los demás (art. 599)."
-    ],
-    "ejemplo": "Un camino que un particular construyó en su propio terreno no es bien nacional solo porque deje pasar a otros (art. 608). El río que cruza el pueblo sí es de uso público.",
-    "ojo": "El material de este tema está incompleto: falta la lectura de Morand-Deviller. La docente dijo que lo más amplio de bienes se ve en la unidad 2, sin tomar examen.",
-    "terminos": ["bienes-nacionales","bienes-uso-publico","bienes-estado","dominio","nuda-propiedad"]
-  },
-
-  "penal:la_ley_penal_en_el_estado_constitucional": {
-    "corto": "El Estado puede castigar, pero con reglas: solo por lo que la ley dijo antes que estaba prohibido, solo cuando es necesario y sin pasar por encima de la dignidad de la persona.",
-    "texto": [
-      "Imagina que el Estado tiene un arma muy poderosa: la cárcel. El derecho penal es el conjunto de reglas que dicen cuándo y cómo se puede usar. Un Estado constitucional es el que se pone límites a sí mismo.",
-      "Legalidad: nadie puede ser sancionado por algo que, cuando lo hizo, no estaba tipificado como infracción. Eso exige una ley escrita, anterior al hecho, sin analogía en perjuicio de la persona y con una descripción clara.",
-      "Mínima intervención: el derecho penal es el último recurso. Si un problema se arregla con la ley civil o la laboral, no se acude a la penal. Proporcionalidad: la pena debe corresponder a la gravedad de la infracción."
-    ],
-    "ejemplo": "Si una conducta se prohíbe recién mañana, hoy no se te puede castigar por haberla hecho ayer. Un conflicto por una deuda se resuelve en lo civil, no con cárcel.",
-    "ojo": "El docente avisó que en el examen puede haber respuestas verdaderas que no contestan la pregunta. «Todos son inocentes hasta la sentencia ejecutoriada» es cierto, pero no es legalidad.",
-    "terminos": ["ley-penal","estado-constitucional","principio-legalidad","lex","analogia","minima-intervencion","proporcionalidad","dignidad-humana","sentencia-ejecutoriada","poder-punitivo"]
-  },
-  "penal:elementos_de_la_tipicidad": {
-    "corto": "Tipicidad es comprobar que lo que pasó encaja exactamente en lo que la ley describe como delito. Se revisa pieza por pieza.",
-    "texto": [
-      "El tipo penal es la descripción de la conducta prohibida. Tiene un verbo (matar, robar), una persona que lo hace (sujeto activo), una persona que lo sufre (sujeto pasivo, titular del bien que se protege) y un bien jurídico (la vida, el patrimonio).",
-      "Tiene una parte objetiva (lo que se ve: la conducta, el resultado, el riesgo creado) y una subjetiva (lo que pasaba por la mente: dolo o culpa).",
-      "La imputación objetiva pregunta si el resultado se le puede atribuir a la persona porque ella creó un riesgo que la ley desaprueba y ese riesgo es el que terminó en el daño. Si manejaba respetando las normas y alguien se lanzó a la calzada de forma imprevisible, no creó un riesgo desaprobado.",
-      "Dolo: sabía lo que hacía y lo quiso. Culpa: no quiso el daño, pero descuidó el deber de cuidado. Error de tipo: no sabía que realizaba un elemento del delito."
-    ],
-    "ejemplo": "Un conductor usa una computadora mientras maneja y atropella a alguien: no quería atropellar, pero infringió el deber de cuidado. Eso es culpa. Quien toma una mochila idéntica a la suya creyendo que es suya actúa con error de tipo: no sabía que era ajena.",
-    "ojo": "En un caso, haz las tres preguntas en orden: ¿hay riesgo desaprobado?, ¿hay dolo o culpa?, ¿hay error de tipo? En tránsito normalmente se analiza la culpa.",
-    "terminos": ["tipo-penal","tipicidad","verbo-rector","sujeto-activo","sujeto-pasivo","bien-juridico","objeto-material","elemento-normativo","imputacion-objetiva","riesgo-desaprobado","dolo","culpa","deber-cuidado","error-tipo"]
-  },
-  "penal:teoria_del_delito_y_corrientes": {
-    "corto": "Es el método para decidir si una persona responde penalmente: se pasa por cuatro filtros, en orden. Si falla uno, no se sigue.",
-    "texto": [
-      "Los cuatro filtros son conducta, tipicidad, antijuridicidad y culpabilidad. Una conducta que supera los cuatro es una infracción (art. 18).",
-      "Conducta: ¿hubo una acción u omisión de la persona? No la hay si la empujaron con fuerza irresistible, si fue un reflejo o si estaba inconsciente. Tipicidad: ¿encaja en el tipo penal? Antijuridicidad: ¿estaba justificada? La legítima defensa la excluye. Culpabilidad: ¿se le puede reprochar? Un trastorno mental o un error sobre la ilicitud la excluyen.",
-      "Causalismo y finalismo son dos escuelas que discrepan en un punto: dónde poner el dolo y la culpa. El causalismo los pone en la culpabilidad. El finalismo, que es el que sigue Ecuador, los pone en la tipicidad."
-    ],
-    "ejemplo": "Pedro lesiona a Juan para repeler una agresión actual e ilegítima, con necesidad racional de defenderse y sin haberlo provocado. Hay conducta y tipicidad, pero la antijuridicidad queda excluida por legítima defensa: no hay infracción.",
-    "ojo": "Según el docente es lo más importante de la unidad. Practica aplicarlo a casos: di qué filtro falla y por qué. Y recuerda: Ecuador es finalista.",
-    "terminos": ["teoria-delito","infraccion","delito-contravencion","conducta","derecho-penal-acto","omision","ausencia-conducta","antijuridicidad","causa-justificacion","legitima-defensa","exceso-defensa","culpabilidad","imputabilidad","error-prohibicion","causalismo","finalismo"]
-  },
-
-  "procesal:actos_de_proposicion_demanda_contestacion_y_reconvencion": {
-    "corto": "Son los primeros escritos del juicio: con ellos cada parte dice qué pide, qué responde y cómo se defiende. Todo lo que pase después se mide contra estos escritos.",
-    "texto": [
-      "El actor presenta la demanda, que según el art. 142 debe cumplir 13 requisitos, con los documentos del art. 143. El juez la califica en cinco días (art. 146). Puede reformarse en los casos que el COGEP permite (art. 148).",
-      "El demandado responde con la contestación (arts. 151 y 152) y puede defenderse con excepciones. Si además quiere reclamarle algo al actor, lo hace en el mismo juicio con la reconvención (art. 154). Si no contesta, la ley prevé consecuencias (art. 157).",
-      "Preclusión significa que la oportunidad pasa y se pierde. Por eso lo que quieras probar hay que anunciarlo a tiempo, en la demanda o en la contestación."
-    ],
-    "ejemplo": "Te cobran una deuda. Contestas que ya la pagaste (excepción) y a la vez reclamas que el actor te debe dinero por otro contrato (reconvención).",
-    "ojo": "Aprende los artículos de esta cadena: 142, 143, 146, 148, 151, 152, 154 y 157. En el procedimiento sumario no se puede reformar la demanda (art. 333.1).",
-    "terminos": ["acto-proposicion","demanda","actor-demandado","pretension","legitimacion","citacion","contestacion","excepcion","reconvencion","preclusion"]
-  },
-  "procesal:la_prueba_y_los_medios_de_prueba": {
-    "corto": "Probar es convencer al juez de que lo que afirmas ocurrió. Hay reglas de tiempo, de forma y sobre quién debe probar qué.",
-    "texto": [
-      "La prueba sirve para demostrar los hechos que las partes discuten (art. 158). Hay que anunciarla a tiempo (art. 159) y debe ser pertinente, útil y conducente (arts. 160 y 161): que se relacione con los hechos, que sirva y que sea capaz de demostrarlos.",
-      "Hay hechos que no necesitan prueba (art. 163). Quien afirma un hecho tiene la carga de probarlo (art. 169). El juez valora las pruebas juntas con sana crítica (art. 164).",
-      "Dos casos especiales: la prueba nueva, que se admite si no se conocía o no se pudo tener antes (art. 166), y la prueba para mejor resolver, que el juez ordena por su cuenta cuando necesita aclarar algo (art. 168)."
-    ],
-    "ejemplo": "Afirmas que pagaste una deuda: te toca probarlo, por ejemplo con el recibo, y debes anunciarlo en la contestación. Si el recibo aparece después y no lo pudiste tener antes, pides que se admita como prueba nueva.",
-    "ojo": "Las diapositivas decían cosas que el COGEP no dice (juramento, hechos sobrevenidos, prohibición de suplencia). Responde con el texto de la norma.",
-    "terminos": ["prueba","pertinencia","conducencia","utilidad","sana-critica","carga-prueba","prueba-nueva","prueba-mejor-resolver","de-oficio","perito","preclusion"]
-  },
-  "procesal:formas_extraordinarias_de_conclusion_del_proceso": {
-    "corto": "Un juicio no siempre termina con sentencia. A veces termina antes porque las partes se ponen de acuerdo, una se retira o nadie hace nada.",
-    "texto": [
-      "Las formas se distinguen por quién actúa. El actor puede retirar la demanda (antes de la citación) o desistir (antes de la sentencia de primera instancia). El demandado puede allanarse, es decir, aceptar la pretensión. Ambas partes pueden conciliar o transigir. Y si nadie hace nada durante seis meses, hay abandono.",
-      "Dos diferencias que se confunden: con el retiro puedes volver a demandar (máximo dos veces); con el desistimiento, no. Y ni el allanamiento ni el desistimiento valen cuando el derecho es indisponible."
-    ],
-    "ejemplo": "Demandaste y aún no citaron al demandado: puedes retirar la demanda y presentarla de nuevo. Si ya estaban en juicio y renuncias a tu pretensión, ya no podrás demandar lo mismo.",
-    "ojo": "El cuadro de la hoja de repaso resume quién actúa, hasta cuándo y con qué efecto. Es lo que más conviene memorizar.",
-    "terminos": ["retiro-demanda","desistimiento","allanamiento","conciliacion","transaccion","abandono","derecho-indisponible","citacion"]
-  },
-  "procesal:diligencias_preparatorias_providencias_preventivas_y_apremios": {
-    "corto": "Son medidas para que el juicio sirva de algo: antes de demandar, para preparar o anticipar prueba; durante el juicio, para que el deudor no esconda sus bienes; y al final, para obligar a cumplir lo ordenado.",
-    "texto": [
-      "Diligencias preparatorias (art. 120): se piden antes de la demanda, para completar datos del demandado o para asegurar una prueba que podría perderse.",
-      "Providencias preventivas (arts. 124 a 133): protegen el cobro o la cosa que se discute. Son el secuestro, la retención, la prohibición de enajenar inmuebles y el arraigo. El deudor puede detenerlas dando una caución (art. 128). Si no se presenta la demanda en quince días, caducan (art. 133).",
-      "Apremios (art. 134): son los medios para obligar a cumplir una orden del juez, sobre la persona (apremio personal) o sobre sus bienes (apremio real)."
-    ],
-    "ejemplo": "Temes que quien te debe dinero venda su única propiedad antes del juicio. Pides prohibición de enajenar. Tienes quince días para demandar o la medida caduca.",
-    "ojo": "Las providencias preventivas no incluyen el embargo, aunque una diapositiva lo decía. Recuerda: audiencia en 48 horas, caducidad en 15 días y el apremio cesa a los 30 días.",
-    "terminos": ["diligencia-preparatoria","providencia-preventiva","secuestro","retencion","arraigo","prohibicion-enajenar","caucion","caducidad","apremio"]
-  },
-  "procesal:sujetos_procesales_y_principio_dispositivo": {
-    "corto": "Quién participa en un juicio, quién representa a quién y quién manda sobre el proceso: las partes son dueñas del juicio y el juez solo resuelve lo que le piden.",
-    "texto": [
-      "Las partes son quien demanda y contra quien se demanda (art. 30). Si varios tienen el mismo derecho, pueden nombrar un procurador común (art. 37). Un tercero puede entrar a un proceso ya iniciado: es la tercería (arts. 46 a 50), por ejemplo cuando alega que el bien embargado es suyo.",
-      "El principio dispositivo dice que las partes deciden si inician el juicio, qué piden y cuándo termina, siempre que se trate de derechos disponibles.",
-      "La congruencia obliga al juez a resolver sobre lo que se pidió, ni más ni menos (art. 92)."
-    ],
-    "ejemplo": "Si pides USD 1.000, el juez no puede condenar a pagar USD 5.000, aunque crea que se debe más.",
-    "ojo": "La congruencia está en el art. 92, no en el 252 como decían las diapositivas.",
-    "terminos": ["parte","actor-demandado","procurador-comun","terceria","principio-dispositivo","objeto-proceso","congruencia","derecho-indisponible"]
-  },
-
-  "medicina:la_medicina_forense_y_su_aplicacion": {
-    "corto": "La medicina legal es el puente entre la medicina y el derecho: el médico responde preguntas que el juez no puede responder solo.",
-    "texto": [
-      "Cuando un juez necesita saber de qué murió una persona, cuánto tardará en sanar una lesión o si alguien tiene una enfermedad mental, consulta a un perito médico. Esa colaboración es la medicina legal.",
-      "Tiene varios nombres: forense, legal, judicial, pericial, jurídica. «Medicina criminal» es incorrecto porque la limita al derecho penal, cuando también sirve a otras ramas.",
-      "Se divide en 12 ramas, desde la tanatología (la muerte y el cadáver) hasta la toxicología (las sustancias tóxicas), la genética forense (el ADN) o la deontología (los deberes éticos del médico)."
-    ],
-    "ejemplo": "En una muerte sospechosa, la autopsia estudia el cuerpo (tanatología), el análisis toxicológico busca sustancias y la criminalística recoge los indicios del lugar.",
-    "ojo": "Aprende las 12 divisiones. El mapa de esta materia las agrupa en tres ramas para recordarlas más fácil.",
-    "terminos": ["medicina-legal","pericia","jurisprudencia-medica","traumatologia","tanatologia","asfixiologia","toco-ginecologia","sexologia","pediatria-legal","criminalistica","toxicologia","psiquiatria","genetica","deontologia"]
-  },
-  "medicina:lesionologia_lesiones_por_arma_de_fuego": {
-    "corto": "Un disparo deja señales en la piel y en la ropa que permiten saber a qué distancia se disparó y si la persona estaba viva.",
-    "texto": [
-      "La pólvora no se quema del todo. Si el disparo es cercano, granos de pólvora quedan incrustados en la piel (tatuaje verdadero) o queda hollín que se borra al lavar (negro de humo). En la ropa también quedan marcas: Rojas, Simonin y Bonnet.",
-      "El anillo de Fisch es la marca en el borde del orificio de entrada. Aparece siempre y demuestra que la herida se produjo en vida.",
-      "Entonces: tatuaje y negro de humo apuntan a corta distancia; si faltan, el disparo fue de larga distancia. El anillo de Fisch aparece en ambos casos y dice si la persona estaba viva."
-    ],
-    "ejemplo": "Un orificio con pólvora incrustada que no sale al lavar, rodeado por un anillo, indica un disparo cercano y una herida producida en vida.",
-    "ojo": "Lo que más se pregunta: la diferencia entre tatuaje verdadero y negro de humo (se borra o no) y qué prueba el anillo de Fisch.",
-    "terminos": ["arma-fuego","balistica","contusion","excoriacion","anillo-fisch","tatuaje","negro-humo","signo-rojas","escarapela-simonin","calcado-bonnet"]
-  },
-  "medicina:tanatologia_forense": {
-    "corto": "Cuando alguien muere, el cuerpo cambia en un orden predecible. Esos cambios sirven para calcular cuánto tiempo hace que murió.",
-    "texto": [
-      "Primero vienen los fenómenos recientes: el cuerpo se deshidrata, se enfría hasta igualar la temperatura ambiente (unas 24 horas), la sangre se acumula en las zonas bajas (livideces, visibles desde las 3 horas) y los músculos se endurecen (rigidez, entre 3 y 6 horas).",
-      "Después viene la putrefacción: los gérmenes del intestino destruyen los tejidos. Su primer signo es la mancha verde abdominal. Más adelante los órganos pierden su forma (etapa colicuativa).",
-      "El espasmo cadavérico es distinto de la rigidez: aparece en el momento de la muerte y fija la postura que tenía la persona. La rigidez aparece horas después. El espasmo no se puede simular."
-    ],
-    "ejemplo": "Si un cuerpo ya tiene livideces y rigidez, pasaron por lo menos varias horas desde la muerte. Si aún no hay ninguna de las dos, la muerte fue más reciente.",
-    "ojo": "Espasmo frente a rigidez: el docente dijo que «normalmente se toma en el examen».",
-    "terminos": ["tanatologia","fenomenos-cadavericos","deshidratacion","enfriamiento","livideces","declive","rigidez","espasmo","putrefaccion","mancha-verde","colicuativa","autopsia"]
-  }
+ "civil:clasificacion_de_los_bienes": {
+  "corto": "El Código Civil ordena todo lo que se puede tener en grupos: lo que se toca y lo que no, lo que se mueve y lo que no. Según el grupo cambian las reglas para comprarlo, regalarlo o darlo en garantía.",
+  "texto": [
+   "Piensa en una casa llena de cosas. El terreno y las paredes no se pueden llevar a otro lugar: son inmuebles. La laptop, la cama y el perro sí se pueden llevar: son muebles. Hasta ahí es fácil.",
+   "Lo difícil son los casos intermedios, y ahí se concentra el examen. La ley a veces trata como inmueble algo que físicamente se puede mover (el tractor de una finca, el espejo embutido en la pared) y como mueble algo que físicamente está pegado a la tierra (las naranjas aún en el árbol, cuando se venden antes de cosecharlas). Se mira para qué sirve la cosa y qué decidió su dueño, no solo si pesa o se mueve.",
+   "¿Por qué importa? Porque un mueble se transfiere entregándolo y un inmueble exige escritura pública e inscripción. Porque el mueble se da en prenda y el inmueble en hipoteca. Y porque la prescripción tarda menos en los muebles. Clasificar mal una cosa puede dejar sin valor un contrato."
+  ],
+  "ejemplo": "Compras una finca «con todo». Entran el terreno y la casa (inmuebles), el tractor y las vacas que el dueño usaba para trabajarla (muebles que la ley trata como inmuebles por destino) y un espejo embutido en la pared. No entran el cuadro colgado de un clavo ni un tractor que alguien alquiló por una semana.",
+  "ojo": "El destino exige tres cosas a la vez: servir a la finca, de forma permanente y puesto por el dueño. Si falta una, sigue siendo mueble. Y sacar algo un rato para repararlo (separación momentánea) no le quita la calidad de inmueble.",
+  "terminos": [
+   "mueble",
+   "inmueble",
+   "inmueble-adherencia",
+   "inmueble-destino",
+   "mueble-anticipacion",
+   "separacion-momentanea",
+   "fungible",
+   "hipoteca",
+   "prenda",
+   "escritura-publica",
+   "registro-propiedad",
+   "prescripcion"
+  ]
+ },
+ "civil:cosas_incorporales_derechos_reales_y_personales": {
+  "corto": "Además de las cosas que se tocan, la ley protege derechos. Hay dos clases: los que tienes sobre una cosa y los que tienes frente a una persona.",
+  "texto": [
+   "Un derecho real es un poder directo sobre una cosa. Si eres dueño de una casa, nadie puede entrar sin tu permiso y puedes reclamarle a cualquiera que lo haga. No depende de una persona concreta.",
+   "Un derecho personal, o crédito, es la facultad de exigir algo a una persona que se obligó contigo. Si le prestaste dinero a Juan, solo se lo puedes cobrar a Juan. No puedes ir contra su vecino.",
+   "De cada derecho nace su demanda: la acción real o la acción personal. Y los derechos también se cuentan como muebles o inmuebles según la cosa sobre la que se ejercen: el usufructo de una casa es inmueble y el crédito en dinero es mueble."
+  ],
+  "ejemplo": "Caso de la casa de María. Rosa tiene el usufructo de la casa: es un derecho real, y lo puede defender frente a cualquiera. María le prestó USD 500 a Juan: es un derecho personal, y solo se los puede reclamar a Juan.",
+  "ojo": "Que Rosa no sea dueña no cambia que su derecho sea real. La dueña es María, que en este caso es la nuda propietaria.",
+  "terminos": [
+   "derecho-real",
+   "derecho-personal",
+   "accion-real",
+   "accion-personal",
+   "erga-omnes",
+   "usufructo",
+   "nuda-propiedad",
+   "acreedor-deudor",
+   "servidumbre",
+   "hipoteca"
+  ]
+ },
+ "civil:posesion_y_acciones_posesorias": {
+  "corto": "La posesión es comportarse como dueño de una cosa. La ley la protege aunque todavía no se pruebe que eres el dueño, para que nadie se haga justicia por su mano.",
+  "texto": [
+   "Poseer no es lo mismo que ser dueño. Poseer es tener la cosa con ánimo de señor y dueño: la cuidas, la cercas, la usas como tuya. Puede que además seas el dueño, o que no.",
+   "Si alguien te perturba, puedes pedir amparo posesorio para que te sigan respetando. Si te quitaron la posesión, pides restitución. Si te despojaron con violencia, el restablecimiento es una vía rápida con plazo de seis meses.",
+   "En estos juicios no se discute quién es el dueño, solo quién posee. Por eso se llaman juicios posesorios."
+  ],
+  "ejemplo": "Tu vecino retira el cerramiento de tu terreno para pasar su camioneta: es una turbación, y lo que pides es amparo posesorio. Si en cambio te saca con violencia y se queda con el lote, pides restablecimiento dentro de seis meses.",
+  "ojo": "Tres demandas para tres situaciones: perturbar (amparo), quitar injustamente (restitución) y despojar con violencia (restablecimiento). La demanda de amparo se evalúa en la tutoría presencial.",
+  "terminos": [
+   "posesion",
+   "amparo-posesorio",
+   "turbacion",
+   "restitucion",
+   "restablecimiento",
+   "juicio-posesorio",
+   "dominio"
+  ]
+ },
+ "civil:bienes_publicos_y_derecho_de_propiedad": {
+  "corto": "No todo tiene un dueño particular: hay bienes que son de toda la Nación y otros que todos pueden usar. Y el derecho de propiedad tiene límites.",
+  "texto": [
+   "Los bienes nacionales son los que pertenecen a toda la Nación (art. 604). Dentro de ellos, los de uso público los puede usar cualquier persona, como los ríos y los lagos naturales (art. 612).",
+   "Los bienes del Estado son las tierras sin otro dueño dentro del territorio (art. 605).",
+   "El derecho de propiedad, o dominio, permite gozar y disponer de una cosa, pero respetando la ley y los derechos de los demás (art. 599)."
+  ],
+  "ejemplo": "Un camino que un particular construyó en su propio terreno no es bien nacional solo porque deje pasar a otros (art. 608). El río que cruza el pueblo sí es de uso público.",
+  "ojo": "El material de este tema está incompleto: falta la lectura de Morand-Deviller. La docente dijo que lo más amplio de bienes se ve en la unidad 2, sin tomar examen.",
+  "terminos": [
+   "bienes-nacionales",
+   "bienes-uso-publico",
+   "bienes-estado",
+   "dominio",
+   "nuda-propiedad"
+  ]
+ },
+ "penal:la_ley_penal_en_el_estado_constitucional": {
+  "corto": "El Estado puede castigar, pero con reglas: solo por lo que la ley dijo antes que estaba prohibido, solo cuando es necesario y sin pasar por encima de la dignidad de la persona.",
+  "texto": [
+   "Imagina que el Estado tiene un arma muy poderosa: la cárcel. El derecho penal es el conjunto de reglas que dicen cuándo y cómo se puede usar. Un Estado constitucional es el que se pone límites a sí mismo.",
+   "Legalidad: nadie puede ser sancionado por algo que, cuando lo hizo, no estaba tipificado como infracción. Eso exige una ley escrita, anterior al hecho, sin analogía en perjuicio de la persona y con una descripción clara.",
+   "Mínima intervención: el derecho penal es el último recurso. Si un problema se arregla con la ley civil o la laboral, no se acude a la penal. Proporcionalidad: la pena debe corresponder a la gravedad de la infracción."
+  ],
+  "ejemplo": "Si una conducta se prohíbe recién mañana, hoy no se te puede castigar por haberla hecho ayer. Un conflicto por una deuda se resuelve en lo civil, no con cárcel.",
+  "ojo": "El docente avisó que en el examen puede haber respuestas verdaderas que no contestan la pregunta. «Todos son inocentes hasta la sentencia ejecutoriada» es cierto, pero no es legalidad.",
+  "terminos": [
+   "ley-penal",
+   "estado-constitucional",
+   "principio-legalidad",
+   "lex",
+   "analogia",
+   "minima-intervencion",
+   "proporcionalidad",
+   "dignidad-humana",
+   "sentencia-ejecutoriada",
+   "poder-punitivo"
+  ]
+ },
+ "penal:elementos_de_la_tipicidad": {
+  "corto": "Tipicidad es comprobar que lo que pasó encaja exactamente en lo que la ley describe como delito. Se revisa pieza por pieza.",
+  "texto": [
+   "El tipo penal es la descripción de la conducta prohibida. Tiene un verbo (matar, robar), una persona que lo hace (sujeto activo), una persona que lo sufre (sujeto pasivo, titular del bien que se protege) y un bien jurídico (la vida, el patrimonio).",
+   "Tiene una parte objetiva (lo que se ve: la conducta, el resultado, el riesgo creado) y una subjetiva (lo que pasaba por la mente: dolo o culpa).",
+   "La imputación objetiva pregunta si el resultado se le puede atribuir a la persona porque ella creó un riesgo que la ley desaprueba y ese riesgo es el que terminó en el daño. Si manejaba respetando las normas y alguien se lanzó a la calzada de forma imprevisible, no creó un riesgo desaprobado.",
+   "Dolo: sabía lo que hacía y lo quiso. Culpa: no quiso el daño, pero descuidó el deber de cuidado. Error de tipo: no sabía que realizaba un elemento del delito."
+  ],
+  "ejemplo": "Un conductor usa una computadora mientras maneja y atropella a alguien: no quería atropellar, pero infringió el deber de cuidado. Eso es culpa. Quien toma una mochila idéntica a la suya creyendo que es suya actúa con error de tipo: no sabía que era ajena.",
+  "ojo": "En un caso, haz las tres preguntas en orden: ¿hay riesgo desaprobado?, ¿hay dolo o culpa?, ¿hay error de tipo? En tránsito normalmente se analiza la culpa.",
+  "terminos": [
+   "tipo-penal",
+   "tipicidad",
+   "verbo-rector",
+   "sujeto-activo",
+   "sujeto-pasivo",
+   "bien-juridico",
+   "objeto-material",
+   "elemento-normativo",
+   "imputacion-objetiva",
+   "riesgo-desaprobado",
+   "dolo",
+   "culpa",
+   "deber-cuidado",
+   "error-tipo"
+  ]
+ },
+ "penal:teoria_del_delito_y_corrientes": {
+  "corto": "Es el método para decidir si una persona responde penalmente: se pasa por cuatro filtros, en orden. Si falla uno, no se sigue.",
+  "texto": [
+   "Los cuatro filtros son conducta, tipicidad, antijuridicidad y culpabilidad. Una conducta que supera los cuatro es una infracción (art. 18).",
+   "Conducta: ¿hubo una acción u omisión de la persona? No la hay si la empujaron con fuerza irresistible, si fue un reflejo o si estaba inconsciente. Tipicidad: ¿encaja en el tipo penal? Antijuridicidad: ¿estaba justificada? La legítima defensa la excluye. Culpabilidad: ¿se le puede reprochar? Un trastorno mental o un error sobre la ilicitud la excluyen.",
+   "Causalismo y finalismo son dos escuelas que discrepan en un punto: dónde poner el dolo y la culpa. El causalismo los pone en la culpabilidad. El finalismo, que es el que sigue Ecuador, los pone en la tipicidad."
+  ],
+  "ejemplo": "Pedro lesiona a Juan para repeler una agresión actual e ilegítima, con necesidad racional de defenderse y sin haberlo provocado. Hay conducta y tipicidad, pero la antijuridicidad queda excluida por legítima defensa: no hay infracción.",
+  "ojo": "Según el docente es lo más importante de la unidad. Practica aplicarlo a casos: di qué filtro falla y por qué. Y recuerda: Ecuador es finalista.",
+  "terminos": [
+   "teoria-delito",
+   "infraccion",
+   "delito-contravencion",
+   "conducta",
+   "derecho-penal-acto",
+   "omision",
+   "ausencia-conducta",
+   "antijuridicidad",
+   "causa-justificacion",
+   "legitima-defensa",
+   "exceso-defensa",
+   "culpabilidad",
+   "imputabilidad",
+   "error-prohibicion",
+   "causalismo",
+   "finalismo"
+  ]
+ },
+ "procesal:actos_de_proposicion_demanda_contestacion_y_reconvencion": {
+  "corto": "Son los primeros escritos del juicio: con ellos cada parte dice qué pide, qué responde y cómo se defiende. Todo lo que pase después se mide contra estos escritos.",
+  "texto": [
+   "El actor presenta la demanda, que según el art. 142 debe cumplir 13 requisitos, con los documentos del art. 143. El juez la califica en cinco días (art. 146). Puede reformarse en los casos que el COGEP permite (art. 148).",
+   "El demandado responde con la contestación (arts. 151 y 152) y puede defenderse con excepciones. Si además quiere reclamarle algo al actor, lo hace en el mismo juicio con la reconvención (art. 154). Si no contesta, la ley prevé consecuencias (art. 157).",
+   "Preclusión significa que la oportunidad pasa y se pierde. Por eso lo que quieras probar hay que anunciarlo a tiempo, en la demanda o en la contestación."
+  ],
+  "ejemplo": "Te cobran una deuda. Contestas que ya la pagaste (excepción) y a la vez reclamas que el actor te debe dinero por otro contrato (reconvención).",
+  "ojo": "Aprende los artículos de esta cadena: 142, 143, 146, 148, 151, 152, 154 y 157. En el procedimiento sumario no se puede reformar la demanda (art. 333.1).",
+  "terminos": [
+   "acto-proposicion",
+   "demanda",
+   "actor-demandado",
+   "pretension",
+   "legitimacion",
+   "citacion",
+   "contestacion",
+   "excepcion",
+   "reconvencion",
+   "preclusion"
+  ]
+ },
+ "procesal:la_prueba_y_los_medios_de_prueba": {
+  "corto": "Probar es convencer al juez de que lo que afirmas ocurrió. Hay reglas de tiempo, de forma y sobre quién debe probar qué.",
+  "texto": [
+   "La prueba sirve para demostrar los hechos que las partes discuten (art. 158). Hay que anunciarla a tiempo (art. 159) y debe ser pertinente, útil y conducente (arts. 160 y 161): que se relacione con los hechos, que sirva y que sea capaz de demostrarlos.",
+   "Hay hechos que no necesitan prueba (art. 163). Quien afirma un hecho tiene la carga de probarlo (art. 169). El juez valora las pruebas juntas con sana crítica (art. 164).",
+   "Dos casos especiales: la prueba nueva, que se admite si no se conocía o no se pudo tener antes (art. 166), y la prueba para mejor resolver, que el juez ordena por su cuenta cuando necesita aclarar algo (art. 168)."
+  ],
+  "ejemplo": "Afirmas que pagaste una deuda: te toca probarlo, por ejemplo con el recibo, y debes anunciarlo en la contestación. Si el recibo aparece después y no lo pudiste tener antes, pides que se admita como prueba nueva.",
+  "ojo": "Las diapositivas decían cosas que el COGEP no dice (juramento, hechos sobrevenidos, prohibición de suplencia). Responde con el texto de la norma.",
+  "terminos": [
+   "prueba",
+   "pertinencia",
+   "conducencia",
+   "utilidad",
+   "sana-critica",
+   "carga-prueba",
+   "prueba-nueva",
+   "prueba-mejor-resolver",
+   "de-oficio",
+   "perito",
+   "preclusion"
+  ]
+ },
+ "procesal:formas_extraordinarias_de_conclusion_del_proceso": {
+  "corto": "Un juicio no siempre termina con sentencia. A veces termina antes porque las partes se ponen de acuerdo, una se retira o nadie hace nada.",
+  "texto": [
+   "Las formas se distinguen por quién actúa. El actor puede retirar la demanda (antes de la citación) o desistir (antes de la sentencia de primera instancia). El demandado puede allanarse, es decir, aceptar la pretensión. Ambas partes pueden conciliar o transigir. Y si nadie hace nada durante seis meses, hay abandono.",
+   "Dos diferencias que se confunden: con el retiro puedes volver a demandar (máximo dos veces); con el desistimiento, no. Y ni el allanamiento ni el desistimiento valen cuando el derecho es indisponible."
+  ],
+  "ejemplo": "Demandaste y aún no citaron al demandado: puedes retirar la demanda y presentarla de nuevo. Si ya estaban en juicio y renuncias a tu pretensión, ya no podrás demandar lo mismo.",
+  "ojo": "El cuadro de la hoja de repaso resume quién actúa, hasta cuándo y con qué efecto. Es lo que más conviene memorizar.",
+  "terminos": [
+   "retiro-demanda",
+   "desistimiento",
+   "allanamiento",
+   "conciliacion",
+   "transaccion",
+   "abandono",
+   "derecho-indisponible",
+   "citacion"
+  ]
+ },
+ "procesal:diligencias_preparatorias_providencias_preventivas_y_apremios": {
+  "corto": "Son medidas para que el juicio sirva de algo: antes de demandar, para preparar o anticipar prueba; durante el juicio, para que el deudor no esconda sus bienes; y al final, para obligar a cumplir lo ordenado.",
+  "texto": [
+   "Diligencias preparatorias (art. 120): se piden antes de la demanda, para completar datos del demandado o para asegurar una prueba que podría perderse.",
+   "Providencias preventivas (arts. 124 a 133): protegen el cobro o la cosa que se discute. Son el secuestro, la retención, la prohibición de enajenar inmuebles y el arraigo. El deudor puede detenerlas dando una caución (art. 128). Si no se presenta la demanda en quince días, caducan (art. 133).",
+   "Apremios (art. 134): son los medios para obligar a cumplir una orden del juez, sobre la persona (apremio personal) o sobre sus bienes (apremio real)."
+  ],
+  "ejemplo": "Temes que quien te debe dinero venda su única propiedad antes del juicio. Pides prohibición de enajenar. Tienes quince días para demandar o la medida caduca.",
+  "ojo": "Las providencias preventivas no incluyen el embargo, aunque una diapositiva lo decía. Recuerda: audiencia en 48 horas, caducidad en 15 días y el apremio cesa a los 30 días.",
+  "terminos": [
+   "diligencia-preparatoria",
+   "providencia-preventiva",
+   "secuestro",
+   "retencion",
+   "arraigo",
+   "prohibicion-enajenar",
+   "caucion",
+   "caducidad",
+   "apremio"
+  ]
+ },
+ "procesal:sujetos_procesales_y_principio_dispositivo": {
+  "corto": "Quién participa en un juicio, quién representa a quién y quién manda sobre el proceso: las partes son dueñas del juicio y el juez solo resuelve lo que le piden.",
+  "texto": [
+   "Las partes son quien demanda y contra quien se demanda (art. 30). Si varios tienen el mismo derecho, pueden nombrar un procurador común (art. 37). Un tercero puede entrar a un proceso ya iniciado: es la tercería (arts. 46 a 50), por ejemplo cuando alega que el bien embargado es suyo.",
+   "El principio dispositivo dice que las partes deciden si inician el juicio, qué piden y cuándo termina, siempre que se trate de derechos disponibles.",
+   "La congruencia obliga al juez a resolver sobre lo que se pidió, ni más ni menos (art. 92)."
+  ],
+  "ejemplo": "Si pides USD 1.000, el juez no puede condenar a pagar USD 5.000, aunque crea que se debe más.",
+  "ojo": "La congruencia está en el art. 92, no en el 252 como decían las diapositivas.",
+  "terminos": [
+   "parte",
+   "actor-demandado",
+   "procurador-comun",
+   "terceria",
+   "principio-dispositivo",
+   "objeto-proceso",
+   "congruencia",
+   "derecho-indisponible"
+  ]
+ },
+ "medicina:la_medicina_forense_y_su_aplicacion": {
+  "corto": "La medicina legal es el puente entre la medicina y el derecho: el médico responde preguntas que el juez no puede responder solo.",
+  "texto": [
+   "Cuando un juez necesita saber de qué murió una persona, cuánto tardará en sanar una lesión o si alguien tiene una enfermedad mental, consulta a un perito médico. Esa colaboración es la medicina legal.",
+   "Tiene varios nombres: forense, legal, judicial, pericial, jurídica. «Medicina criminal» es incorrecto porque la limita al derecho penal, cuando también sirve a otras ramas.",
+   "Se divide en 12 ramas, desde la tanatología (la muerte y el cadáver) hasta la toxicología (las sustancias tóxicas), la genética forense (el ADN) o la deontología (los deberes éticos del médico)."
+  ],
+  "ejemplo": "En una muerte sospechosa, la autopsia estudia el cuerpo (tanatología), el análisis toxicológico busca sustancias y la criminalística recoge los indicios del lugar.",
+  "ojo": "Aprende las 12 divisiones. El mapa de esta materia las agrupa en tres ramas para recordarlas más fácil.",
+  "terminos": [
+   "medicina-legal",
+   "pericia",
+   "jurisprudencia-medica",
+   "traumatologia",
+   "tanatologia",
+   "asfixiologia",
+   "toco-ginecologia",
+   "sexologia",
+   "pediatria-legal",
+   "criminalistica",
+   "toxicologia",
+   "psiquiatria",
+   "genetica",
+   "deontologia"
+  ]
+ },
+ "medicina:lesionologia_lesiones_por_arma_de_fuego": {
+  "corto": "Un disparo deja señales en la piel y en la ropa que permiten saber a qué distancia se disparó y si la persona estaba viva.",
+  "texto": [
+   "La pólvora no se quema del todo. Si el disparo es cercano, granos de pólvora quedan incrustados en la piel (tatuaje verdadero) o queda hollín que se borra al lavar (negro de humo). En la ropa también quedan marcas: Rojas, Simonin y Bonnet.",
+   "El anillo de Fisch es la marca en el borde del orificio de entrada. Aparece siempre y demuestra que la herida se produjo en vida.",
+   "Entonces: tatuaje y negro de humo apuntan a corta distancia; si faltan, el disparo fue de larga distancia. El anillo de Fisch aparece en ambos casos y dice si la persona estaba viva."
+  ],
+  "ejemplo": "Un orificio con pólvora incrustada que no sale al lavar, rodeado por un anillo, indica un disparo cercano y una herida producida en vida.",
+  "ojo": "Lo que más se pregunta: la diferencia entre tatuaje verdadero y negro de humo (se borra o no) y qué prueba el anillo de Fisch.",
+  "terminos": [
+   "arma-fuego",
+   "balistica",
+   "contusion",
+   "excoriacion",
+   "anillo-fisch",
+   "tatuaje",
+   "negro-humo",
+   "signo-rojas",
+   "escarapela-simonin",
+   "calcado-bonnet"
+  ]
+ },
+ "medicina:tanatologia_forense": {
+  "corto": "Cuando alguien muere, el cuerpo cambia en un orden predecible. Esos cambios sirven para calcular cuánto tiempo hace que murió.",
+  "texto": [
+   "Primero vienen los fenómenos recientes: el cuerpo se deshidrata, se enfría hasta igualar la temperatura ambiente (unas 24 horas), la sangre se acumula en las zonas bajas (livideces, visibles desde las 3 horas) y los músculos se endurecen (rigidez, entre 3 y 6 horas).",
+   "Después viene la putrefacción: los gérmenes del intestino destruyen los tejidos. Su primer signo es la mancha verde abdominal. Más adelante los órganos pierden su forma (etapa colicuativa).",
+   "El espasmo cadavérico es distinto de la rigidez: aparece en el momento de la muerte y fija la postura que tenía la persona. La rigidez aparece horas después. El espasmo no se puede simular."
+  ],
+  "ejemplo": "Si un cuerpo ya tiene livideces y rigidez, pasaron por lo menos varias horas desde la muerte. Si aún no hay ninguna de las dos, la muerte fue más reciente.",
+  "ojo": "Espasmo frente a rigidez: el docente dijo que «normalmente se toma en el examen».",
+  "terminos": [
+   "tanatologia",
+   "fenomenos-cadavericos",
+   "deshidratacion",
+   "enfriamiento",
+   "livideces",
+   "declive",
+   "rigidez",
+   "espasmo",
+   "putrefaccion",
+   "mancha-verde",
+   "colicuativa",
+   "autopsia"
+  ]
+ },
+ "civil:propiedad_o_dominio": {
+  "corto": "El dominio es ser dueño de verdad: usar la cosa, sacarle frutos y decidir qué pasa con ella, siempre dentro de la ley y sin pisar el derecho de los demás.",
+  "texto": [
+   "El art. 599 del Código Civil dice que el dominio, o propiedad, es el derecho real en una cosa corporal para gozar y disponer de ella conforme a la ley y respetando el derecho ajeno. Se resume en tres facultades: usar (vivir en la casa), gozar (cobrar el arriendo) y disponer (venderla, hipotecarla, regalarla).",
+   "Ese poder no es ilimitado. La Constitución (art. 66.26) le da una función social y ambiental, y reconoce varias formas de propiedad: pública, privada, comunitaria, estatal, asociativa, cooperativa y mixta (art. 321). Por eso nadie puede cerrar la playa ni talar en Podocarpus aunque sea dueño del terreno vecino.",
+   "Para ser dueño no basta firmar. El título (la compraventa) solo crea la obligación de entregar; hace falta el modo (la tradición, que en inmuebles es la inscripción en el Registro de la Propiedad). Y hay que distinguir tres situaciones: el mero tenedor tiene la cosa pero reconoce que es de otro (el arrendatario); el poseedor la tiene como si fuera suya; el dueño tiene además el derecho."
+  ],
+  "ejemplo": "Tu hermano te vende su carro y nunca hacen el traspaso. Si choca o le llegan multas, la policía busca a quien figura en la matrícula: tu hermano sigue siendo el dueño para la ley.",
+  "ojo": "En la clase la docente dijo que el usufructuario es el dueño y que el nudo propietario solo habita. Es al revés: el art. 599 llama nuda propiedad a la propiedad separada del goce. Si el padre se reserva el usufructo, el hijo es el dueño (nudo propietario) y el padre goza de la casa. En el examen, responde con la norma.",
+  "terminos": [
+   "dominio",
+   "nuda-propiedad",
+   "usufructo",
+   "titulo-modo",
+   "tradicion",
+   "mera-tenencia",
+   "posesion",
+   "registro-propiedad",
+   "cosas-comunes"
+  ]
+ },
+ "civil:modos_de_adquirir_el_dominio": {
+  "corto": "Hay cinco caminos para hacerse dueño: tomar lo que no es de nadie, recibir lo que produce lo tuyo, que te lo entreguen, heredarlo o poseerlo el tiempo que pide la ley.",
+  "texto": [
+   "El art. 603 enumera los modos: ocupación, accesión, tradición, sucesión por causa de muerte y prescripción (desde 2021 suma la sentencia de extinción de dominio). Tres son originarios, porque nadie te transfiere nada: ocupación, accesión y prescripción. Dos son derivativos, porque el derecho viene de un dueño anterior: tradición y sucesión.",
+   "Ocupación (622): cosas sin dueño, como el pez que pescas en alta mar. Accesión (659): lo que produce o se une a lo tuyo, como la cría de tu vaca. Tradición (686): la entrega del dueño con intención de transferir y del que recibe con intención de adquirir. Sucesión (993): heredar al que murió.",
+   "La prescripción (2392) es la que más se pregunta. La ordinaria exige posesión regular (justo título y buena fe) sin interrupción por 3 años en muebles y 5 en inmuebles. La extraordinaria no pide título, presume la buena fe, cabe contra título inscrito y exige 15 años. La sentencia que la declara hace las veces de escritura y se inscribe (2413)."
+  ],
+  "ejemplo": "Rosa vive 16 años en un lote cuyo dueño inscrito emigró. No tiene ningún papel. Puede demandar la prescripción extraordinaria por procedimiento ordinario; si gana, inscribe la sentencia y queda como dueña.",
+  "ojo": "Una compra hecha por documento privado no sirve como justo título para un inmueble (la venta exige escritura pública). Por eso en la práctica casi todo termina en prescripción extraordinaria, con sus 15 años.",
+  "terminos": [
+   "modo-adquirir",
+   "ocupacion",
+   "accesion",
+   "tradicion",
+   "sucesion-muerte",
+   "prescripcion",
+   "prescripcion-ordinaria",
+   "prescripcion-extraordinaria",
+   "justo-titulo"
+  ]
+ },
+ "civil:tipos_de_posesion": {
+  "corto": "Poseer es tener una cosa portándote como su dueño. La ley distingue si llegaste a tenerla con buenos papeles y de buena fe, o por la fuerza o a escondidas.",
+  "texto": [
+   "El art. 715 define la posesión como la tenencia de una cosa con ánimo de señor o dueño. Tiene dos piezas: el corpus (tenerla) y el animus (querer ser dueño). El arrendatario tiene corpus pero no animus: es mero tenedor. Y al poseedor se le presume dueño mientras otro no pruebe serlo.",
+   "Posesión regular (717) es la que viene de justo título y empezó de buena fe; si el título es una venta, además hace falta la tradición. Si falta algo, es irregular (723). Justo título puede ser constitutivo (ocupación, accesión, prescripción) o translativo (venta, permuta, donación); no lo es el falsificado, el del falso apoderado, el nulo ni el putativo (719).",
+   "Las posesiones viciosas (724) son la violenta, ganada por la fuerza actual o inminente (725), y la clandestina, la que se esconde de quien podría oponerse (728). Esta clasificación importa para la prescripción: la ordinaria solo corre con posesión regular."
+  ],
+  "ejemplo": "Unos viajeros duermen una semana en una casa abandonada y se van. No hay posesión: nunca quisieron ser dueños. Si en cambio alguien la ocupa, la arregla y vive ahí como propia, es poseedor.",
+  "ojo": "Se puede ser poseedor regular y de mala fe a la vez, porque basta la buena fe al inicio (717). No confundas regular con 'de buena fe para siempre'.",
+  "terminos": [
+   "posesion",
+   "mera-tenencia",
+   "posesion-regular",
+   "posesion-irregular",
+   "justo-titulo",
+   "posesion-viciosa"
+  ]
+ },
+ "civil:limitaciones_al_dominio": {
+  "corto": "A veces el dueño no tiene todo el poder sobre su cosa: otra persona la disfruta, la cosa tiene que pasar a alguien más, o está protegida para la familia.",
+  "texto": [
+   "El art. 747 enumera cuatro limitaciones: la propiedad fiduciaria (la cosa debe pasar a otro si se cumple una condición), el usufructo, uso o habitación (otro goza de la cosa), el patrimonio familiar y las servidumbres.",
+   "Propiedad fiduciaria (748): su constitución se llama fideicomiso y el traspaso al beneficiario, restitución. Usufructo (778): gozar una cosa ajena conservando su forma y sustancia y devolverla. Uso y habitación (825): gozar solo una parte de sus utilidades; si es para vivir en una casa, se llama habitación.",
+   "Patrimonio familiar (835): los cónyuges mayores de edad apartan un inmueble propio para la familia, por escritura pública. Ese bien sale de la sociedad conyugal y los acreedores no pueden embargarlo. Es el tema del mapa y video (AA) de la unidad."
+  ],
+  "ejemplo": "Un padre dona su edificio a su hijo y se reserva el usufructo de por vida. El hijo es dueño, pero no puede echar al padre ni cobrar los arriendos mientras viva.",
+  "ojo": "Usufructo no es lo mismo que uso: el usufructuario goza de toda la cosa; el usuario, solo de una parte limitada de sus utilidades.",
+  "terminos": [
+   "limitacion-dominio",
+   "propiedad-fiduciaria",
+   "fideicomiso",
+   "usufructo",
+   "uso-habitacion",
+   "patrimonio-familiar",
+   "servidumbre",
+   "nuda-propiedad"
+  ]
+ },
+ "penal:la_infraccion_penal_y_la_estructura_escalonada": {
+  "corto": "Para que haya delito hay que pasar cuatro filtros en orden: conducta, tipicidad, antijuridicidad y culpabilidad. Si uno falla, el análisis se detiene ahí.",
+  "texto": [
+   "El art. 18 del COIP define la infracción penal como la conducta típica, antijurídica y culpable cuya sanción está en el Código. Cada palabra es un filtro y se revisan en escalera: primero hay que tener una conducta (acción u omisión), luego ver si encaja en un tipo, luego si no hay una causa que la justifique y al final si se le puede reprochar a esa persona.",
+   "Una conducta típica y antijurídica forma el injusto penal: el hecho está mal hecho. La culpabilidad mira a la persona: si era imputable y sabía que lo que hacía estaba prohibido. Por eso un inimputable puede cometer un injusto sin cometer un delito.",
+   "El COIP castiga actos, no personas: no se sanciona a nadie por su identidad, peligrosidad o características personales (art. 22). Y no impedir un resultado cuando se tiene el deber jurídico de hacerlo equivale a causarlo (arts. 23 y 28)."
+  ],
+  "ejemplo": "Alguien empuja a otro por un reflejo al recibir una descarga eléctrica. No hay conducta penalmente relevante y el análisis termina en el primer escalón.",
+  "ojo": "El orden importa. No se analiza la culpabilidad si la conducta ya está justificada: quien actuó en legítima defensa no comete un injusto y no hace falta preguntar si era imputable.",
+  "terminos": [
+   "infraccion",
+   "estructura-escalonada",
+   "conducta",
+   "tipicidad",
+   "antijuridicidad",
+   "culpabilidad",
+   "injusto-penal",
+   "omision"
+  ]
+ },
+ "penal:la_antijuridicidad": {
+  "corto": "Una conducta típica es antijurídica cuando lesiona o pone en peligro un bien jurídico sin una justa causa. Las causas de justificación convierten el hecho en permitido.",
+  "texto": [
+   "El art. 29 del COIP dice que la conducta es antijurídica cuando amenaza o lesiona, sin justa causa, un bien jurídico protegido. Que sea típica es solo un indicio; hay que revisar todo el ordenamiento, que también da permisos.",
+   "Las causas de justificación (art. 30) son el estado de necesidad, la legítima defensa, el cumplimiento de una orden legítima y expresa de autoridad competente y el de un deber legal. Legítima defensa (33): agresión actual e ilegítima, necesidad racional de la defensa y falta de provocación suficiente; vale para derechos propios o ajenos. Estado de necesidad (32): peligro real y actual, no causar un daño mayor que el que se evita y no tener otro medio menos dañoso.",
+   "Si la persona se pasa de lo necesario hay exceso (31) y la pena baja en un tercio del mínimo. Si la conducta está justificada no hay injusto, ni pena, ni cómplices punibles, aunque puede quedar la obligación civil de reparar."
+  ],
+  "ejemplo": "Un ladrón amenaza a una cajera con un cuchillo y un cliente lo derriba y le rompe el brazo. Hay lesiones típicas, pero justificadas por la defensa de un tercero.",
+  "ojo": "Distingue desvalor de acción (cómo se actuó) y desvalor de resultado (qué daño se causó); la diapositiva los pregunta juntos. Y la antijuridicidad tiene un lado formal (contradice la norma) y uno material (lesiona el bien jurídico).",
+  "terminos": [
+   "antijuridicidad",
+   "causa-justificacion",
+   "legitima-defensa",
+   "estado-necesidad",
+   "exceso-defensa",
+   "bien-juridico",
+   "desvalor-accion",
+   "injusto-penal"
+  ]
+ },
+ "penal:la_culpabilidad": {
+  "corto": "La culpabilidad pregunta si se le puede reprochar el hecho a esa persona: si podía entender lo que hacía y sabía que estaba prohibido.",
+  "texto": [
+   "El art. 34 del COIP exige dos cosas: que la persona sea imputable y que actúe conociendo la antijuridicidad de su conducta. La guía añade un tercer elemento doctrinal, la exigibilidad de otra conducta, que no tiene artículo propio en el COIP.",
+   "Las causas de inculpabilidad (35) son el error de prohibición invencible y el trastorno mental, ambos comprobados. Si el error era vencible, la pena mínima baja en un tercio. Con trastorno mental que impide comprender o determinarse no hay responsabilidad y cabe medida de seguridad; si solo la disminuye, se atenúa en un tercio (36).",
+   "La embriaguez o intoxicación (37) solo exime si fue fortuita y completa; si fue fortuita e incompleta atenúa; si no fue fortuita no cambia nada; si fue premeditada para delinquir agrava. Los menores de 18 van al Código de la Niñez y Adolescencia (38)."
+  ],
+  "ejemplo": "Una persona con un brote psicótico agrede a un vecino creyendo que es un enemigo. Hay injusto (lesiones sin justificación), pero no culpabilidad: no podía comprender lo que hacía.",
+  "ojo": "Este tema se armó con el COIP y la guía, sin clase. El docente lo explica el 9-dic: revisa ahí cómo enfoca la exigibilidad de otra conducta.",
+  "terminos": [
+   "culpabilidad",
+   "imputabilidad",
+   "error-prohibicion",
+   "inculpabilidad",
+   "trastorno-mental",
+   "exigibilidad"
+  ]
+ },
+ "penal:la_participacion_en_la_infraccion": {
+  "corto": "En un delito con varias personas, el COIP solo reconoce autores y cómplices. La pregunta clave: sin el aporte de esa persona, ¿el delito se habría cometido igual?",
+  "texto": [
+   "El art. 41 dice que se participa como autor o como cómplice. La doctrina explica la autoría con el dominio del hecho: domina la acción quien la ejecuta (autoría directa), domina la voluntad de otro quien lo usa como instrumento (autoría mediata) y comparte el dominio quien se reparte las tareas con otros (coautoría).",
+   "Autoría directa (42.1): cometer el hecho de manera directa e inmediata, o no impedirlo teniendo el deber jurídico. Autoría mediata (42.2): instigar cuando eso determinó el delito, ordenar valiéndose de otros con precio o promesa, obligar con violencia o amenaza, o tener poder de mando en la organización. Coautoría (42.3): un aporte principal sin el cual no habría podido cometerse.",
+   "El cómplice (43) coopera con actos secundarios, anteriores o simultáneos, sin los cuales el delito igual se habría cometido; recibe de un tercio a la mitad de la pena del autor y no existe en delitos culposos. Rige la accesoriedad limitada: basta que el hecho principal sea típico y antijurídico."
+  ],
+  "ejemplo": "Dos personas asaltan un local: una amenaza y otra vacía la caja (coautores). Un amigo les prestó una moto que no era indispensable para huir (cómplice). Quien los convenció y planeó el robo es autor mediato por instigación.",
+  "ojo": "El encubrimiento ya no es una forma de participación en el COIP. Y la instigación, que la doctrina ve como participación, el COIP la trata como autoría mediata (42.2.a).",
+  "terminos": [
+   "autor",
+   "autoria-directa",
+   "autoria-mediata",
+   "coautoria",
+   "complicidad",
+   "dominio-hecho",
+   "accesoriedad-limitada",
+   "instigacion"
+  ]
+ },
+ "procesal:aplicacion_y_diferencias_entre_procedimiento_ordinario_y_sumario": {
+  "corto": "El ordinario es la vía general y más larga, con dos audiencias. El sumario es la vía rápida, con una audiencia única, y solo sirve para lo que la ley enumera.",
+  "texto": [
+   "El ordinario (art. 289 del COGEP) sirve para toda pretensión que no tenga un trámite especial, como la prescripción adquisitiva o la resolución de un contrato. El sumario (332) solo procede en los casos de la lista: acciones posesorias, obra nueva, servidumbres, linderos con oposición, alimentos, divorcio contencioso, despido de mujeres embarazadas o en lactancia y de dirigentes sindicales, honorarios, entre otros.",
+   "Diferencias que más se preguntan: en el ordinario se contesta en 30 días; en el sumario, en 15 (10 en materias de niñez y en los despidos especiales; 30 si el demandado es el Estado). En el sumario no se puede reformar la demanda y la reconvención solo cabe si es conexa (333.1 y 333.2).",
+   "El ordinario tiene audiencia preliminar y audiencia de juicio. El sumario tiene una audiencia única con dos fases. En alimentos, tenencia, visitas y patria potestad, la apelación del sumario no suspende lo resuelto (333.6)."
+  ],
+  "ejemplo": "Un vecino construye una pared que tapa tu servidumbre de paso: es un sumario (332.2). Si en cambio reclamas daños por un contrato de construcción mal hecho, va por ordinario.",
+  "ojo": "La docente dijo que la extinción de alimentos no va por sumario; el fundamento está pendiente de verificar. Antes de usarlo en el examen, pregúntale de dónde sale.",
+  "terminos": [
+   "procedimiento-ordinario",
+   "procedimiento-sumario",
+   "contestacion",
+   "reconvencion",
+   "audiencia-unica",
+   "demanda"
+  ]
+ },
+ "procesal:etapas_y_audiencias_de_los_procedimientos_ordinario_y_sumario": {
+  "corto": "Primero se cita al demandado; después vienen las audiencias, donde se limpia el proceso, se intenta conciliar, se anuncia y se practica la prueba y el juez resuelve en voz alta.",
+  "texto": [
+   "La citación (arts. 53 a 57) puede ser personal, por tres boletas en días distintos, por tres publicaciones o mensajes de radio cuando no se conoce el domicilio (con declaración y certificado de Movilidad Humana), por exhorto si está en el exterior o por deprecatorio dentro del país. WhatsApp no es citación.",
+   "Audiencia preliminar del ordinario (294): excepciones previas, validez y saneamiento, fundamentos de las partes, conciliación, anuncio y admisión de la prueba, y fijación de la audiencia de juicio. Si se acoge una excepción de defecto de forma, el actor tiene 6 días para subsanar (295.2). Audiencia de juicio (297), máximo 30 días después: alegato inicial, práctica de la prueba, alegatos finales y resolución oral.",
+   "En el sumario todo ocurre en la audiencia única (333.4): en la primera fase saneamiento, puntos del debate y conciliación; en la segunda, prueba y alegatos. Contra la sentencia del ordinario cabe apelación a la Corte Provincial y luego casación."
+  ],
+  "ejemplo": "El demandado vive en España: se lo cita por exhorto. Si nadie sabe dónde está, el actor declara bajo juramento que no lo conoce, adjunta el certificado de Movilidad Humana y se lo cita por la prensa.",
+  "ojo": "La docente habló de 10 días para subsanar la demanda, pero el art. 295.2 de la copia del COGEP dice 6 días para el actor (10 son para el demandado). Responde con la norma.",
+  "terminos": [
+   "citacion",
+   "audiencia-preliminar",
+   "audiencia-juicio",
+   "audiencia-unica",
+   "saneamiento",
+   "excepcion",
+   "exhorto",
+   "deprecatorio",
+   "conciliacion"
+  ]
+ },
+ "medicina:maltrato_infantil": {
+  "corto": "El abuso sexual infantil es usar a un niño para la gratificación sexual de un adulto. La medicina legal lo documenta para probar el hecho en el juicio.",
+  "texto": [
+   "Para el Código de la Niñez, niño o niña es quien no ha cumplido 12 años; adolescente, de 12 a 18. El abuso sexual infantil es el acto en que una persona sexualmente madura, por designio o descuido, involucra a un niño bajo la edad de consentimiento para su gratificación sexual.",
+   "Puede ser con contacto (tocamientos, penetración) o sin contacto (exhibicionismo, pornografía, llamadas obscenas), y ocurrir dentro de la familia, fuera de ella o con extraños con fines comerciales. El síndrome de maltrato infantil incluye además el abuso físico, el emocional y la negligencia.",
+   "La medicina legal prueba la materialidad del hecho con examen clínico y laboratorio. Dos ideas del docente: el principio de intercambio (agresor, víctima y lugar dejan rastros entre sí) y la cadena de custodia, que garantiza que la muestra analizada es la misma que se recogió."
+  ],
+  "ejemplo": "Un tío muestra pornografía a su sobrina de 9 años sin tocarla. Es abuso sexual sin contacto, y es intrafamiliar.",
+  "ojo": "La tipificación de estos delitos es tema de Penal; en Medicina Legal se pregunta por la parte pericial: qué se examina, qué se recoge y cómo se conserva.",
+  "terminos": [
+   "abuso-sexual-infantil",
+   "sindrome-maltrato",
+   "principio-intercambio",
+   "cadena-custodia",
+   "pediatria-legal"
+  ]
+ },
+ "medicina:pericias_forenses_en_delitos_sexuales": {
+  "corto": "El examen a una víctima de violencia sexual sigue un orden fijo para no perder evidencia ni revictimizar: consentimiento, fotos, prendas, barrido, uñas, examen, hisopados y laboratorio.",
+  "texto": [
+   "Antes de empezar se explica el procedimiento con empatía, se pregunta si la persona se bañó o se cambió de ropa y se firma el consentimiento informado. Se toman fotos preliminares y la persona se desviste sobre papel blanco; cada prenda va en su propia bolsa de evidencia.",
+   "Luego se hace el barrido de cabello y vello púbico, se limpian y cortan las uñas, y se examina el cuerpo por fuera (muslos, glúteos, senos, cuello) y por dentro. Se toman hisopados vaginal, anal y oral; el docente recomienda al menos tres por zona. Al final se secan las muestras, se toma sangre en tarjeta FTA y se entrega todo con cadena de custodia.",
+   "En el laboratorio se busca la P30 (proteína del semen), después espermatozoides y por último el perfil genético para cotejar con el sospechoso."
+  ],
+  "ejemplo": "Una víctima llega a peritaje después de ducharse. Aun así se toman los hisopados y se buscan lesiones: equimosis en la cara interna de los muslos, desgarros o mordeduras pueden probar la violencia.",
+  "ojo": "Encontrar semen o P30 prueba que hubo relación sexual, no que faltó el consentimiento. La violencia se prueba con las lesiones, como recalcó el docente.",
+  "terminos": [
+   "hisopado",
+   "p30",
+   "cadena-custodia",
+   "principio-intercambio",
+   "tarjeta-fta",
+   "sexologia"
+  ]
+ },
+ "medicina:pediatria_y_obstetricia_medicolegal": {
+  "corto": "Aborto es la interrupción del embarazo con muerte del producto antes de los 180 días. La medicina legal ayuda a saber si fue espontáneo o provocado y cuánto duraba el embarazo.",
+  "texto": [
+   "El aborto criminal es la interrupción dolosa del embarazo con muerte del producto en cualquier momento de la gestación; el espontáneo se debe a infecciones, malformaciones o enfermedades de la madre. El COIP sanciona el aborto con muerte de la mujer (147), el no consentido (148) y el consentido (149); el 150 regula el aborto no punible.",
+   "La medicina legal aporta cuatro cosas: las lesiones del útero y del cuello por instrumentos, las lesiones del cuerpo fetal, el análisis de los restos en busca de fármacos abortivos cuando el embarazo es temprano, y el tiempo de embarazo según el feto y la madre.",
+   "Si el feto respiró, ya no se habla de aborto sino de la muerte de un recién nacido. Eso se prueba con las docimasias, sobre todo la hidrostática: el pulmón que respiró flota."
+  ],
+  "ejemplo": "Llega un feto con lesiones en el cuerpo y la madre tiene desgarros en el cuello uterino. Esas lesiones instrumentales orientan a un aborto provocado y no espontáneo.",
+  "ojo": "El docente dijo que el examen sale de la diapositiva del aborto. La copia del COIP y la diapositiva traen el art. 150.2 antiguo; la Corte Constitucional (34-19-IN/21) amplió el aborto no punible a todo caso de violación.",
+  "terminos": [
+   "aborto",
+   "aborto-criminal",
+   "aborto-espontaneo",
+   "docimasia",
+   "toco-ginecologia"
+  ]
+ }
 }

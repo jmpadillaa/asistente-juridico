@@ -30,7 +30,7 @@ Antes de subir: revisa el Word que elijas. La nota final sobre el uso de Claude 
 
 | Materia | Fecha | Qué estudiar |
 |---|---|---|
-| Medicina Legal | 14, 15 o 16-dic; el docente sugirió el lunes 14 a las 20:00 (sin confirmar) | Diapositiva del aborto (aspecto jurídico y médico forense) + delitos sexuales. Hoja de repaso, secciones 1 y 2 |
-| Civil II | 14-16-dic; la docente lo define el 9-dic | |
-| Penal | Mié 16-dic, en la tutoría | |
-| Procesal II | La docente habló del 19 o 20-dic; sin confirmar | |
+| Medicina Legal | Lunes 14-dic a las 18:00 (paralelo D; las 20:00 eran del paralelo B) | Diapositiva del aborto (aspecto jurídico y médico forense) + delitos sexuales. Hoja de repaso, secciones 1 y 2 |
+| Civil II | 14-16-dic; la docente lo define el 9-dic | Simulacro y flashcards de la unidad 2 |
+| Penal | Mié 16-dic, en la tutoría | Simulacro y flashcards de la unidad 2; culpabilidad se ve el 9-dic |
+| Procesal II | La docente habló del 19 o 20-dic; sin confirmar | Simulacro y flashcards de la unidad 2 |

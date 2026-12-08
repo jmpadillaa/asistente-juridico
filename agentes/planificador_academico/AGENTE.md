@@ -73,3 +73,14 @@ Antes de dar por cerrada una unidad, revisar en el calendario si algún examen c
 - Mantener el plan realista, con descansos y sin sobrecargar los días.
 - Antes de listar pendientes, consultar en Rumbo qué ya está hecho; no volver a planificar lo cerrado.
 - Guardar los planes en `salida/planes_estudio/`.
+
+## Correo institucional (todos los días)
+
+El correo institucional es el canal oficial: ahí llegan los anuncios docentes del EVA, los cambios de fecha, las convocatorias de secretaría y dirección de carrera y los avisos de la universidad. Se revisa **a diario**, y siempre al empezar una sesión de trabajo, con el conector de Gmail (es la cuenta institucional):
+
+1. Buscar lo recibido desde la última revisión (`newer_than:1d -in:sent`; si pasaron más días, ampliar el rango).
+2. Leer completos los **anuncios docentes** («Anuncios docentes» en el asunto o el enlace del EVA), los correos de **secretaría y dirección de la carrera** y los marcados como importantes. Los avisos de respuestas en los foros solo se leen si responden a una publicación del estudiante o si la docente participa.
+3. Todo cambio de fecha, formato, tutoría obligatoria o examen se registra en `salida/planes_estudio/calendario_consolidado_2026_2027.md` y se avisa al estudiante como «Cambio de indicación», con el correo de origen.
+4. Material nuevo (diapositivas, grabaciones, casos, orientaciones) se pasa a `entrada/` y al agente que corresponda.
+5. No responder, borrar ni archivar correos sin que el estudiante lo pida.
+
