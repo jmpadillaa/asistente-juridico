@@ -6,3 +6,4 @@
 *.pptx
 *.zip
 _duplicados/
+__pycache__/
