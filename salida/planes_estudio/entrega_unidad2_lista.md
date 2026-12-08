@@ -6,15 +6,15 @@ Antes de subir: revisa el Word que elijas. La nota final sobre el uso de Claude 
 
 ## Para subir al EVA
 
-| Materia | Tarea | Archivo (A o B) | Páginas A / B | Plazo | Falta de tu parte |
+| Materia | Tarea | Archivo (A o B) | Páginas A / B (con carátula) | Plazo | Falta de tu parte |
 |---|---|---|---|---|---|
-| Civil II | APE | `DerechoCivilII/Entregables_Unidad2/PDF/APE - Demanda de prescripcion extraordinaria adquisitiva de dominio - Unidad2 - A/B.pdf` | 6 / 6 | dom 13-dic | Elegir versión |
-| Civil II | AA | `AA - Mapa y video conceptual Limitaciones al dominio - Unidad2 - A/B.pdf` + el video | 5 / 4 | dom 13-dic (una sola entrega) | **Grabar el video** con el guion (`AA - Guion del video ... - A/B`) |
-| Penal | APE | `DerechoPenal/Entregables_Unidad2/PDF/APE - Informe juridico y matriz de imputacion - Robo en el local comercial - Unidad2 - A/B.pdf` | 6 / 6 | dom 13-dic | Elegir versión |
-| Penal | AA | `AA - Organizador grafico La antijuridicidad - Unidad2 - A.pdf` o `AA - Infografia La antijuridicidad - Unidad2 - B.pdf` | 4 / 4 | dom 13-dic | Elegir versión |
-| Procesal II | APE | `DerechoProcesalIINoPenal/Entregables_Unidad2/PDF/APE - Portafolio juridico procedimiento ordinario y sumario - Unidad2 - A/B.pdf` | 10 / 10 | dom 13-dic | Elegir versión |
+| Civil II | APE | `DerechoCivilII/Entregables_Unidad2/PDF/APE - Demanda de prescripcion extraordinaria adquisitiva de dominio - Unidad2 - A/B.pdf` | 7 / 7 | dom 13-dic | Elegir versión |
+| Civil II | AA | `AA - Mapa y video conceptual Limitaciones al dominio - Unidad2 - A/B.pdf` + el video | 6 / 5 | dom 13-dic (una sola entrega) | **Grabar el video** con el guion (`AA - Guion del video ... - A/B`) |
+| Penal | APE | `DerechoPenal/Entregables_Unidad2/PDF/APE - Informe juridico y matriz de imputacion - Robo en el local comercial - Unidad2 - A/B.pdf` | 6 / 7 | dom 13-dic | Elegir versión |
+| Penal | AA | `AA - Organizador grafico La antijuridicidad - Unidad2 - A.pdf` o `AA - Infografia La antijuridicidad - Unidad2 - B.pdf` | 5 / 5 | dom 13-dic | Elegir versión |
+| Procesal II | APE | `DerechoProcesalIINoPenal/Entregables_Unidad2/PDF/APE - Portafolio juridico procedimiento ordinario y sumario - Unidad2 - A/B.pdf` | 11 / 10 | dom 13-dic | Elegir versión |
 | Procesal II | AA | `AA - Storyboard juridico comparativo ordinario y sumario - Unidad2 - A/B.pdf` | 8 / 7 | mié 16-dic (la docente lo dejó abierto) | Elegir versión |
-| Medicina Legal | APE | `MedicinaLegal/Entregables_Unidad2/PDF/APE - Ficha de analisis de caso delitos sexuales - Unidad2 - A/B.pdf` | 5 / 5 | dom 13-dic | Elegir versión |
+| Medicina Legal | APE | `MedicinaLegal/Entregables_Unidad2/PDF/APE - Ficha de analisis de caso delitos sexuales - Unidad2 - A/B.pdf` | 6 / 6 | dom 13-dic | Elegir versión |
 | Medicina Legal | AA | Test en línea, no se sube archivo | n/a | dom 13-dic | Rendirlo. Repaso: `MedicinaLegal/Estudio_Unidad2/Repaso - Test AA aborto y pediatria medicolegal - Unidad2` |
 
 ## En vivo esta semana
