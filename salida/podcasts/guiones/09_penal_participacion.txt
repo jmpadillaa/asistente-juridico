@@ -1,0 +1,46 @@
+A: Estás escuchando Repaso en ruta, Derecho, cuarto ciclo. Unidad dos. Episodio nueve: Derecho Penal, la participación en la infracción.
+L: Este fue el tema del foro y del informe jurídico de la unidad, con la matriz de imputación. Y en el examen casi seguro viene un caso donde hay que clasificar a cada interviniente.
+A: Punto de partida: el artículo cuarenta y uno.
+L: Las personas participan en la infracción como autores o cómplices. Solo esas dos categorías. Y agrega: las circunstancias que limitan o agravan la responsabilidad de un autor o cómplice no influyen en la situación de los demás.
+A: Es decir, lo personal no se comunica.
+L: Exacto. Y un dato que dijo el docente en la clase siete: el encubrimiento ya no es una forma de participación en el COIP.
+A: Antes de ver los tipos de autor, la teoría que está detrás: el dominio del hecho.
+L: El COIP sigue un concepto restrictivo de autor: no todo el que causa es autor. Es autor quien domina el hecho. Y hay tres formas de dominio. Dominio de la acción: el autor directo, que lo hace con sus manos. Dominio de la voluntad: el autor mediato, que usa a otro. Y dominio funcional: los coautores, que se reparten el trabajo.
+A: Acción, voluntad y funcional. Ahora el artículo cuarenta y dos. Autoría directa.
+L: Dos supuestos. Letra a: quienes cometen la infracción de manera directa e inmediata. Letra b: quienes no impiden o procuran impedir que se evite su ejecución, teniendo el deber jurídico de hacerlo.
+A: Autoría mediata.
+L: Cuatro supuestos. A: quienes instigan o aconsejan a otra persona para que cometa una infracción, cuando se demuestre que eso determinó su comisión. B: quienes ordenan la comisión valiéndose de otras personas, imputables o no, mediante precio, dádiva, promesa, ofrecimiento, orden o cualquier medio fraudulento. C: quienes, por violencia física, abuso de autoridad, amenaza u otro medio coercitivo, obligan a un tercero a cometerla. Y D: quienes ejercen un poder de mando en la organización delictiva.
+A: Instigar, ordenar, obligar y mandar en la organización.
+L: Y un detalle que el docente resaltó: en doctrina la instigación es una forma de participación, pero el COIP la trata como autoría mediata. En el examen, sigue el COIP.
+A: Un ejemplo de autoría mediata.
+L: El de la diapositiva: Juan entrega a Pedro una maleta con droga, y Pedro cree que lleva ropa. Juan es autor mediato, porque usa a Pedro como instrumento. Pedro actúa en error de tipo: no sabía lo que llevaba.
+A: Coautoría.
+L: Numeral tres: quienes coadyuvan a la ejecución, de un modo principal, practicando deliberada e intencionalmente algún acto sin el cual no habría podido perpetrarse la infracción. Los elementos son: decisión común, división de tareas y dominio compartido.
+A: Y el cómplice, artículo cuarenta y tres.
+L: Responden como cómplices quienes, en forma dolosa, facilitan o cooperan con actos secundarios, anteriores o simultáneos a la ejecución, de tal forma que aun sin esos actos la infracción se habría cometido. No cabe complicidad en las infracciones culposas. Y la pena es de un tercio a la mitad de la prevista para el autor.
+A: Ahora el criterio clave que dio el docente.
+L: En una frase: sin el coautor no hay delito; sin el cómplice, sí. Fíjate que las dos normas usan la misma prueba, pero al revés. El coautor hace algo sin lo cual no habría podido perpetrarse. El cómplice hace algo sin lo cual igual se habría cometido.
+A: Y se valora según el plan concreto.
+L: Sí. El docente puso el caso de Rafael, que viola a la víctima, y Ulises, que vigila la puerta. Si lo acordaron y sin la vigilancia el plan no funcionaba, Ulises es coautor. Si su aporte era secundario y el hecho se habría cometido igual, es cómplice.
+A: El ejemplo del robo de la diapositiva.
+L: Juan inmoviliza a la víctima y Pedro sustrae: coautores, se reparten las tareas principales. Carlos ayuda en algo secundario: cómplice. Y Andrés solo conocía el plan, sin aportar nada ni tener deber de impedirlo: es impune. El mero conocimiento no es punible.
+A: Y el cálculo de la pena del cómplice.
+L: Si al autor le corresponden doce años, al cómplice, de un tercio a la mitad: de cuatro a seis años.
+A: Último concepto: accesoriedad limitada.
+L: La participación depende de un hecho principal que debe ser típico y antijurídico, pero no necesariamente culpable. Si el autor es inimputable, el cómplice igual responde.
+A: Ojo de examen.
+L: Uno: diferencia entre coautor y cómplice, con la frase del docente. Dos: las cuatro formas de autoría mediata. Tres: pena del cómplice, un tercio a la mitad. Cuatro: no hay complicidad en los culposos.
+A: Preguntas rápidas.
+A: Primera. Un jefe de banda ordena un sicariato desde la cárcel. ¿Qué es?
+[PAUSA]
+L: Autor mediato: ejerce poder de mando en la organización delictiva, o bien ordena valiéndose de otros, artículo cuarenta y dos, numeral dos.
+A: Segunda. Alguien presta su carro sabiendo que se usará para un robo, pero los ladrones tenían otros medios. ¿Coautor o cómplice?
+[PAUSA]
+L: Cómplice: aporte doloso y secundario; sin ese acto la infracción se habría cometido igual.
+A: Tercera. Pena del autor: nueve años. ¿Cuál es la del cómplice?
+[PAUSA]
+L: De un tercio a la mitad: de tres a cuatro años y medio.
+A: Cuarta. ¿Cabe complicidad en un homicidio culposo?
+[PAUSA]
+L: No. El artículo cuarenta y tres excluye la complicidad en las infracciones culposas.
+A: En el próximo episodio: la antijuridicidad y las causas de justificación.

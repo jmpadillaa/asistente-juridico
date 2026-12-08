@@ -16,3 +16,7 @@ Estructura del sílabo (semanas 7–12, 9 nov – 16 dic 2026). Actualizado el 8
 ## Actividades
 
 Foro (hecho el 6-dic), video foro (semana 11), estudio de caso con ficha (APE, hecho el 7-dic), test en el EVA (AA). **Evaluación: lunes 14 de diciembre, 18:00 (paralelo D; dicho en la semana 9).** El docente anunció que el examen sale de la diapositiva del aborto (semana 10).
+
+## Alertas
+
+- COIP art. 150.2: la copia de feb-2021 limita la violación a la mujer con discapacidad mental; la Corte Constitucional (2021) amplió a toda violación. Verificar en JURLEX (8-dic).

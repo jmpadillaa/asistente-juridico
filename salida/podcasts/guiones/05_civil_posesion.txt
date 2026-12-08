@@ -1,0 +1,42 @@
+A: Estás escuchando Repaso en ruta, Derecho, cuarto ciclo. Unidad dos. Episodio cinco: Derecho Civil dos, la posesión y sus tipos.
+L: La posesión es la puerta de entrada a la prescripción, que fue el tema del trabajo práctico de la unidad. Si entiendes bien la posesión, la prescripción sale sola.
+A: ¿Cómo la define el Código Civil?
+L: El artículo setecientos quince dice: posesión es la tenencia de una cosa determinada con ánimo de señor o dueño, sea que el dueño o el que se da por tal tenga la cosa por sí mismo, o bien por otra persona en su lugar y a su nombre. Y agrega algo muy importante: el poseedor es reputado dueño mientras otra persona no justifica serlo.
+A: Esa presunción es clave.
+L: Sí, porque quien posee no tiene que probar que es dueño. Es el otro el que debe demostrar que tiene mejor derecho.
+A: ¿Cuáles son los elementos de la posesión?
+L: Dos, que vienen del derecho romano. El corpus, que es la tenencia material de la cosa. Y el animus, que es el ánimo de señor y dueño, comportarse como dueño.
+A: Y si falta el animus, ¿qué tenemos?
+L: Mera tenencia. El ejemplo clásico es el arrendatario: tiene la casa, pero reconoce que el dueño es el arrendador. No es poseedor y nunca puede prescribir.
+A: La docente dio un ejemplo curioso sobre esto.
+L: El de unos nómadas que pasan una semana en una casa sin querer ser dueños. No hay posesión, porque no hay ánimo de dueño. En cambio, quien ocupa una casa abandonada con ánimo de dueño sí es poseedor, y puede llegar a adquirirla por prescripción.
+A: Pasemos a la clasificación. Posesión regular.
+L: Artículo setecientos diecisiete: la posesión puede ser regular o irregular. Es regular la que procede de justo título y fue adquirida de buena fe, aunque la buena fe no subsista después. Y si el título es translativo de dominio, además se requiere la tradición.
+A: Tres requisitos, entonces: justo título, buena fe inicial y, si el título es translativo, tradición.
+L: Así es. Y la posesión irregular, artículo setecientos veintitrés, es la que carece de uno o más de esos requisitos.
+A: ¿Qué es el justo título?
+L: El artículo setecientos dieciocho distingue dos clases. El título constitutivo de dominio: la ocupación, la accesión y la prescripción. Y el título translativo de dominio: los que por su naturaleza sirven para transferirlo, como la venta, la permuta o la donación entre vivos.
+A: Y el setecientos diecinueve dice qué no es justo título.
+L: No es justo título, primero, el falsificado, es decir, el que no fue otorgado por la persona que aparece. Segundo, el conferido por una persona en calidad de mandatario o representante legal de otra, sin serlo. Tercero, el que adolece de un vicio de nulidad. Y cuarto, el meramente putativo, como el del heredero aparente que no es realmente heredero.
+A: Falsificado, del falso mandatario, nulo y putativo.
+L: Esa lista es buena para memorizar. Ahora las posesiones viciosas.
+A: El artículo setecientos veinticuatro.
+L: Son posesiones viciosas la violenta y la clandestina. La violenta, artículo setecientos veinticinco, es la que se adquiere por la fuerza, y la fuerza puede ser actual o inminente, o sea, una amenaza. La clandestina, artículo setecientos veintiocho, es la que se ejerce ocultándola a quien tiene derecho a oponerse a ella.
+A: Una pregunta de razonamiento: ¿la posesión irregular sirve para algo?
+L: Sí. Aunque no sirve para la prescripción ordinaria, que exige posesión regular, sí sirve para la prescripción extraordinaria. Eso lo vemos en el próximo episodio, pero es importante conectarlo: la prescripción extraordinaria no requiere título, y la buena fe se presume.
+A: Ojo de examen.
+L: Uno: concepto de posesión y sus dos elementos. Dos: la diferencia entre poseedor y mero tenedor. Tres: los requisitos de la posesión regular. Cuatro: las dos posesiones viciosas.
+A: Preguntas rápidas.
+A: Primera. Un arrendatario vive veinte años en una casa. ¿Puede adquirirla por prescripción?
+[PAUSA]
+L: No. Es mero tenedor: reconoce dominio ajeno y le falta el ánimo de dueño.
+A: Segunda. ¿Cuáles son los requisitos de la posesión regular?
+[PAUSA]
+L: Justo título y buena fe inicial; y si el título es translativo, la tradición.
+A: Tercera. Alguien entra a un terreno amenazando al dueño con un arma. ¿Qué tipo de posesión tiene?
+[PAUSA]
+L: Posesión violenta, una de las posesiones viciosas, artículos setecientos veinticuatro y setecientos veinticinco.
+A: Cuarta. ¿Qué presume la ley a favor del poseedor?
+[PAUSA]
+L: Que es dueño, mientras otra persona no justifique serlo.
+A: En el próximo episodio: los modos de adquirir el dominio y la prescripción.

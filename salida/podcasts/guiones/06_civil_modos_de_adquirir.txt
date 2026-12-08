@@ -1,0 +1,48 @@
+A: Estás escuchando Repaso en ruta, Derecho, cuarto ciclo. Unidad dos. Episodio seis: Derecho Civil dos, los modos de adquirir el dominio.
+L: Este tema fue el del foro, es el del video foro de la semana once y la prescripción fue la base de la demanda que hicimos en el trabajo práctico. Tiene mucho peso.
+A: ¿Cuáles son los modos de adquirir el dominio?
+L: El artículo seiscientos tres del Código Civil enumera cinco: la ocupación, la accesión, la tradición, la sucesión por causa de muerte y la prescripción. Y con una reforma de dos mil veintiuno se agregó la sentencia ejecutoriada que declara la extinción de dominio.
+A: Ocupación, accesión, tradición, sucesión y prescripción. ¿Cómo se clasifican?
+L: En originarios y derivativos. Originarios son aquellos en que no hay un dueño anterior que transfiera: ocupación, accesión y prescripción. Derivativos, aquellos en que el dominio pasa de un dueño a otro: tradición y sucesión por causa de muerte.
+A: Vamos uno por uno. Ocupación.
+L: Artículo seiscientos veintidós: por la ocupación se adquiere el dominio de las cosas que no pertenecen a nadie, y cuya adquisición no está prohibida por las leyes. Ejemplo del foro: pescar un pez en alta mar.
+A: Accesión.
+L: Artículo seiscientos cincuenta y nueve: es el modo por el cual el dueño de una cosa pasa a serlo de lo que ella produce o de lo que se junta a ella. Los productos son frutos naturales o civiles. Ejemplo: el dueño de la vaca es dueño de la cría.
+A: Pero la accesión no es solo de frutos.
+L: Correcto. Hay accesión de frutos, que es lo que la cosa produce, como la cría o los arriendos; y accesión de una cosa que se junta a otra, como la accesión del suelo. El ejemplo típico es el aluvión. Artículo seiscientos sesenta y cinco: se llama aluvión el aumento que recibe la ribera del mar, de un río o de un lago, por el lento e imperceptible retiro de las aguas. Y el seiscientos sesenta y seis dice que ese terreno accede a los predios de la orilla; salvo en los puertos habilitados, donde pertenece al Estado.
+A: Cría de la vaca: accesión de frutos. Terreno que queda cuando el río se retira poco a poco: accesión del suelo, por aluvión.
+A: Tradición.
+L: Artículo seiscientos ochenta y seis: la tradición es un modo de adquirir el dominio que consiste en la entrega que el dueño hace de una cosa a otro, habiendo, por una parte, la facultad e intención de transferir el dominio, y por otra, la capacidad e intención de adquirirlo. Y lo que se dice del dominio se extiende a los demás derechos reales. Ejemplo: entregar la moto que se vendió.
+A: Sucesión por causa de muerte.
+L: Se sucede al difunto a título universal, como heredero, o a título singular, como legatario. Ejemplo: los hijos que heredan la casa de los padres.
+A: Y la prescripción, que es la más importante para el examen.
+L: Artículo dos mil trescientos noventa y dos: la prescripción es un modo de adquirir las cosas ajenas, o de extinguir las acciones y derechos ajenos, por haberse poseído las cosas o no haberse ejercido dichas acciones y derechos durante cierto tiempo, y concurriendo los demás requisitos legales.
+A: Tiene dos caras: adquisitiva y extintiva.
+L: Exacto. Nosotros estudiamos la adquisitiva. Y se divide en ordinaria y extraordinaria.
+A: La ordinaria.
+L: Requiere posesión regular no interrumpida, es decir, justo título y buena fe. Los plazos, artículo dos mil cuatrocientos ocho: tres años para los bienes muebles y cinco años para los inmuebles. Y entre ausentes, cada dos días cuentan por uno.
+A: Tres muebles, cinco inmuebles. La extraordinaria.
+L: Artículos dos mil cuatrocientos diez y dos mil cuatrocientos once. Sus reglas: cabe incluso contra un título inscrito; no requiere título alguno, basta la posesión material; la buena fe se presume de derecho; y el plazo es de quince años, contra toda persona.
+A: Quince años, sin título y contra título inscrito.
+L: Ese fue el caso de nuestra demanda: una casa comprada por documento privado, sin escritura inscrita. Como no hay justo título inscrito, no hay ordinaria; pero sí cabe la extraordinaria, si se prueban quince años de posesión pacífica, pública e ininterrumpida con ánimo de dueño.
+A: ¿Y qué vale la sentencia que declara la prescripción?
+L: Artículo dos mil cuatrocientos trece: la sentencia judicial que declara una prescripción hace las veces de escritura pública para la propiedad de bienes raíces, pero no vale contra terceros sin la competente inscripción. O sea, hay que inscribirla en el Registro de la Propiedad.
+A: Ojo de examen.
+L: Uno: los cinco modos del seiscientos tres, con concepto y ejemplo. Dos: originarios y derivativos. Tres: diferencias entre prescripción ordinaria y extraordinaria. Cuatro: los plazos: tres, cinco y quince años.
+A: Preguntas rápidas.
+A: Primera. ¿Cuáles son los modos originarios?
+[PAUSA]
+L: Ocupación, accesión y prescripción. No hay dueño anterior que transfiera.
+A: Segunda. Alguien posee una casa con justo título y buena fe. ¿En cuánto tiempo prescribe?
+[PAUSA]
+L: Cinco años: prescripción ordinaria de inmuebles.
+A: Tercera. Alguien posee un terreno sin ningún título. ¿Puede prescribir? ¿En cuánto tiempo?
+[PAUSA]
+L: Sí, por prescripción extraordinaria, en quince años. No requiere título y la buena fe se presume de derecho.
+A: Cuarta. La vaca de Ana tiene un ternero, y el río que pasa junto a su terreno se retira poco a poco y deja más orilla. ¿Qué modo opera en cada caso?
+[PAUSA]
+L: Accesión en los dos: de frutos en el ternero, y del suelo, por aluvión, en el terreno que dejó el río. Artículos seiscientos cincuenta y nueve y seiscientos sesenta y cinco.
+A: Quinta. Ganó el juicio de prescripción. ¿Qué tiene que hacer con la sentencia?
+[PAUSA]
+L: Inscribirla en el Registro de la Propiedad. Hace las veces de escritura pública, pero sin inscripción no vale contra terceros.
+A: En el próximo episodio cerramos Civil dos con las limitaciones al dominio.

@@ -1,0 +1,46 @@
+A: Estás escuchando Repaso en ruta, Derecho, cuarto ciclo. Unidad dos. Episodio trece, el último: Derecho Procesal dos, las etapas y audiencias del ordinario y del sumario.
+L: Este episodio es para escucharlo dos veces: es una secuencia, y en el examen te pueden pedir el orden exacto de la audiencia preliminar.
+A: Todo empieza con la demanda.
+L: La demanda, con los requisitos del artículo ciento cuarenta y dos. El juez la califica y, si la admite, ordena la citación.
+A: La citación. Artículo cincuenta y tres.
+L: Es el acto por el cual se le hace conocer al demandado el contenido de la demanda, o de la petición de una diligencia preparatoria, y de las providencias recaídas en ellas. Y la docente explicó varias formas.
+A: Vamos con ellas.
+L: Personal, entregando una boleta al demandado. Por boletas: tres boletas en días distintos, entregadas a un familiar o fijadas en el domicilio, con foto. Por medios de comunicación: tres publicaciones en la prensa o mensajes por radio, pero solo cuando no se conoce el domicilio, y antes hay que presentar un certificado de Movilidad Humana y probar que se hicieron averiguaciones. En el exterior: por exhorto. Y dentro del país, en otra jurisdicción: por deprecatorio, o por comisión al teniente político donde no hay unidad judicial.
+A: La docente dio el ejemplo de Malacatos.
+L: Sí: si el demandado vive en Malacatos, se comisiona al teniente político. Y advirtió dos cosas: el correo electrónico no sustituye la citación física, y un WhatsApp no es citación. También se puede comparecer dándose por citado.
+A: Ahora el ordinario, paso a paso. Contestación.
+L: Treinta días desde la última citación. La docente dio un ejemplo: si el deudor fue citado el veintisiete de noviembre y el garante el treinta de diciembre, el término corre desde el treinta de diciembre para los dos. Si el demandado reconviene, el actor tiene treinta días para contestar la reconvención.
+A: Convocatoria a la audiencia preliminar.
+L: Artículo doscientos noventa y dos: con la contestación o sin ella, el juez convoca dentro de los tres días siguientes, y la audiencia se realiza en no menos de diez ni más de veinte días. Las partes comparecen personalmente, o por procurador judicial, que es un abogado con poder notarial con cláusula para transigir, o por procurador común, que es uno de varios actores o demandados designado para representar a todos. La audiencia se puede diferir una sola vez, de mutuo acuerdo.
+A: Ahora sí, el orden de la audiencia preliminar, artículo doscientos noventa y cuatro.
+L: Primero: las excepciones previas. Segundo: la validez del proceso y el saneamiento; solo se declara nulidad si el vicio influye en la decisión o causa indefensión. Tercero: las partes exponen sus fundamentos. Cuarto: la conciliación, que es obligatoria; si es total, el acuerdo tiene valor de sentencia ejecutoriada; si es parcial, se aprueba por auto y se sigue con lo demás. También se puede derivar a mediación. Quinto: el anuncio de toda la prueba, las objeciones, la exclusión de la prueba ilegal o impertinente, la prueba de oficio y los acuerdos probatorios. Y sexto: el juez resuelve oralmente y señala la audiencia de juicio.
+A: Excepciones, saneamiento, fundamentos, conciliación, prueba y resolución. ¿Qué es un acuerdo probatorio?
+L: Cuando las partes aceptan una prueba que no está en discusión, y entonces no se practica en la audiencia. Ejemplo de la docente: el certificado de defunción.
+A: ¿Y qué pasa con las excepciones, artículo doscientos noventa y cinco?
+L: Si se acepta una excepción que no se puede subsanar, la demanda se declara sin lugar y se archiva. Si es un defecto de forma, el actor subsana en seis días y el demandado completa su contestación en diez. Si es de capacidad, personería o litisconsorcio, se concede un término de diez días. Y si el asunto es de puro derecho, se pasa directamente a los alegatos y a la resolución.
+A: Los recursos, artículo doscientos noventa y seis.
+L: Si se rechazan las excepciones, la apelación es con efecto diferido: el proceso sigue y la apelación se resuelve después. Si se acogen o se pone fin al proceso, la apelación es con efecto suspensivo.
+A: Diferido: el proceso no se detiene. Suspensivo: se detiene hasta que resuelva el superior. Ahora la audiencia de juicio.
+L: Artículo doscientos noventa y siete: en máximo treinta días desde que terminó la preliminar. Primero se lee el extracto de la preliminar. Luego, el alegato inicial de cada parte, donde se anuncia el orden en que se practicará la prueba. Después la práctica de la prueba: testigos y peritos declaran uno por uno y firman el libro. Luego los alegatos finales. El juez puede suspender para formar su convicción. Y al final resuelve oralmente.
+A: ¿Y después?
+L: Apelación ante la Corte Provincial, artículo doscientos noventa y ocho, y luego, si cabe, casación ante la Corte Nacional. Una sentencia que ya no se puede apelar causa ejecutoria: queda en firme.
+A: Ahora el sumario. Una sola audiencia.
+L: La audiencia única del artículo trescientos treinta y tres, numeral cuatro, tiene dos fases. Primera fase: saneamiento, fijación de los puntos en debate y conciliación. Segunda fase: prueba y alegatos, en este orden: debate probatorio, alegato inicial, práctica de pruebas y alegato final.
+A: O sea, el sumario junta en una audiencia lo que el ordinario reparte en dos.
+L: Exacto. La primera fase equivale a la preliminar; la segunda, a la de juicio.
+A: Ojo de examen.
+L: Uno: el orden de la audiencia preliminar. Dos: desde cuándo corre el término cuando hay varios demandados: desde la última citación. Tres: las dos fases de la audiencia única. Cuatro: las formas de citación.
+A: Preguntas rápidas.
+A: Primera. ¿Qué va primero en la audiencia preliminar: la conciliación o las excepciones previas?
+[PAUSA]
+L: Las excepciones previas. Luego saneamiento, fundamentos, conciliación y prueba.
+A: Segunda. Se rechaza una excepción previa y el demandado apela. ¿Se detiene el proceso?
+[PAUSA]
+L: No. La apelación es con efecto diferido; el proceso sigue.
+A: Tercera. ¿Qué se hace en la primera fase de la audiencia única del sumario?
+[PAUSA]
+L: Saneamiento, fijación de los puntos en debate y conciliación.
+A: Cuarta. No se conoce el domicilio del demandado. ¿Cómo se lo cita?
+[PAUSA]
+L: Por medios de comunicación, con tres publicaciones o mensajes de radio, previa prueba de que se hicieron averiguaciones y certificado de Movilidad Humana.
+A: Con esto terminamos los trece episodios de la unidad dos. Mucha suerte en los exámenes.

@@ -38,7 +38,7 @@
 20. **[Propia]** Rosa vive desde hace 16 años en un lote en Vilcabamba; lo cercó, sembró y paga los impuestos. El titular inscrito emigró en 2008 y nunca volvió. ¿Qué puede demandar, por qué procedimiento y qué debe probar?
 21. **[Propia]** Pedro compró por documento privado un terreno hace 6 años, de buena fe, y lo posee sin interrupción. ¿Puede alegar prescripción ordinaria?
 22. **[Clase, adaptado]** Don Luis dona a su hijo su edificio y se reserva el usufructo hasta su muerte. ¿Quién es el dueño? ¿Puede el hijo venderlo? ¿Puede desalojar al padre? ¿Quién cobra los arriendos?
-23. **[Propia]** Una vaca de Ana pare un ternero; un río deposita tierra en el terreno de Ana. ¿Qué modo opera?
+23. **[Propia]** Una vaca de Ana pare un ternero; el río que bordea el terreno de Ana se retira lenta e imperceptiblemente y deja más orilla. ¿Qué modo opera?
 
 ---
 
@@ -66,4 +66,4 @@
 20. Prescripción extraordinaria adquisitiva de dominio (2410-2411), por procedimiento ordinario (COGEP 289), contra el titular inscrito y presuntos interesados. Probar posesión material pública, pacífica, no interrumpida, con ánimo de dueño, por 15 años (testigos, inspección judicial, pagos, fotos). La sentencia se inscribe (2413).
 21. Dudoso: la ordinaria exige posesión regular, con justo título, buena fe y, si el título es translativo, tradición (717); para inmuebles la venta requiere escritura pública e inscripción, así que un documento privado difícilmente sirve. Sin justo título solo queda la extraordinaria (15 años).
 22. El hijo es el nudo propietario (dueño); el padre, usufructuario. El hijo puede enajenar la nuda propiedad, pero el comprador debe respetar el usufructo; no puede desalojar al padre. Los arriendos (frutos) son del usufructuario, salvo pacto.
-23. Accesión (659): de frutos (la cría) y del suelo (aluvión).
+23. Accesión (659): de frutos (la cría) y del suelo, por aluvión: aumento de la ribera por el lento e imperceptible retiro de las aguas, que accede a los predios ribereños (665-666).

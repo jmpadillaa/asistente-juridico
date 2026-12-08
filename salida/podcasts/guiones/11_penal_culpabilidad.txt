@@ -1,0 +1,44 @@
+A: Estás escuchando Repaso en ruta, Derecho, cuarto ciclo. Unidad dos. Episodio once: Derecho Penal, la culpabilidad.
+L: Es el último escalón de la teoría del delito. El docente lo ve en la clase del miércoles nueve, así que después de esa clase puede haber algo que agregar a este episodio.
+A: El concepto legal.
+L: Artículo treinta y cuatro: para que una persona sea considerada responsable penalmente deberá ser imputable y actuar con conocimiento de la antijuridicidad de su conducta.
+A: Dos elementos en la ley: imputabilidad y conocimiento de la antijuridicidad.
+L: Exacto. Y la guía agrega un tercero, de la doctrina: la exigibilidad de otra conducta. Ese no tiene artículo propio en el COIP; en doctrina se usa para casos como el miedo insuperable. Menciónalo como doctrina, no como norma.
+A: ¿Qué es la culpabilidad, en esencia?
+L: Un juicio de reproche personal por el injusto que la persona realizó. Ya sabemos que la conducta es típica y antijurídica; ahora preguntamos si se le puede reprochar a esta persona concreta.
+A: ¿Qué es la imputabilidad?
+L: La capacidad de comprender la ilicitud de la conducta y de determinarse conforme a esa comprensión. El COIP no la define directamente; se deduce, a contrario, del artículo treinta y seis.
+A: Ahora las causas de inculpabilidad, artículo treinta y cinco.
+L: No existe responsabilidad penal en los casos de error de prohibición invencible y trastorno mental, debidamente comprobados. Dos causas.
+A: El error de prohibición, artículo treinta y cinco punto uno.
+L: Existe cuando la persona, por error o ignorancia invencible, no puede prever la ilicitud de la conducta. Y tiene dos consecuencias. Si el error es invencible, no hay responsabilidad penal. Si es vencible, se aplica la pena mínima de la infracción, reducida en un tercio.
+A: No confundir con el error de tipo.
+L: Claro. En el error de tipo la persona no sabe lo que hace, como Pedro con la maleta de droga del episodio anterior. En el error de prohibición sabe lo que hace, pero cree que está permitido.
+A: El trastorno mental, artículo treinta y seis.
+L: Dos supuestos. Primero: la persona que al momento de cometer la infracción no tiene la capacidad de comprender la ilicitud de su conducta o de determinarse conforme a esa comprensión, por un trastorno mental, no es penalmente responsable. El juez le dicta una medida de seguridad. Segundo: si esa capacidad solo está disminuida, tiene responsabilidad penal atenuada en un tercio de la pena mínima.
+A: Completo: no responde, medida de seguridad. Disminuido: atenuada en un tercio.
+L: Y ahora una regla muy preguntada: la embriaguez o intoxicación, artículo treinta y siete. Salvo en los delitos de tránsito, hay cuatro reglas.
+A: Una por una.
+L: Uno: si deriva de caso fortuito y priva del conocimiento al autor, no hay responsabilidad. Por ejemplo, alguien que fue drogado sin saberlo. Dos: si deriva de caso fortuito y no es completa, pero disminuye considerablemente el conocimiento, la responsabilidad es atenuada: el mínimo de la pena, reducido en un tercio. Tres: si no deriva de caso fortuito, ni excluye, ni atenúa, ni agrava la responsabilidad. Es el caso normal de quien se emborracha voluntariamente. Cuatro: si es premeditada, para cometer la infracción o preparar una disculpa, siempre es agravante.
+A: Fortuita y completa: no responde. Fortuita incompleta: atenuada. Voluntaria: igual. Premeditada: agrava.
+L: Exacto. Y el artículo treinta y ocho: las personas menores de dieciocho años están sujetas al Código de la Niñez y Adolescencia, no al régimen penal de adultos.
+A: Ahora la comparación que más se pregunta: justificación e inculpabilidad.
+L: En una causa de justificación, como la legítima defensa, la conducta está permitida: no hay injusto. En una causa de inculpabilidad, como el trastorno mental, sí hay injusto, típico y antijurídico, pero no se le puede reprochar a la persona.
+A: ¿Y en la práctica qué cambia?
+L: Varias cosas. Contra una conducta justificada no cabe legítima defensa, porque no es una agresión ilegítima. Contra la conducta de un inimputable sí cabe, porque sigue siendo antijurídica. Y, como vimos, al inimputable se le puede imponer una medida de seguridad, y los cómplices pueden responder.
+A: Ojo de examen.
+L: Uno: los dos elementos del artículo treinta y cuatro. Dos: las dos causas de inculpabilidad. Tres: error de prohibición vencible e invencible. Cuatro: las cuatro reglas de la embriaguez. Cinco: diferencia entre justificación e inculpabilidad.
+A: Preguntas rápidas.
+A: Primera. Una persona, sin culpa suya, ignora que su conducta está prohibida, y no tenía forma de saberlo. ¿Qué pasa?
+[PAUSA]
+L: Error de prohibición invencible: no hay responsabilidad penal.
+A: Segunda. Si ese error hubiera sido vencible, ¿qué pena se aplica?
+[PAUSA]
+L: La pena mínima de la infracción, reducida en un tercio.
+A: Tercera. Alguien se emborracha en una fiesta, por su propia voluntad, y lesiona a otro. ¿La embriaguez cambia su responsabilidad?
+[PAUSA]
+L: No. Si no deriva de caso fortuito, ni excluye, ni atenúa, ni agrava.
+A: Cuarta. ¿Qué dicta el juez a una persona que no es responsable por trastorno mental?
+[PAUSA]
+L: Una medida de seguridad.
+A: Así cerramos Derecho Penal. Examen el miércoles dieciséis en la tutoría. En el próximo episodio empezamos Procesal dos con el procedimiento ordinario y el sumario.

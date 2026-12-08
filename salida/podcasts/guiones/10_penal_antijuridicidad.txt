@@ -1,0 +1,54 @@
+A: Estás escuchando Repaso en ruta, Derecho, cuarto ciclo. Unidad dos. Episodio diez: Derecho Penal, la antijuridicidad.
+L: Fue el tema del organizador gráfico de la unidad, y el docente lo trabajó en la clase diez con varios casos de legítima defensa. Seguro sale un caso.
+A: El concepto legal.
+L: Artículo veintinueve: para que la conducta penalmente relevante sea antijurídica deberá amenazar o lesionar, sin justa causa, un bien jurídico protegido por este Código.
+A: Tres claves, entonces.
+L: Una conducta típica; que amenace o lesione un bien jurídico; y que no tenga justa causa, es decir, que no esté justificada.
+A: La diapositiva dice que la tipicidad es indicio de la antijuridicidad.
+L: Sí, en latín, ratio cognoscendi. Si una conducta es típica, en principio también es antijurídica, salvo que aparezca una causa de justificación. Por eso en la práctica, la pregunta de la antijuridicidad es: ¿hay alguna causa de justificación?
+A: Antijuridicidad formal y material.
+L: Formal: la contradicción de la conducta con el ordenamiento jurídico. Material: el contenido lesivo, la afectación real de un bien jurídico. Zaffaroni dice que no son dos antijuridicidades distintas, sino dos dimensiones de la misma categoría. Ejemplo de la diapositiva: destruir el teléfono de otro sin justificación es formalmente antijurídico, porque está prohibido, y materialmente, porque afecta la propiedad.
+A: Desvalor de acción y desvalor de resultado.
+L: Desvalor de acción: se valora cómo se actuó, la forma de la conducta. Desvalor de resultado: se valora la lesión o el peligro para el bien jurídico.
+A: Y Zaffaroni distingue orden normativo y orden jurídico.
+L: El orden normativo son solo las prohibiciones. El orden jurídico incluye también los permisos. Por eso una conducta puede ser típica, porque cae en una prohibición, pero estar permitida por otra norma: esa es la causa de justificación.
+A: Vamos a las causas de justificación, artículo treinta.
+L: No existe infracción penal cuando la conducta típica está justificada por estado de necesidad o legítima defensa. Tampoco cuando se actúa en cumplimiento de una orden legítima y expresa de autoridad competente, o de un deber legal, debidamente comprobados.
+A: Cuatro causas: estado de necesidad, legítima defensa, orden legítima de autoridad y deber legal.
+L: Y la más preguntada es la legítima defensa.
+A: Artículo treinta y tres.
+L: Existe legítima defensa cuando la persona actúa en defensa de cualquier derecho, propio o ajeno, siempre que concurran tres requisitos. Uno: agresión actual e ilegítima. Dos: necesidad racional de la defensa. Tres: falta de provocación suficiente por parte de quien se defiende.
+A: Agresión actual e ilegítima, necesidad racional y falta de provocación. Ahora los casos del docente.
+L: Primero: alguien mata al ladrón que le robó hace dos años. No hay legítima defensa, porque falta la actualidad de la agresión. Eso es venganza.
+A: Segundo.
+L: Le dan cinco tiros a alguien que le pidió el celular sin arma. Falta la necesidad racional de la defensa: la respuesta es desproporcionada frente a la agresión.
+A: Tercero.
+L: Un disparo al brazo bastaba, y disparó cinco veces a la cabeza. Aquí sí había agresión, pero hubo exceso. Y el exceso tiene regla propia.
+A: Artículo treinta y uno.
+L: Quien se exceda de los límites de las causas de exclusión será sancionado con una pena reducida en un tercio de la mínima prevista en el tipo penal. Ojo: no queda impune, pero tiene una pena menor.
+A: Ahora el estado de necesidad, artículo treinta y dos.
+L: Existe cuando la persona, al proteger un derecho propio o ajeno, causa lesión o daño a otra, siempre que se reúnan tres requisitos. Uno: que el derecho protegido esté en real y actual peligro. Dos: que el resultado del acto de protección no sea mayor que la lesión o daño que se quiso evitar. Tres: que no haya otro medio practicable y menos perjudicial.
+A: Y el ejemplo de la diapositiva.
+L: Romper la ventana de un carro para salvar a una mascota que se está asfixiando adentro. Hay peligro real y actual, el daño a la ventana es menor que la muerte del animal, y si no había otra forma de sacarlo, está justificado.
+A: ¿Qué diferencia hay entre legítima defensa y estado de necesidad?
+L: En la legítima defensa respondes a una agresión ilegítima de una persona. En el estado de necesidad hay un peligro, que puede venir de cualquier fuente, y para evitarlo dañas un bien de alguien que no te agredió.
+A: ¿Y qué efectos tiene excluir la antijuridicidad?
+L: No hay injusto, no hay pena y tampoco hay participación punible, porque no hay hecho principal antijurídico. Pero puede quedar una obligación civil de reparar.
+A: Y la función limitadora que menciona la diapositiva.
+L: La antijuridicidad conecta con los principios de lesividad y mínima intervención, en los artículos tres y veintinueve del COIP; de legalidad, en el artículo setenta y seis, numeral tres de la Constitución; y de proporcionalidad, en el setenta y seis, numeral seis.
+A: Ojo de examen.
+L: Uno: el artículo veintinueve. Dos: requisitos de la legítima defensa. Tres: requisitos del estado de necesidad. Cuatro: resolver un caso diciendo si hay legítima defensa, exceso o delito.
+A: Preguntas rápidas.
+A: Primera. Un hombre encuentra al día siguiente a quien le robó y lo golpea. ¿Hay legítima defensa?
+[PAUSA]
+L: No. Falta la agresión actual. Es una reacción posterior, no una defensa.
+A: Segunda. Alguien se defiende de un agresor armado, pero sigue disparando cuando el agresor ya está en el suelo. ¿Qué pasa?
+[PAUSA]
+L: Exceso en la legítima defensa, artículo treinta y uno: pena reducida en un tercio de la mínima del tipo.
+A: Tercera. ¿Cuáles son los requisitos del estado de necesidad?
+[PAUSA]
+L: Peligro real y actual para el derecho; que el daño causado no sea mayor que el evitado; y que no haya otro medio practicable y menos perjudicial.
+A: Cuarta. ¿Puede una conducta típica estar permitida?
+[PAUSA]
+L: Sí, cuando concurre una causa de justificación. Es típica, pero no antijurídica.
+A: En el próximo episodio cerramos Penal con la culpabilidad.

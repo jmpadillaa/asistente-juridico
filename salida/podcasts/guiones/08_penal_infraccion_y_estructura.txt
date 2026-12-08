@@ -1,0 +1,42 @@
+A: Estás escuchando Repaso en ruta, Derecho, cuarto ciclo. Unidad dos. Episodio ocho: Derecho Penal, la infracción penal y la estructura escalonada.
+L: El examen de Penal es el miércoles dieciséis de diciembre, en la tutoría: primero retroalimentación a las siete de la noche y luego una media hora de evaluación. Este episodio es el mapa general de la unidad; los siguientes entran en cada pieza.
+A: Empecemos por la definición legal.
+L: Artículo dieciocho del Código Orgánico Integral Penal: infracción penal es la conducta típica, antijurídica y culpable cuya sanción se encuentra prevista en este Código.
+A: Cuatro palabras clave: conducta, típica, antijurídica y culpable.
+L: Y una quinta, que a veces se olvida: la sanción debe estar prevista en el Código. Eso es el principio de legalidad.
+A: ¿Y qué quiere decir que la teoría del delito sea escalonada?
+L: Que esas categorías funcionan como filtros sucesivos, en un orden fijo. Primero se pregunta si hay conducta. Si la hay, si es típica. Si es típica, si es antijurídica. Y si es antijurídica, si el autor es culpable. Si falla un escalón, no se pasa al siguiente: ya no hay delito.
+A: Como una escalera: no puedes saltar al cuarto peldaño sin pisar los anteriores.
+L: Exacto, y eso es lo que pide la diapositiva de la semana diez. Por ejemplo, si la conducta está justificada por legítima defensa, falla la antijuridicidad, y ya no tiene sentido analizar la culpabilidad.
+A: Primer escalón: la conducta.
+L: El artículo veintidós dice que son penalmente relevantes las acciones u omisiones que ponen en peligro o producen resultados lesivos, descriptibles y demostrables. Y agrega algo muy importante: no se puede sancionar a una persona por cuestiones de identidad, peligrosidad o características personales.
+A: Es decir, se sanciona lo que haces, no lo que eres.
+L: Exacto: derecho penal de acto, no de autor. Y el artículo veintitrés reconoce dos modalidades: acción y omisión. Además dice que no impedir un acontecimiento, cuando se tiene la obligación jurídica de impedirlo, equivale a ocasionarlo.
+A: Eso conecta con la posición de garante.
+L: Sí, artículo veintiocho: la omisión dolosa, donde quien tiene posición de garante responde como si hubiera causado el resultado. El ejemplo típico es la madre que deja de alimentar a su bebé.
+A: Segundo escalón: la tipicidad. La vimos en la unidad uno, pero recordemos lo subjetivo.
+L: Dolo y culpa. El dolo, artículo veintiséis, es conocer los elementos objetivos del tipo y ejecutar voluntariamente la conducta. La culpa, artículo veintisiete, es infringir el deber objetivo de cuidado y producir un resultado dañoso.
+A: Tercer escalón: la antijuridicidad. Y cuarto: la culpabilidad.
+L: Esas dos las vemos en episodios propios. Por ahora, la idea general: antijurídico es lo que lesiona o amenaza un bien jurídico sin justa causa. Culpable es quien es imputable y actuó sabiendo que su conducta era antijurídica.
+A: Aquí aparece un concepto que suele preguntarse: el injusto penal.
+L: El injusto penal es la conducta típica y antijurídica. Es decir, los tres primeros escalones. El delito, la infracción completa, exige además la culpabilidad.
+A: ¿Y para qué sirve distinguir injusto y delito?
+L: Para casos como este, de la diapositiva: una persona inimputable, por ejemplo con un trastorno mental grave, puede realizar un injusto, una conducta típica y antijurídica, pero no es culpable. Hay injusto, pero no hay delito; no se le impone pena, sino una medida de seguridad.
+A: Y también sirve para la participación, que es el próximo episodio.
+L: Sí. Para que haya cómplices basta con que el hecho del autor sea un injusto, típico y antijurídico, aunque el autor no sea culpable. Eso se llama accesoriedad limitada.
+A: Ojo de examen.
+L: Uno: el artículo dieciocho, literal. Dos: qué significa escalonado y el orden de los filtros. Tres: qué es el injusto penal. Cuatro: que no se sanciona por identidad, peligrosidad o características personales.
+A: Preguntas rápidas.
+A: Primera. ¿Qué es la infracción penal según el artículo dieciocho?
+[PAUSA]
+L: La conducta típica, antijurídica y culpable cuya sanción se encuentra prevista en el Código.
+A: Segunda. Si una conducta es típica pero está justificada por legítima defensa, ¿se analiza la culpabilidad?
+[PAUSA]
+L: No. Falla el escalón de la antijuridicidad y el análisis se detiene: no hay infracción.
+A: Tercera. ¿Qué es el injusto penal?
+[PAUSA]
+L: La conducta típica y antijurídica. El delito exige además culpabilidad.
+A: Cuarta. ¿Se puede sancionar a alguien por ser peligroso?
+[PAUSA]
+L: No. El artículo veintidós prohíbe sancionar por identidad, peligrosidad o características personales.
+A: En el próximo episodio: la participación, autores y cómplices.
