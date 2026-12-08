@@ -41,7 +41,7 @@ Las carpetas de `entrada` pueden llamarse distinto que las de `conocimiento` (po
 | Entrada | Agente | Después |
 |---|---|---|
 | Guía o sílabo nuevo | Analista de Guías | Gestor de Conocimiento (estructura de unidades y temas) y Planificador Académico (fechas y puntos) |
-| Transcripción o apuntes de una clase | Analista de Clases | Gestor de Conocimiento |
+| Transcripción o apuntes de una clase | Analista de Clases | Gestor de Conocimiento. Si la clase cambia fechas, formatos de entrega o evaluación: Planificador Académico (actualiza el calendario y Rumbo) |
 | Resumen de clase o tema nuevo en la base | Gestor de Conocimiento | Constructor de Material |
 | Pedido de resumen, glosario, cuadro o mapa | Constructor de Material | |
 | Pedido de preguntas, casos o simulacro | Preparador de Exámenes | |
@@ -55,6 +55,13 @@ Las carpetas de `entrada` pueden llamarse distinto que las de `conocimiento` (po
 3. Planificador Académico: arma el calendario con las fechas y los puntos.
 4. Por cada clase: Analista de Clases, luego Gestor de Conocimiento, luego Constructor de Material.
 5. Antes de cada evaluación: Preparador de Exámenes.
+
+## Seguimiento y formato de los resultados
+
+- **Rumbo** (gestor de proyectos local, `OneDrive/Documentos/python/laptop/gestor-proyectos`): ahí están los proyectos "Derecho IV · Unidad 1/2/3" con tareas, dependencias y marcas de avance. No recargar ni borrar proyectos (se pierden las marcas). Antes de decir qué está pendiente, consultar su estado; los cambios se hacen sobre las tareas existentes.
+- **Centro de estudio** (`centro_de_estudio/`): página generada con `python centro_de_estudio/construir.py` desde `conocimiento/` y `salida/`. Tras agregar material nuevo, regenerarla y republicar el mismo artifact.
+- **Textos del estudiante** (foros, informes, correos): escribir en español natural, sin los patrones de texto de IA (aplicar la skill humanizadora). Desde la unidad 2, foros, APE y AA se entregan en Word (`.docx`, con python-docx) en dos versiones con redacción distinta (A y B), y el PDF se saca desde Word cuando el estudiante lo pide (carpeta `PDF/` dentro de `Entregables_UnidadN`). El formato HTML a PDF de la unidad 1 queda como alternativa si el estudiante lo pide. Incluir el texto literal de cada pregunta y las referencias en APA 7.
+- Un trabajo se da por cerrado solo cuando el estudiante lo confirma.
 
 ## Cómo coordinar
 

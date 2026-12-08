@@ -1,18 +1,21 @@
 # Unidad 2 · Responsabilidad de la infracción
 
-Estructura del sílabo. Aún no hay clases (semanas 7–12, 9 nov – 16 dic 2026).
+Estructura del sílabo (semanas 7–12, 9 nov – 16 dic 2026). Actualizado el 8-dic-2026.
 
-## Temas (carpetas por crear cuando haya clase)
+## Temas
 
-- `la_infraccion_penal_y_la_estructura_escalonada` (arts. 18 y 19 del COIP)
-- `la_antijuridicidad` (art. 29: concepto legal, contenido formal y material, desvalor de acción y de resultado)
-- `la_culpabilidad` (imputabilidad, conocimiento de la antijuridicidad, exigibilidad de otra conducta; arts. 34 a 38)
-- `la_participacion_en_la_infraccion` (autoría directa, mediata, coautoría y complicidad; dominio del hecho; arts. 41 a 43)
+| Carpeta | Estado | Clase |
+|---|---|---|
+| `la_infraccion_penal_y_la_estructura_escalonada` | Creado (breve) | Clase 10 (inicio) |
+| `la_antijuridicidad` | Creado | Clase 10 |
+| `la_culpabilidad` | Creado **sin clase**: completar tras la tutoría del 9-dic | Pendiente |
+| `la_participacion_en_la_infraccion` | Creado | Clase 8 |
 
-## Actividades (sílabo)
+## Alertas
 
-Foro (¿qué criterio permite deslindar al coautor del cómplice?), video-foro de roles, estudio de caso con informe jurídico y matriz de imputación individualizada, infografía con nota explicativa. Evaluación: 15 y 16 dic 2026.
+- `Clase_09.txt` y las diapositivas de la semana 9 son copias de las de la semana 8.
+- La guía mostraba actividades de otra materia en esta unidad (ver `salida/analisis_guias/derecho_penal_analisis_guia.md`); el docente lo corrigió con anuncios.
 
-## Alerta
+## Actividades
 
-La guía muestra actividades de otra materia en esta unidad (ver `salida/analisis_guias/derecho_penal_analisis_guia.md`).
+Foro (hecho el 6-dic), video foro de roles (mié 9-dic; alternativa asincrónica hasta el domingo 13), APE (hecho el 7-dic), AA (hecho el 7-dic). **Evaluación: miércoles 16-dic en la tutoría (retroalimentación 19:00 y media hora de evaluación).**

@@ -28,6 +28,7 @@ Transformar el conocimiento almacenado en preguntas, ejercicios y simulacros que
 7. Crear simulacros completos.
 8. Crear bancos acumulativos de preguntas.
 9. Preparar práctica para las actividades calificadas de cada unidad.
+10. Crear flashcards (pregunta y respuesta corta, con tema y fuente) y guardarlas en `salida/flashcards/`.
 
 ## Niveles
 
@@ -49,7 +50,7 @@ Casos complejos con fundamentación.
 
 ## Qué se evalúa en cada unidad
 
-Cada unidad se califica sobre 10 puntos. Según el sílabo de Derecho Penal (verificar en cada materia):
+Cada unidad se califica sobre 10 puntos, con el mismo reparto en Penal, Procesal II y Medicina Legal (en Civil II, verificar el sílabo):
 
 | Componente | Puntos | Cómo practicarlo |
 |---|---|---|

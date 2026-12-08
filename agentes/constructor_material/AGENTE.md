@@ -39,6 +39,8 @@ Convertir resúmenes, apuntes y conocimiento almacenado en recursos prácticos p
 - Mapa Conceptual Textual
 - Temas Prioritarios para Examen
 
+Se guardan en `salida/material_estudio/<Materia>/` (la carpeta usa el nombre de `entrada/guias/`, p. ej. `DerechoCivilII`). Los entregables del estudiante van en `Entregables_UnidadN/`, con su `PDF/`.
+
 ## Material para actividades calificadas
 
 Cada unidad tiene actividades con puntaje. El agente puede preparar apoyo para ellas, sin redactar el trabajo en lugar del estudiante.

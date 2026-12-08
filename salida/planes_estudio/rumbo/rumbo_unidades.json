@@ -1,0 +1,1760 @@
+[
+ {
+  "nombre": "Derecho IV · Unidad 1 (cerrada)",
+  "estado": "terminado",
+  "inicio": "2026-09-28",
+  "fin": "2026-11-08",
+  "descripcion": "Entregas y estudio de la unidad 1, con los PDF entregados adjuntos.",
+  "tareas": [
+   {
+    "titulo": "Civil II · Video foro casa de María (ACD 2): pegar en el EVA",
+    "etapa": "Civil II",
+    "inicio": "2026-10-31",
+    "fin": "2026-10-31",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Civil II"
+    ],
+    "descripcion": "Entregado",
+    "subtareas": [],
+    "adjuntos": [
+     "C:\\Users\\jhonn\\OneDrive\\Documentos\\Universidad\\Derecho\\AsistenteAcademicoJuridico\\salida\\material_estudio\\DerechoCivilII\\Entregables\\ACD - Video foro Casa de Maria - UnidadI.pdf"
+    ]
+   },
+   {
+    "titulo": "Civil II · Demanda de amparo posesorio (APE): subir PDF",
+    "etapa": "Civil II",
+    "inicio": "2026-11-01",
+    "fin": "2026-11-01",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Civil II"
+    ],
+    "descripcion": "Entregado. Se evalúa en la tutoría presencial",
+    "subtareas": [],
+    "adjuntos": [
+     "C:\\Users\\jhonn\\OneDrive\\Documentos\\Universidad\\Derecho\\AsistenteAcademicoJuridico\\salida\\material_estudio\\DerechoCivilII\\Entregables\\APE - Informe demanda de amparo posesorio - Unidad I.pdf"
+    ]
+   },
+   {
+    "titulo": "Civil II · Mapa conceptual clasificación de bienes (AA): subir PDF",
+    "etapa": "Civil II",
+    "inicio": "2026-11-08",
+    "fin": "2026-11-08",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Civil II"
+    ],
+    "descripcion": "Entregado",
+    "subtareas": [],
+    "adjuntos": [
+     "C:\\Users\\jhonn\\OneDrive\\Documentos\\Universidad\\Derecho\\AsistenteAcademicoJuridico\\salida\\material_estudio\\DerechoCivilII\\Entregables\\AA - Mapa conceptual Clasificacion de los bienes - Unidad1.pdf"
+    ]
+   },
+   {
+    "titulo": "Civil II · Actividad práctica semana 6 (bienes inmuebles): subir PDF",
+    "etapa": "Civil II",
+    "inicio": "2026-11-08",
+    "fin": "2026-11-08",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Civil II"
+    ],
+    "descripcion": "Entregado",
+    "subtareas": [],
+    "adjuntos": [
+     "C:\\Users\\jhonn\\OneDrive\\Documentos\\Universidad\\Derecho\\AsistenteAcademicoJuridico\\salida\\material_estudio\\DerechoCivilII\\Entregables\\ACP - Semana 6 Clasificacion de bienes inmuebles - UnidadI.pdf"
+    ]
+   },
+   {
+    "titulo": "Civil II · Guion corto de defensa de la demanda",
+    "etapa": "Civil II",
+    "inicio": "2026-11-05",
+    "fin": "2026-11-05",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Civil II"
+    ],
+    "descripcion": "Hechos, acción, requisitos art. 962, competencia, procedimiento",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Civil II · Hoja de repaso unidad 1",
+    "etapa": "Civil II",
+    "inicio": "2026-11-03",
+    "fin": "2026-11-03",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Civil II"
+    ],
+    "descripcion": "Semana_05.pdf completa: de ahí sale el examen",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Civil II · Simulacro (casos Hacienda El Paraíso y casa de María)",
+    "etapa": "Civil II",
+    "inicio": "2026-11-03",
+    "fin": "2026-11-03",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Civil II"
+    ],
+    "descripcion": "",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Civil II · Tutoría Civil II 19h00",
+    "etapa": "Civil II",
+    "inicio": "2026-11-05",
+    "fin": "2026-11-05",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Civil II"
+    ],
+    "descripcion": "",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Civil II · Tarjetas (flashcards) segunda vuelta",
+    "etapa": "Civil II",
+    "inicio": "2026-11-06",
+    "fin": "2026-11-06",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Civil II"
+    ],
+    "descripcion": "",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Civil II · Repaso Civil II: matriz de clasificación y real frente a personal (sáb 13h30 a 14h00)",
+    "etapa": "Civil II",
+    "inicio": "2026-11-07",
+    "fin": "2026-11-07",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Civil II"
+    ],
+    "descripcion": "Mira los mapas de la página: clasificación, destino y consecuencias",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Civil II · Evaluación unidad 1",
+    "etapa": "Civil II",
+    "inicio": "2026-11-07",
+    "fin": "2026-11-07",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Civil II"
+    ],
+    "descripcion": "Sábado 7 nov, 14h00 a 16h00",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Penal · Ensayo teoría del delito (APE): subir",
+    "etapa": "Penal",
+    "inicio": "2026-11-01",
+    "fin": "2026-11-01",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Penal"
+    ],
+    "descripcion": "Entregado",
+    "subtareas": [],
+    "adjuntos": [
+     "C:\\Users\\jhonn\\OneDrive\\Documentos\\Universidad\\Derecho\\AsistenteAcademicoJuridico\\salida\\material_estudio\\DerechoPenal\\Entregables\\EnsayoAcademico-TeoriaDelDelito-UnidadI.pdf"
+    ]
+   },
+   {
+    "titulo": "Penal · Infografía tipicidad (AA): subir",
+    "etapa": "Penal",
+    "inicio": "2026-11-01",
+    "fin": "2026-11-01",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Penal"
+    ],
+    "descripcion": "Entregado",
+    "subtareas": [],
+    "adjuntos": [
+     "C:\\Users\\jhonn\\OneDrive\\Documentos\\Universidad\\Derecho\\AsistenteAcademicoJuridico\\salida\\material_estudio\\DerechoPenal\\Entregables\\Infografia-Elementos de la tipicidad-UnidadI.pdf"
+    ]
+   },
+   {
+    "titulo": "Penal · Video foro caso integrador: subir",
+    "etapa": "Penal",
+    "inicio": "2026-11-01",
+    "fin": "2026-11-01",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Penal"
+    ],
+    "descripcion": "Entregado",
+    "subtareas": [],
+    "adjuntos": [
+     "C:\\Users\\jhonn\\OneDrive\\Documentos\\Universidad\\Derecho\\AsistenteAcademicoJuridico\\salida\\material_estudio\\DerechoPenal\\Entregables\\VideoForo-CasoPractico-UnidadI.pdf"
+    ]
+   },
+   {
+    "titulo": "Penal · Hoja de repaso y resumen clase 5",
+    "etapa": "Penal",
+    "inicio": "2026-11-02",
+    "fin": "2026-11-02",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Penal"
+    ],
+    "descripcion": "El docente evalúa aplicación a casos",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Penal · Simulacro con caso integrador",
+    "etapa": "Penal",
+    "inicio": "2026-11-02",
+    "fin": "2026-11-02",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Penal"
+    ],
+    "descripcion": "",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Penal · Retroalimentación Penal",
+    "etapa": "Penal",
+    "inicio": "2026-11-04",
+    "fin": "2026-11-04",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Penal"
+    ],
+    "descripcion": "Resumen de la clase 6 en salida/resumenes/derecho_penal",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Penal · Repaso Penal: hoja de repaso, resumen clase 6 y simulacro (vie 11h30 a 13h30)",
+    "etapa": "Penal",
+    "inicio": "2026-11-06",
+    "fin": "2026-11-06",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Penal"
+    ],
+    "descripcion": "Es la primera evaluación: sábado 8h00",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Penal · Tarjetas segunda vuelta",
+    "etapa": "Penal",
+    "inicio": "2026-11-06",
+    "fin": "2026-11-06",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Penal"
+    ],
+    "descripcion": "",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Penal · Repaso Penal rápido antes de entrar (sáb 6h45 a 7h30)",
+    "etapa": "Penal",
+    "inicio": "2026-11-07",
+    "fin": "2026-11-07",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Penal"
+    ],
+    "descripcion": "Solo hoja de repaso y los cuatro filtros",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Penal · Evaluación unidad 1",
+    "etapa": "Penal",
+    "inicio": "2026-11-07",
+    "fin": "2026-11-07",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Penal"
+    ],
+    "descripcion": "Sábado 7 nov, 8h00 a 10h00",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Medicina Legal · Estudio de caso lesionología (APE): subir",
+    "etapa": "Medicina Legal",
+    "inicio": "2026-11-01",
+    "fin": "2026-11-01",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Medicina Legal"
+    ],
+    "descripcion": "Entregado",
+    "subtareas": [],
+    "adjuntos": [
+     "C:\\Users\\jhonn\\OneDrive\\Documentos\\Universidad\\Derecho\\AsistenteAcademicoJuridico\\salida\\material_estudio\\MedicinaLegal\\Entregables\\EstudioDeCaso - Lesionología médico legal - UnidadI.pdf"
+    ]
+   },
+   {
+    "titulo": "Medicina Legal · Video foro arma de fuego: subir",
+    "etapa": "Medicina Legal",
+    "inicio": "2026-11-01",
+    "fin": "2026-11-01",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Medicina Legal"
+    ],
+    "descripcion": "Entregado",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Medicina Legal · Test de 50 preguntas tanatología (AA): subir",
+    "etapa": "Medicina Legal",
+    "inicio": "2026-11-01",
+    "fin": "2026-11-01",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Medicina Legal"
+    ],
+    "descripcion": "Entregado",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Medicina Legal · Hoja de repaso y simulacro",
+    "etapa": "Medicina Legal",
+    "inicio": "2026-11-02",
+    "fin": "2026-11-02",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Medicina Legal"
+    ],
+    "descripcion": "Insistir en espasmo frente a rigidez y en los signos de corta y larga distancia",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Medicina Legal · Tarjetas",
+    "etapa": "Medicina Legal",
+    "inicio": "2026-11-04",
+    "fin": "2026-11-04",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Medicina Legal"
+    ],
+    "descripcion": "",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Medicina Legal · Confirmar si hay tutoría el 2 de nov (feriado)",
+    "etapa": "Medicina Legal",
+    "inicio": "2026-11-02",
+    "fin": "2026-11-02",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Medicina Legal"
+    ],
+    "descripcion": "",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Medicina Legal · Repaso Medicina Legal: simulacro y tarjetas (sáb 19h00 a 21h00)",
+    "etapa": "Medicina Legal",
+    "inicio": "2026-11-07",
+    "fin": "2026-11-07",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Medicina Legal"
+    ],
+    "descripcion": "Espasmo frente a rigidez, anillo de Fisch, tatuaje frente a negro de humo",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Medicina Legal · Medicina Legal: segunda vuelta y repaso final (dom 9h00 a 10h30 y 12h15 a 12h45)",
+    "etapa": "Medicina Legal",
+    "inicio": "2026-11-08",
+    "fin": "2026-11-08",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Medicina Legal"
+    ],
+    "descripcion": "",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Medicina Legal · Evaluación unidad 1",
+    "etapa": "Medicina Legal",
+    "inicio": "2026-11-08",
+    "fin": "2026-11-08",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Medicina Legal"
+    ],
+    "descripcion": "Domingo 8 nov, 13h00 a 14h00",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Procesal II · Video foro actos de proposición (3 preguntas): subir",
+    "etapa": "Procesal II",
+    "inicio": "2026-11-01",
+    "fin": "2026-11-01",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Procesal II"
+    ],
+    "descripcion": "Entregado",
+    "subtareas": [],
+    "adjuntos": [
+     "C:\\Users\\jhonn\\OneDrive\\Documentos\\Universidad\\Derecho\\AsistenteAcademicoJuridico\\salida\\material_estudio\\DerechoProcesalIINoPenal\\Entregables\\VideoForo - Los actos de proposición - UnidadI.pdf"
+    ]
+   },
+   {
+    "titulo": "Procesal II · Infografía actos de proposición (AA): subir",
+    "etapa": "Procesal II",
+    "inicio": "2026-11-01",
+    "fin": "2026-11-01",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Procesal II"
+    ],
+    "descripcion": "Entregado. Es una sola infografía",
+    "subtareas": [],
+    "adjuntos": [
+     "C:\\Users\\jhonn\\OneDrive\\Documentos\\Universidad\\Derecho\\AsistenteAcademicoJuridico\\salida\\material_estudio\\DerechoProcesalIINoPenal\\Entregables\\Infografia - Los actos de proposición - UnidadI.pdf"
+    ]
+   },
+   {
+    "titulo": "Procesal II · Informe jurídico letra de cambio (APE): subir",
+    "etapa": "Procesal II",
+    "inicio": "2026-11-01",
+    "fin": "2026-11-01",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Procesal II"
+    ],
+    "descripcion": "Entregado",
+    "subtareas": [],
+    "adjuntos": [
+     "C:\\Users\\jhonn\\OneDrive\\Documentos\\Universidad\\Derecho\\AsistenteAcademicoJuridico\\salida\\material_estudio\\DerechoProcesalIINoPenal\\Entregables\\APE - Informe juridico letra de cambio - UnidadI.pdf"
+    ]
+   },
+   {
+    "titulo": "Procesal II · Leer en el COGEP arts. 120-140, 141-169 y 233-248",
+    "etapa": "Procesal II",
+    "inicio": "2026-11-03",
+    "fin": "2026-11-03",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Procesal II"
+    ],
+    "descripcion": "Gana el texto de la norma si la diapositiva difiere",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Procesal II · Hoja de repaso y simulacro",
+    "etapa": "Procesal II",
+    "inicio": "2026-11-03",
+    "fin": "2026-11-03",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Procesal II"
+    ],
+    "descripcion": "",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Procesal II · Tarjetas",
+    "etapa": "Procesal II",
+    "inicio": "2026-11-04",
+    "fin": "2026-11-04",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Procesal II"
+    ],
+    "descripcion": "",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Procesal II · Repaso Procesal: hoja, cuadro de conclusión y correcciones al COGEP (vie 15h00 a 17h00)",
+    "etapa": "Procesal II",
+    "inicio": "2026-11-06",
+    "fin": "2026-11-06",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Procesal II"
+    ],
+    "descripcion": "Evaluación sábado 10h00, justo después de Penal",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Procesal II · Retroalimentación Procesal 19h00",
+    "etapa": "Procesal II",
+    "inicio": "2026-11-06",
+    "fin": "2026-11-06",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Procesal II"
+    ],
+    "descripcion": "No obligatoria, pero es la víspera de la evaluación",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Procesal II · Tarjetas segunda vuelta",
+    "etapa": "Procesal II",
+    "inicio": "2026-11-06",
+    "fin": "2026-11-06",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Procesal II"
+    ],
+    "descripcion": "",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Procesal II · Evaluación unidad 1",
+    "etapa": "Procesal II",
+    "inicio": "2026-11-07",
+    "fin": "2026-11-07",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Procesal II"
+    ],
+    "descripcion": "Sábado 7 nov, 10h00 a 12h00, por el link de las clases",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "General · Confirmar horarios de las cuatro evaluaciones",
+    "etapa": "General",
+    "inicio": "2026-11-06",
+    "fin": "2026-11-06",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [],
+    "descripcion": "Horarios establecidos y cargados en el calendario",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "General · Revisar que cada cuestionario del EVA abra a la hora acordada",
+    "etapa": "General",
+    "inicio": "2026-11-06",
+    "fin": "2026-11-06",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [],
+    "descripcion": "Penal, Civil II y Medicina Legal muestran otras horas en el EVA. Si no abre, escribir al docente antes de la evaluación",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Civil II · Elaborar APE, AA y ACD de Civil II",
+    "etapa": "Civil II",
+    "inicio": "2026-10-31",
+    "fin": "2026-10-31",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Civil II"
+    ],
+    "descripcion": "Archivos en salida/material_estudio/DerechoCivilII/Entregables",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Penal · Elaborar entregables de Penal",
+    "etapa": "Penal",
+    "inicio": "2026-10-31",
+    "fin": "2026-10-31",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Penal"
+    ],
+    "descripcion": "Ensayo, infografía y video foro",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Medicina Legal · Elaborar entregables de Medicina Legal",
+    "etapa": "Medicina Legal",
+    "inicio": "2026-10-31",
+    "fin": "2026-10-31",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Medicina Legal"
+    ],
+    "descripcion": "Estudio de caso, video foro y banco de 50",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Procesal II · Elaborar entregables de Procesal II",
+    "etapa": "Procesal II",
+    "inicio": "2026-10-31",
+    "fin": "2026-10-31",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [
+     "Procesal II"
+    ],
+    "descripcion": "Video foro, infografía y APE",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "General · Base de conocimiento, resúmenes, flashcards, simulacros y hojas de repaso de la unidad 1",
+    "etapa": "General",
+    "inicio": "2026-10-31",
+    "fin": "2026-10-31",
+    "estado": "hecho",
+    "prioridad": "media",
+    "etiquetas": [],
+    "descripcion": "Ver documentacion/estado_del_sistema_2026-10-31.md",
+    "subtareas": [],
+    "adjuntos": []
+   }
+  ],
+  "riesgos": []
+ },
+ {
+  "nombre": "Derecho IV · Unidad 2 (hasta el 16 dic)",
+  "estado": "activo",
+  "inicio": "2026-11-09",
+  "fin": "2026-12-16",
+  "descripcion": "Foros hasta el 6-dic, demás actividades hasta el 13-dic, evaluaciones 14-16 dic. Receso desde el 17-dic. Carpeta de trabajo: C:\\Users\\jhonn\\OneDrive\\Documentos\\Universidad\\Derecho\\AsistenteAcademicoJuridico",
+  "tareas": [
+   {
+    "titulo": "Civil II · ACD: foro sobre modos de adquirir el dominio",
+    "etapa": "Civil II",
+    "inicio": "2026-11-09",
+    "fin": "2026-12-06",
+    "prioridad": "critica",
+    "etiquetas": [
+     "Civil II",
+     "ACD"
+    ],
+    "descripcion": "ACD · 1 puntos · vence 2026-12-06.\n\nGuía de Civil II, desde la pág. 22 del PDF (texto extraído, puede traer cortes):\nObjetivo: Explicar el régimen jurídico del dominio y los modos de adquirirlo para que pueda dar diversos criterios en su práctica profesional. Tipo de Actividad Foro académico 2 Acompañamiento docente: Virtual asíncrona Participación del estudiante: Individual asíncrona Duración de la actividad: Inicio: Semana 7 Fecha: 9 de noviembre 2026 Fin: Semana 10 Fecha: 6 de diciembre 2026 Tema: Modos de adquirir el dominio Procedimiento: Prerrequisitos: - Leer en el texto básico Régimen Jurídico de los Bienes, el tema: Los modos de adquirir el dominio en el capítulo sexto. - Revisar el Código Civil Art 603. Proceso: • Capacidad de análisis: Redacte los 5 modos de adquirir la propiedad con sus respectivos conceptos y un ejemplo de cada una. • Capacidad debate: Indique los tipos de posesión que establecede la legislación civil ecuatoriana. • Capacidad de síntesis: Cuales son las diferencias fundamentales entre prescripción ordinaria y prescripción extraordinaria como modo de adquirir la propiedad. • Cierre y retroalimentación del docente al foro (participe en el video foro que se desarrollará de manera síncrona). Video foro: Participe en el video foro que se desarrollará de manera síncrona: Los modos deadquirir la propiedad. Evaluación: ",
+    "subtareas": [
+     "Leer la consigna y la bibliografía",
+     "Redactar la intervención",
+     "Publicar en el foro del EVA",
+     "Responder a compañeros",
+     "Guardar copia del texto"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Civil II · ACD: video foro, modos de adquirir el dominio (conexión obligatoria)",
+    "etapa": "Civil II",
+    "inicio": "2026-12-07",
+    "fin": "2026-12-13",
+    "prioridad": "alta",
+    "etiquetas": [
+     "Civil II",
+     "ACD"
+    ],
+    "descripcion": "ACD · 1 puntos · vence 2026-12-13.\n\nGuía de Civil II, desde la pág. 23 del PDF (texto extraído, puede traer cortes):\nObjetivo: Ejemplificar el régimen jurídico del dominio y los modos de adquirirlo para que pueda dar diversos criterios en su práctica profesional. Tipo de Actividad Video foro Acompañamiento docente: Virtual Participación del estudiante: Individual Duración de la actividad*: Inicio: Semana 11 Fecha: 7 de diciembre 2026 Fin: Semana 11 Fecha: 13 de diciembre 2026 *De acuerdo con el horario de conexión síncrona Tema: Modos de adquirir el dominio Procedimiento: Prerrequisitos: - Leer en el texto de estudio Régimen Jurídico de los Bienes, el tema: Los modos de adquirir el dominio en el capítulo sexto. - Participar en el foro asíncrono, aportando en la primera, segunda y tercera semana. Proceso: 1. El docente presenta una videoconferencia académica donde se exponen los modos de adquirir el dominio tanto el concepto como la clasificación general, tendrá una duración de 24 minutos. 2. Luego de la participación del docente; los estudiantes emiten de manera verbal o escrita sus reflexiones en torno al tema de discusión, para lo cual se destinará 12 minutos. 3. Finalmente, en los 12 minutos restantes; el docente realiza el cierre y retroalimentación del tema considerando el resultado de aprendizaje. Evaluación: ",
+    "subtareas": [
+     "Hacer las lecturas previas",
+     "Preparar mi postura con base normativa",
+     "Confirmar día y hora de la sesión",
+     "Conectarme o entregar la alternativa",
+     "Verificar que quedó registrado"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Civil II · AA: mapa conceptual de las limitaciones al dominio",
+    "etapa": "Civil II",
+    "inicio": "2026-11-09",
+    "fin": "2026-11-29",
+    "prioridad": "critica",
+    "etiquetas": [
+     "Civil II",
+     "Autónomo"
+    ],
+    "descripcion": "AA · puntaje según el sílabo · vence 2026-11-29.\n\nOJO: venció el 29 de noviembre según la guía y no encontré constancia de entrega. Revisa en el EVA: si ya la subiste, márcala como hecha.\n\nGuía de Civil II, desde la pág. 25 del PDF (texto extraído, puede traer cortes):\nObjetivo: Resumir cuales son las limitaciones al dominio para el correcto entendimiento de disposición uso y goce de las cosas. Tipo de Actividad MAPA CONCEPTUAL Duración de la actividad: Inicio: Semana 7 Fecha: 9 de noviembre 2026 Fin: Semana 9 Fecha: 29 de noviembre 2026 Acompañamiento docente: Virtual Participación del estudiante: Individual Tema: Limitaciones al dominio Procedimiento: Prerrequisitos: - Leer el tema “De las limitaciones al Dominio” ubicado en el capítulo IV del texto base de estudio “Derecho Patrimonial”. - Leer los Art 747 y siguientes del Código Civil - Participar de la videoconferencia síncrona propuesta por el docente, con el tema “Limitaciones al dominio” Proceso: Fase 1: - Buscar fuentes bibliográficas de información (libros, artículos, científicos, etc) - Seleccionar la bibliografía que contenga información relacionada con las Limitaciones al Dominio Fase 2: - Con la información seleccionada, proceda a construir un mapa conceptual sobre las limitaciones al dominio, con sus respectivos conceptos y ejemplos. Evaluación: ",
+    "subtareas": [
+     "Reunir las fuentes",
+     "Escribir el contenido",
+     "Diseñar la pieza",
+     "Citar en APA 7",
+     "Exportar a PDF y revisar",
+     "Subir al EVA"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Civil II · AA: video sobre las limitaciones al dominio",
+    "etapa": "Civil II",
+    "inicio": "2026-11-30",
+    "fin": "2026-12-13",
+    "prioridad": "alta",
+    "etiquetas": [
+     "Civil II",
+     "Autónomo"
+    ],
+    "descripcion": "AA · puntaje según el sílabo · vence 2026-12-13.\n\nGuía de Civil II, desde la pág. 26 del PDF (texto extraído, puede traer cortes):\nObjetivo: Resumir cuales son las limitaciones al dominio para el correcto entendimiento de disposición uso y goce de las cosas. Tipo de Actividad VIDEO Duración de la actividad: Inicio: Semana 10 Fecha: 30 de noviembre 2026 Fin: Semana 11 Fecha: 13 de diciembre 2026 Acompañamiento docente: Virtual Participación del estudiante: Individual Tema: Limitaciones al dominio Procedimiento: Prerrequisitos: - Leer el tema “De las limitaciones al Dominio” ubicado en el capítulo IV del texto base de estudio “Derecho Patrimonial”. - Leer los Art 747 y siguientes del Código Civil - Participar de la videoconferencia síncrona propuesta por el docente, con el tema “Limitaciones al dominio” Proceso: Fase 1: - Buscar fuentes bibliográficas de información (libros, artículos, científicos, etc) - Seleccionar la bibliografía que contenga información relacionada. Fase 2: - Con la información seleccionada, proceda a grabar video personal donde usted haga una explicación sobre: 1. -los modos de adquirir la propiedad, con sus respectivos conceptos y ejemplos. 2. - Los tipos de posesión que existe, con sus diferencias fundamentales. - Subir el link al EVA Evaluación: ",
+    "subtareas": [
+     "Reunir las fuentes",
+     "Escribir el guion",
+     "Grabar",
+     "Revisar audio y duración",
+     "Subir al EVA"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Civil II · APE: demanda sobre los modos de adquirir el dominio",
+    "etapa": "Civil II",
+    "inicio": "2026-11-09",
+    "fin": "2026-12-13",
+    "prioridad": "alta",
+    "etiquetas": [
+     "Civil II",
+     "Práctico"
+    ],
+    "descripcion": "APE · puntaje según el sílabo · vence 2026-12-13.\n\nGuía de Civil II, desde la pág. 27 del PDF (texto extraído, puede traer cortes):\nObjetivo: Distinguir cada uno de los modos de adquirir el dominio para un entendimiento y comparación entre sí con lo que se podrá dar una solución rápida a diferentes casos en el libre ejercicio. Tipo de Actividad DEMANDA Acompañamiento docente: Virtual Participación del estudiante: Individual Duración de la actividad: Inicio: Semana 7 Fecha: 9 de noviembre 2026 Fin: Semana 11 Fecha: 13 de diciembre 2026 Tema: Los modos de adquirir el dominio entre vivos. Procedimiento: Prerrequisitos: - Leer el tema “Modos de Adquirir el dominio” ubicado en el capítulo 3 del texto base de estudio “Derecho Patrimonial” - Leer los Art 747 y siguientes del Código Civil - Preparación de los insumos para la investigación (Fuentes bibliográficas, ejemplos, procesador de texto y EVA) Leer el art. 142 del COGEP y los arts. 2410 y ss del Código Civil Proceso: Fase 1: - Con la información recopilada, redacte una demanda de prescripción extraordinaria adquisitiva de dominio. Evaluación: ",
+    "subtareas": [
+     "Leer el caso y las lecturas",
+     "Hacer el esquema",
+     "Redactar el borrador",
+     "Revisar con la rúbrica",
+     "Citar en APA 7",
+     "Exportar a PDF",
+     "Subir al EVA"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Penal · ACD: foro, participación: autoría y complicidad",
+    "etapa": "Penal",
+    "inicio": "2026-11-09",
+    "fin": "2026-12-06",
+    "prioridad": "critica",
+    "etiquetas": [
+     "Penal",
+     "ACD"
+    ],
+    "descripcion": "ACD · 1 punto · vence 2026-12-06.\n\nOrientaciones del Dr. Rodas (anuncio del 25-nov), que cambian la guía:\n- Una intervención propia de 350 a 450 palabras.\n- Réplicas a al menos TRES compañeros, de 150 a 200 palabras cada una.\n- NO se pide la corrección final que menciona la guía.\n- Al menos tres fuentes oficiales o académicas verificables.\n\nPregunta: ¿Qué criterio jurídico y doctrinario permite diferenciar al coautor del cómplice en la comisión de una infracción penal, y cómo se aplica esta distinción en el ordenamiento jurídico penal ecuatoriano?\n\nLectura: Zaffaroni, Alagia y Slokar, Derecho Penal. Parte General, 2.ª ed., cap. XXIV, págs. 767-808.\nhttps://drive.google.com/file/d/172xjP15gLrpyr8hELFZEvJ5J6OPmHxb1/view\nNorma: COIP arts. 41, 42 y 43.\nAnuncio: https://eva.unl.edu.ec/mod/forum/discuss.php?d=951357",
+    "subtareas": [
+     "Descargar y leer el cap. XXIV de Zaffaroni",
+     "Leer COIP arts. 41-43",
+     "Redactar la intervención (350-450 palabras)",
+     "Publicar en el foro",
+     "Réplica 1 (150-200 palabras)",
+     "Réplica 2 (150-200 palabras)",
+     "Réplica 3 (150-200 palabras)"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Penal · ACD: video foro de roles, culpabilidad (conexión obligatoria)",
+    "etapa": "Penal",
+    "inicio": "2026-12-07",
+    "fin": "2026-12-13",
+    "prioridad": "alta",
+    "etiquetas": [
+     "Penal",
+     "ACD"
+    ],
+    "descripcion": "ACD · 1 puntos · vence 2026-12-13.\n\nGuía de Penal, desde la pág. 34 del PDF (texto extraído, puede traer cortes):\nObjetivo: Aplicar las categorías de la culpabilidad —imputabilidad, conocimiento de la antijuridicidad y exigibilidad— a un caso penal, distinguiendo el injusto del reproche personal. Tipo de actividad: Actividad colaborativa síncrona – video-foro de roles Tema: Culpabilidad y responsabilidad penal: imputabilidad y conocimiento de la antijuridicidad Producto acreditable: Participación síncrona con tesis, dos fundamentos normativos y propuesta de solución; o alternativa asincrónica equivalente: síntesis de 500 a 700 palabras y audio o video de hasta cinco minutos. Acompañamiento docente: Virtual síncrono con alternativa asincrónica equivalente. Participación del estudiante: Colaborativa en la sesión; individual en la alternativa asincrónica. Duración de la actividad: Semana 11: 07 al 13 de diciembre de 2026, conforme al horario institucional de conexión. Conexión obligatoria. Procedimiento: Preparación: consulte los artículos 34, 35, 35.1, 36, 37 y 38 del COIP en https://unl.edu.ec/universidad/biblioteca-virtual, revise el caso simulado disponible en el EVA e identifique hechos, actores, prueba pericial disponible, categorías dogmáticas en discusión y consecuencias jurídicas posibles. Modalidad síncrona: 1) Participe en el video-foro. 2) Asuma el rol asignado (defensa, fiscalía o juzgamiento). 3) Exponga una tesis y dos fundamentos normativos sobre la concurrencia o no de una causa de inculpabili dad. 4) Contraste su posición con otro participante y precise qué debería probarse en juicio. Alternativa asincrónica: revise la grabación y entregue en el EVA una síntesis de 500 a 700 palabras y un audio o video de hasta cinco minutos con la solución jurídica. No se aceptarán enlaces externos como sustituto de la entrega en el EVA. Evaluación: Rúbrica sobre 10 puntos, convertida a 1,00 punto. Modalidad síncrona: participación y argumentación 5; comprensión y solución 5. Alternativa asincrónica: cumplimiento del producto 5; comprensión y solución jurídica 5. Feedback: Grupal durante la sesión e individual en el EVA para la alternativa asincrónica. Recursos materiales: EVA, plataforma institucional de videoconferencia, caso simulado, Biblioteca Virtual UNL y JURLEX (LEXIS). Bibliografía: Ecuador, Asamblea Constituyente. Constitución de la República del Ecuador. Ecuador, Asamblea Nacional. Código Orgánico Integral Penal. Zaffaroni, E. R. Manual de Derecho Penal. Parte General. Roxin, C. Derecho Penal. Parte General, Tomo I. Albán Gómez, E. Manual de Derecho Penal Ecuatoriano, Tomo 1. ",
+    "subtareas": [
+     "Hacer las lecturas previas",
+     "Preparar mi postura con base normativa",
+     "Confirmar día y hora de la sesión",
+     "Conectarme o entregar la alternativa",
+     "Verificar que quedó registrado"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Penal · AA: infografía sobre la antijuridicidad con nota explicativa",
+    "etapa": "Penal",
+    "inicio": "2026-11-09",
+    "fin": "2026-12-13",
+    "prioridad": "alta",
+    "etiquetas": [
+     "Penal",
+     "Autónomo"
+    ],
+    "descripcion": "AA · 2 puntos · vence 2026-12-13.\n\nGuía de Penal, desde la pág. 36 del PDF (texto extraído, puede traer cortes):\nObjetivo: Analizar la antijuridicidad como categoría del delito, su contenido formal y material y su función limitadora del poder punitivo. Tipo de actividad: Infografía u organizador gráfico con nota explicativa Tema: La antijuridicidad Producto acreditable: Pieza visual legible, nota explicativa de 600 a 800 palabras y listado de cinco fuentes en formato APA 7. Acompañamiento docente: Orientación docente síncrona o asincrónica; desarrollo autónomo. Participación del estudiante: Individual asincrónica. Duración de la actividad: Inicio: 09 de noviembre de 2026. Entrega: hasta el 13 de diciembre de 2026 (mismo periodo del componente práctico experimental). Procedimiento: Elabore una infografía u organizador gráfico sobre la antijuridicidad que contenga, como mínimo: concepto legal del artículo 29 del COIP; distinción entre antijuridicidad formal y material; desvalor de acción y desvalor de resultado; relación con la tipicidad; y efectos jurídicos de su exclusión. Para el desarrollo, remítase al capítulo 18 del Manual de Derecho Pen al. Parte General de Eugenio Raúl Zaffaroni y al desarrollo de contenidos de esta unidad. Acompañe una nota explicativa de 600 a 800 palabras que justifique las relaciones representadas. Entregue el archivo en el espacio habilitado en el EVA, en formato PD F o imagen de alta resolución. Evaluación: Rúbrica sobre 10 puntos, convertida a 2,00 puntos: rigor jurídico y aplicación 4; organización y comunicación 3; fuentes e integridad académica 3. Feedback: Individual en el EVA, después de la revisión docente, sobre cada aporte del estudiante. Recursos materiales: EVA, Biblioteca Virtual UNL y JURLEX (LEXIS). Bibliografía: Ecuador, Asamblea Constituyente. Constitución de la República del Ecuador. Ecuador, Asamblea Nacional. Código Orgánico Integral Penal. Zaffaroni, E. R. Manual de Derecho Penal. Parte General. Roxin, C. Derecho Penal. Parte General, Tomo I. Albán Gómez, E. Manual de Derecho Penal Ecuatoriano, Tomo 1. ",
+    "subtareas": [
+     "Reunir las fuentes",
+     "Escribir el contenido",
+     "Diseñar la pieza",
+     "Citar en APA 7",
+     "Exportar a PDF y revisar",
+     "Subir al EVA"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Penal · APE: informe y matriz de imputación, robo en el local comercial",
+    "etapa": "Penal",
+    "inicio": "2026-11-09",
+    "fin": "2026-12-13",
+    "prioridad": "alta",
+    "etiquetas": [
+     "Penal",
+     "Práctico"
+    ],
+    "descripcion": "APE · 2,5 puntos · vence 2026-12-13. Un solo PDF: informe de 1.200 a 1.500 palabras (sin portada, matriz ni referencias) y matriz de imputación de las seis personas. APA 7.\n\nEl caso y las orientaciones completas del docente están en el archivo adjunto.\nAnuncio: https://eva.unl.edu.ec/mod/forum/discuss.php?d=951418",
+    "subtareas": [
+     "Leer caso adjunto",
+     "Leer Roxin págs. 788-811 y Zaffaroni cap. XXIV",
+     "Hechos en orden",
+     "Tipicidad",
+     "Antijuridicidad (conducta de Roberto)",
+     "Culpabilidad",
+     "Grados de participación",
+     "Penas aplicables",
+     "Matriz de las seis personas",
+     "Referencias APA 7",
+     "PDF único y subir al EVA"
+    ],
+    "adjuntos": [
+     "C:\\Users\\jhonn\\OneDrive\\Documentos\\Universidad\\Derecho\\AsistenteAcademicoJuridico\\salida\\planes_estudio\\rumbo\\Penal_APE_Unidad2_caso_y_orientaciones.md"
+    ]
+   },
+   {
+    "titulo": "Procesal II · ACD: foro, procedimiento aplicable en casos no penales",
+    "etapa": "Procesal II",
+    "inicio": "2026-11-09",
+    "fin": "2026-12-06",
+    "prioridad": "critica",
+    "etiquetas": [
+     "Procesal II",
+     "ACD"
+    ],
+    "descripcion": "ACD · 1 puntos · vence 2026-12-06.\n\nGuía de Procesal II, desde la pág. 43 del PDF (texto extraído, puede traer cortes):\nObjetivo: Analizar la estructura, finalidad y reglas de tramitación de los procedimientos ordinario y sumario, determinando su procedencia y sus diferencias mediante la interpretación del Código Orgánico General de Procesos. Tipo de Actividad Actividad 1: Foro académico Acompañamiento docente: Virtual asíncrona Participación del estudiante: Individual asíncrona Duración de la actividad: Inicio: Semana 7 Fecha: 09 de noviembre 2026 Fin: Semana 10 Fecha: 6 de diciembre 2026 Tema: Determinación del procedimiento aplicable en casos no penales. Procedimiento: Prerrequisitos: Revise los siguientes recursos: Código Orgánico General de Procesos: Artículos 289 al 298: procedimiento ordinario. Artículos 332 y 333: procedimiento sumario. Texto complementario: Principales cuestiones acerca del Código Orgánico General de Procesos en preguntas y respuestas, capítulos I y II. Desarrollo Con fundamento en la normativa y en la lectura complementaria, responda las siguientes preguntas: Capacidad de análisis: Analice las etapas del procedimiento ordinario y explique la finalidad procesal de la audiencia preliminar y de la audiencia de juicio. Señale cómo cada etapa contribuye a la resolución del conflicto y a la garantía del debido proceso. Capacidad de debate: ¿Las diferencias existentes entre el procedimiento ordinario y el procedimiento sumario garantizan una justicia más ágil sin afectar el derecho a la defensa? Presente una postura jurídica e identifique, al menos, una ventaja y una posible limitación del proced imiento sumario. Capacidad de síntesis: Elabore una conclusión comparativa sobre el procedimiento ordinario y el procedimiento sumario, considerando: -materias sometidas a cada procedimiento; -número y finalidad de las audiencias; -posibilidad de reconvención; -términos procesales; -particularidades de su tramitación. -Orientaciones para la participación La intervención deberá: -tener una extensión de entre 400 y 500 palabras; -fundamentarse en el COGEP; -citar al menos tres disposiciones legales; -incorporar una fuente doctrinaria o académica; -evitar respuestas exclusivamente descriptivas; -incluir referencias bibliográficas en normas APA, séptima edición. Cada estudiante deberá comentar de forma argumentada la participación de, al menos, un compa ñero, planteando una observación jurídica, un contraargumento o un ejemplo procesal. Nota: No se olvide de citar las fuentes de investigación utilizadas para su aporte. Adaptaciones Curriculares. • • Explicaciones simples, claras y secuenciales. • • Uso de ejemplos concretos. • • Verificación constante de comprensión. Evaluación: ",
+    "subtareas": [
+     "Leer la consigna y la bibliografía",
+     "Redactar la intervención",
+     "Publicar en el foro del EVA",
+     "Responder a compañeros",
+     "Guardar copia del texto"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Procesal II · ACD: actividad síncrona, procedimiento ordinario y sumario",
+    "etapa": "Procesal II",
+    "inicio": "2026-12-07",
+    "fin": "2026-12-13",
+    "prioridad": "alta",
+    "etiquetas": [
+     "Procesal II",
+     "ACD"
+    ],
+    "descripcion": "ACD · 1 puntos · vence 2026-12-13.\n\nGuía de Procesal II, desde la pág. 46 del PDF (texto extraído, puede traer cortes):\nObjetivo: Diferenciar el procedimiento ordinario del sumario Tipo de Actividad Actividad 2. Acompañamiento docente: Virtual síncrona Participación del estudiante: Individual síncrona Duración de la actividad*: Inicio: Semana 11 Fecha: 07 de diciembre 2026 Fin: Semana 11 Fecha: 13 de diciembre 2026 *De acuerdo con el horario de conexión síncrona Tema: El procedimiento ordinario y el procedimiento sumario. Procedimiento: Prerrequisitos: Leer el material bibliográfico que se detalla a continuación: Código Orgánico General de Procesos : https://acortar.link/CLhStQ ▪ Art. 289 al 298. ▪ Art. 332 al 333. Principales cuestiones acerca del Código Orgánico General de Procesos en preguntas y respuestas: capítulo I y II https://acortar.link/UtXKU4 Desarrollo: 1. El docente presenta una videoconferencia académica donde se expone el tema: El procedimiento ordinario y el procedimiento sumario. 2. Luego de la participación del docente; los estudiantes tienen 10 minutos para resolver un cuestionario proporcionado por el docente. 3. Finalmente, el docente realiza el cierre y retroalimentación del tema considerando el resultado de aprendizaje. Evaluación: Ver rúbrica de evaluación adjunta. Feedback: Se realizará de forma grupal durante el video foro en base a los aportes de los estudiantes. Recursos a Utilizar: Entorno virtual de aprendizaje, plataforma Zoom, neardpood Bibliografía: Código Orgánico General de Procesos: https://acortar.link/CLhStQ Principales cuestiones acerca del Código Orgánico General de Procesos en preguntas y respuestas- capítulo I y II https://acortar.link/UtXKU4 Adaptación Curricular Adaptación curricular general: Se implementarán ajustes razonables de acuerdo con las necesidades específicas del estudiante, garantizando la accesibilidad a materiales, recursos y actividades de aprendizaje; flexibilizando tiempos, formas de participación y modalidades de entrega; utilizando apoyos tecnológicos, visuales, auditivos o metodológicos cuando corresponda; y ofreciendo instrucciones claras, acompañamiento progresivo y alternativas de evaluación, sin modificar los resultados de aprendizaje previstos. ",
+    "subtareas": [
+     "Hacer las lecturas previas",
+     "Preparar mi postura con base normativa",
+     "Confirmar día y hora de la sesión",
+     "Conectarme o entregar la alternativa",
+     "Verificar que quedó registrado"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Procesal II · AA: storyboard comparativo, ordinario y sumario",
+    "etapa": "Procesal II",
+    "inicio": "2026-11-15",
+    "fin": "2026-11-29",
+    "prioridad": "critica",
+    "etiquetas": [
+     "Procesal II",
+     "Autónomo"
+    ],
+    "descripcion": "AA · 2 puntos · vence 2026-11-29.\n\nOJO: venció el 29 de noviembre según la guía y no encontré constancia de entrega. Revisa en el EVA: si ya la subiste, márcala como hecha. La tabla de la guía también habla de un autónomo del 30-nov al 13-dic: confirma el plazo.\n\nGuía de Procesal II, desde la pág. 47 del PDF (texto extraído, puede traer cortes):\nObjetivo: Diferenciar el procedimiento ordinario del sumario Tipo de Actividad Storyboard jurídico comparativo. Duración de la actividad*: Inicio: Semana 7 Fecha: 15 de noviembre 2026 Fin: Semana 9 Fecha: 29 de noviembre 2026 Acompañamiento docente: Virtual síncrona Participación del estudiante: Individual síncrona Tema: Procedimiento Ordinario y sumario Procedimiento: Revise los artículos 289 al 298 y 332 al 333 del Código Orgánico General de Procesos, así como la bibliografía establecida para la unidad. • Identifique las etapas, actuaciones procesales, términos y audiencias correspondientes al procedimiento ordinario y al procedimiento sumario. • Elabore un storyboard jurídico que represente secuencialmente el desarrollo de ambos procedimientos, desde la presentación de la demanda hasta la emisión de la resolución. • En cada escena incorpore: actuación procesal; sujeto procesal que interviene; finalidad de la actuación; término aplicable; decisión que puede adoptar el juzgador; norma jurídica que la fundamenta. • Incluya una conclusión comparativa sobre las principales diferencias entre la audiencia prelimi nar, la audiencia de juicio y la audiencia única. • Incorpore citas y referencias bibliográficas conforme a las normas APA, séptima edición. Storyboard jurídico comparativo acompañado de una conclusión argumentada. El trabajo deberá presentarse en formato PDF y cargarse en el EVA. Evaluación: ",
+    "subtareas": [
+     "Reunir las fuentes",
+     "Escribir el contenido",
+     "Diseñar la pieza",
+     "Citar en APA 7",
+     "Exportar a PDF y revisar",
+     "Subir al EVA"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Procesal II · APE: portafolio, casos y demandas ordinaria y sumaria",
+    "etapa": "Procesal II",
+    "inicio": "2026-11-09",
+    "fin": "2026-12-13",
+    "prioridad": "alta",
+    "etiquetas": [
+     "Procesal II",
+     "Práctico"
+    ],
+    "descripcion": "APE · 2,5 puntos · vence 2026-12-13.\n\nOJO: la guía imprime aquí fechas de mayo y junio de 2026 (error); vale su cronograma: hasta el 13-dic.\n\nGuía de Procesal II, desde la pág. 49 del PDF (texto extraído, puede traer cortes):\nObjetivo: Diferenciar el procedimiento ordinario del sumario Tipo de Actividad Estudio comparativo de casos y elaboración de piezas procesales. Acompañamiento docente: Virtual síncrona y asíncrona Participación del estudiante: Individual asíncrono Duración de la actividad: Inicio: Semana 7 Fecha: 18 de mayo 2026 Fin: Semana 11 Fecha: 21 de junio 2026 Tema: Aplicación del procedimiento ordinario y sumario Procedimiento: Fase previa: Dar lectura al siguiente material Código Orgánico General de Procesos : https://acortar.link/CLhStQ ▪ Art. 289 al 298. ▪ Art. 332 al 333. Principales cuestiones acerca del Código Orgánico General de Procesos en preguntas y respuestas - capítulo I y II https://acortar.link/UtXKU4 Desarrollo: Revise las disposiciones del COGEP relacionadas con los procedimientos ordinario y sumario. • Analice dos casos jurídicos: uno correspondiente al procedimiento ordinario y otro al procedimiento sumario. • En cada caso identifique: -problema jurídico; -pretensión; -partes procesales; -competencia; -procedimiento aplicable; -hechos relevantes; -medios probatorios; -etapas y audiencias correspondientes. • Determine y justifique la aplicación de, al menos, dos de las siguientes instituciones procesales: -diligencia preparatoria; -providencia preventiva; -litisconsorcio; -procuración judicial. • Redacte una demanda para el procedimiento ordinario y otra para el procedimiento sumario, cumpliendo los requisitos legales y anunciando los medios probatorios pertinentes.  Elabore una matriz comparativa que evidencie las diferencias entre ambos procedimientos respecto de su procedencia, términos, audiencias, reconvención y forma de resolución.  Presente una breve argumentación jurídica en la que justifique el procedimiento seleccionado para cada caso. Producto  Portafolio jurídico que contenga:  análisis de los dos casos;  determinación del procedimiento aplicable;  demanda de procedimiento ordinario;  demanda de procedimiento sumario;  matriz comparativa;  argumentación jurídica;  referencias bibliográficas. El documento deberá presentarse en formato PDF y cargarse en el EVA. Adaptaciones Curriculares • Sustitución de actividades complejas por equivalentes más accesibles. • Proyectos aplicados en lugar de teoría extensa. • Trabajo guiado o con apoyo. Evaluación: ",
+    "subtareas": [
+     "Leer el caso y las lecturas",
+     "Hacer el esquema",
+     "Redactar el borrador",
+     "Revisar con la rúbrica",
+     "Citar en APA 7",
+     "Exportar a PDF",
+     "Subir al EVA"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Medicina Legal · ACD: foro, medicina legal y maltrato infantil",
+    "etapa": "Medicina Legal",
+    "inicio": "2026-11-09",
+    "fin": "2026-12-06",
+    "prioridad": "critica",
+    "etiquetas": [
+     "Medicina Legal",
+     "ACD"
+    ],
+    "descripcion": "ACD · 1 puntos · vence 2026-12-06.\n\nGuía de Medicina Legal, desde la pág. 25 del PDF (texto extraído, puede traer cortes):\nObjetivo: Investigar el papel de la medicina legal en la identificación, diagnóstico y documentación del maltrato infantil, con el fin de comprender cómo contribuye a la investigación, la protección de los derechos del menor y la correcta aplicación de la justicia en casos de abuso o negligencia infantil. Tipo de Actividad Foro académico 2 Acompañamiento docente: Virtual asíncrona Participación del estudiante: Individual asíncrona Duración de la actividad: Inicio: Semana 7 Fecha: 9 de noviembre de 2026 Fin: Semana 10 Fecha: 6 de diciembre de 2026 Tema: Actuación de la Medicina legal en la investigación del maltrato infantil. Procedimiento: Prerrequisitos: - Realice la lectura comprensiva del texto “Estudio médico legal de la muerte” del autor Héctor Vázquez. (pág. 295-317) Proceso: 1. Una vez realizada la lectura, proceda a contestar las siguientes preguntas generando análisis, síntesis y debate según corresponda: Capacidad de análisis: En medicina legal,¿ Como se define al maltrato infantil?. Capacidad de debate: ¿Considera que los futuros abogados/as deban conocer las principales consideraciones medicolegales del maltrato infantil?. Capacidad de síntesis: Concluya sobre la relevancia de conocer procedimientos medicolegales en casos de maltrato infantil. Evaluación: ",
+    "subtareas": [
+     "Leer la consigna y la bibliografía",
+     "Redactar la intervención",
+     "Publicar en el foro del EVA",
+     "Responder a compañeros",
+     "Guardar copia del texto"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Medicina Legal · ACD: video foro, maltrato infantil",
+    "etapa": "Medicina Legal",
+    "inicio": "2026-12-07",
+    "fin": "2026-12-13",
+    "prioridad": "alta",
+    "etiquetas": [
+     "Medicina Legal",
+     "ACD"
+    ],
+    "descripcion": "ACD · 1 puntos · vence 2026-12-13.\n\nGuía de Medicina Legal, desde la pág. 27 del PDF (texto extraído, puede traer cortes):\nObjetivo: Investigar el papel de la medicina legal en la identificación, diagnóstico y documentación del maltrato infantil, con el fin de comprender cómo contribuye a la investigación, la protección de los derechos del menor y la correcta aplicación de la justicia en casos de abuso o negligencia infantil. Tipo de Actividad Video foro Acompañamiento docente: Virtual síncrona Participación del estudiante: Individual síncrona Duración de la actividad*: Inicio: Semana 11 Fecha: 7 de diciembre 2026 Fin: Semana 11 Fecha: 13 de diciembre 2026 *De acuerdo con el horario de conexión síncrona Tema: Actuación de la Medicina legal en la investigación del maltrato infantil. Procedimiento: Prerrequisitos: - Participar en el foro asíncrono. Proceso: - El docente presenta una videoconferencia académica donde se expone el tema “Actuación de la Medicina legal en la investigación del maltrato infantil.” - Luego de la participación del docente; los estudiantes emiten de manera verbal o escrita sus reflexiones en torno al tema de discusión. - Finalmente, el docente realiza el cierre y retroalimentación del tema considerando el resultado de aprendizaje. Evaluación: ",
+    "subtareas": [
+     "Hacer las lecturas previas",
+     "Preparar mi postura con base normativa",
+     "Confirmar día y hora de la sesión",
+     "Conectarme o entregar la alternativa",
+     "Verificar que quedó registrado"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Medicina Legal · AA: test de pediatría y obstetricia médico legal",
+    "etapa": "Medicina Legal",
+    "inicio": "2026-11-09",
+    "fin": "2026-12-13",
+    "prioridad": "alta",
+    "etiquetas": [
+     "Medicina Legal",
+     "Autónomo"
+    ],
+    "descripcion": "AA · 2 puntos · vence 2026-12-13.\n\nGuía de Medicina Legal, desde la pág. 28 del PDF (texto extraído, puede traer cortes):\nObjetivo: Analizar la aplicación de la medicina legal en pediatría y obstetricia, para comprender cómo los profesionales en estos campos contribuyen a la identificación, evaluación y documentación de evidencias relacionadas con el maltrato infantil, negligencia o complicaciones durante el embarazo y el parto. Tipo de Actividad TEST. Duración de la actividad: Inicio: Semana 7 Fecha: 9 de noviembre 2026 Fin: Semana 11 Fecha: 13 de diciembre 2026 Acompañamiento docente: Virtual síncrona y asíncrona Participación del estudiante: Individual síncrona y asíncrona Tema: Pediatria y obstetricia medicolegal. Procedimiento: Prerrequisitos: - Realice la lectura comprensiva del texto “Tratado de Medicina Legal para médicos y abogados” del autor Alejandro Basile, páginas: (605-607); (614-615); (625-642). - Revise el Código Orgánico Integral Penal; desde el artículo 147 hasta el 150. Proceso: Fase 1: - Con fundamento en la lectura, desarrolle el test que se encuentra cargado en el entorno virtual de aprendizaje. Fase 2: - Evaluación y acreditación de la tarea por parte del docente. Evaluación: ",
+    "subtareas": [
+     "Hacer las lecturas indicadas",
+     "Repasar con apuntes",
+     "Rendir el test en el EVA",
+     "Confirmar que quedó enviado"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Medicina Legal · APE: estudio de caso, pericias en delitos sexuales",
+    "etapa": "Medicina Legal",
+    "inicio": "2026-11-09",
+    "fin": "2026-12-13",
+    "prioridad": "alta",
+    "etiquetas": [
+     "Medicina Legal",
+     "Práctico"
+    ],
+    "descripcion": "APE · 2,5 puntos · vence 2026-12-13.\n\nOJO: descarga del EVA el caso y la ficha de análisis. Se sube la ficha en PDF.\n\nGuía de Medicina Legal, desde la pág. 29 del PDF (texto extraído, puede traer cortes):\nObjetivo: Conocer los procedimientos medicolegales necesarios en la investigación de delitos sexuales para una adecuada interpretación de los resultados presentados como conclusiones periciales. Tipo de Actividad Estudio de caso. Acompañamiento docente: Virtual síncrona y asíncrona. Participación del estudiante: Individual. Duración de la actividad: Inicio: Semana 7 Fecha: 9 de noviembre de 2026 Fin: Semana 11 Fecha: 13 de diciembre 2026 Tema: Pericias forenses en delitos sexuales. Procedimiento: Prerrequisitos: - Realice la lectura comprensiva del texto “Tratado de Medicina Legal para médicos y abogados” (pág. 579-594). - Leer la Resolución No. 073-FGE-2014 (Págs. 119-128; 152-154). Proceso: Fase 1: - Leer y analizar el caso propuesto: (descargue aquí) Fase 2: - Con la información proporcionada, proceda a completar la ficha de análisis de caso que se adjunta se adjunta a continuación: (descargue aquí) - Cargar la ficha en formato PDF en el entorno virtual de aprendizaje. Fase 3: - Evaluación y acreditación del trabajo práctico por parte del docente. Evaluación: ",
+    "subtareas": [
+     "Leer el caso y las lecturas",
+     "Hacer el esquema",
+     "Redactar el borrador",
+     "Revisar con la rúbrica",
+     "Citar en APA 7",
+     "Exportar a PDF",
+     "Subir al EVA"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Penal · Clases de la unidad 2: ver, descargar y resumir",
+    "etapa": "Penal",
+    "inicio": "2026-12-04",
+    "fin": "2026-12-11",
+    "prioridad": "alta",
+    "etiquetas": [
+     "Penal",
+     "Clases"
+    ],
+    "descripcion": "Enlaces de los anuncios del EVA:\n- Semana 7: https://youtube.com/live/WtOf9xw31HA\n- Semanas 8 y 9 (mismo enlace en el anuncio): https://youtube.com/live/m6vFvmAOQSc\n- Semana 10 (diapositivas: https://eva.unl.edu.ec/mod/forum/discuss.php?d=954622): https://youtube.com/live/WYDQ5KUXs1s\n\nGuardar transcripciones y diapositivas en entrada/guias/DerechoPenal/ para generar resúmenes, tarjetas y simulacro. La guía de la materia está adjunta.",
+    "subtareas": [
+     "Semana 7",
+     "Semanas 8 y 9",
+     "Semana 10",
+     "Tutoría de la semana 11",
+     "Pedir resúmenes al asistente"
+    ],
+    "adjuntos": [
+     "C:\\Users\\jhonn\\OneDrive\\Documentos\\Universidad\\Derecho\\AsistenteAcademicoJuridico\\entrada\\guias\\DerechoPenal\\Guia_Derecho_Penal.pdf"
+    ]
+   },
+   {
+    "titulo": "Penal · Repasar para la evaluación de la unidad 2",
+    "etapa": "Penal",
+    "inicio": "2026-12-09",
+    "fin": "2026-12-14",
+    "prioridad": "alta",
+    "etiquetas": [
+     "Penal",
+     "Evaluación"
+    ],
+    "descripcion": "Necesita antes las clases de la unidad 2 resumidas.",
+    "subtareas": [
+     "Resúmenes por clase",
+     "Hoja de repaso",
+     "Tarjetas",
+     "Simulacro"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Medicina Legal · Clases de la unidad 2: ver, descargar y resumir",
+    "etapa": "Medicina Legal",
+    "inicio": "2026-12-04",
+    "fin": "2026-12-11",
+    "prioridad": "alta",
+    "etiquetas": [
+     "Medicina Legal",
+     "Clases"
+    ],
+    "descripcion": "Enlaces de los anuncios del EVA:\n- Semana 8, grabación: https://drive.google.com/file/d/1MrQOqq8mqPB5b35Du8uiKC1Fd_J7pu7u/view\n- Semana 8, material: https://drive.google.com/file/d/1V4-CGrgzHpkije2hJ_6D1loAbJTaoMWn/view\n- Semana 9: https://view.genially.com/665f2510c17468001449497d\n- Semana 9, archivo: https://drive.google.com/file/d/1XeoZzxyQTQHOxDRplmBA-JLB9XMJrwyg/view\n- Semana 10: https://drive.google.com/file/d/1Spih4SUYMVXHlxW4FMSlchRdto1GJtb_/view\n- Semana 10, archivo: https://drive.google.com/file/d/1Wr4m8VgEQjQcvhZl35_FLa3uh8vpOu1N/view\n\nGuardar transcripciones y diapositivas en entrada/guias/MedicinaLegal/ para generar resúmenes, tarjetas y simulacro. La guía de la materia está adjunta.",
+    "subtareas": [
+     "Semana 8, grabación",
+     "Semana 8, material",
+     "Semana 9",
+     "Semana 9, archivo",
+     "Semana 10",
+     "Semana 10, archivo",
+     "Tutoría de la semana 11",
+     "Pedir resúmenes al asistente"
+    ],
+    "adjuntos": [
+     "C:\\Users\\jhonn\\OneDrive\\Documentos\\Universidad\\Derecho\\AsistenteAcademicoJuridico\\entrada\\guias\\MedicinaLegal\\Guia_Medicina_Legal.pdf"
+    ]
+   },
+   {
+    "titulo": "Medicina Legal · Repasar para la evaluación de la unidad 2",
+    "etapa": "Medicina Legal",
+    "inicio": "2026-12-09",
+    "fin": "2026-12-14",
+    "prioridad": "alta",
+    "etiquetas": [
+     "Medicina Legal",
+     "Evaluación"
+    ],
+    "descripcion": "Necesita antes las clases de la unidad 2 resumidas.",
+    "subtareas": [
+     "Resúmenes por clase",
+     "Hoja de repaso",
+     "Tarjetas",
+     "Simulacro"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Procesal II · Clases de la unidad 2: ver, descargar y resumir",
+    "etapa": "Procesal II",
+    "inicio": "2026-12-04",
+    "fin": "2026-12-11",
+    "prioridad": "alta",
+    "etiquetas": [
+     "Procesal II",
+     "Clases"
+    ],
+    "descripcion": "Enlaces de los anuncios del EVA:\n- Semana 7 (diapositivas: https://eva.unl.edu.ec/mod/forum/discuss.php?d=947169): https://youtube.com/live/RmjF7rD5BU4\n- Semana 9 (diapositivas: https://eva.unl.edu.ec/mod/forum/discuss.php?d=952379): https://youtube.com/live/VJs6AQN4OQ0\n\nGuardar transcripciones y diapositivas en entrada/guias/DerechoProcesalIINoPenal/ para generar resúmenes, tarjetas y simulacro. La guía de la materia está adjunta.",
+    "subtareas": [
+     "Semana 7",
+     "Semana 9",
+     "Tutoría de la semana 11",
+     "Pedir resúmenes al asistente"
+    ],
+    "adjuntos": [
+     "C:\\Users\\jhonn\\OneDrive\\Documentos\\Universidad\\Derecho\\AsistenteAcademicoJuridico\\entrada\\guias\\DerechoProcesalIINoPenal\\GUIA DERECHO PROCESAL NO PENAL II.pdf"
+    ]
+   },
+   {
+    "titulo": "Procesal II · Repasar para la evaluación de la unidad 2",
+    "etapa": "Procesal II",
+    "inicio": "2026-12-09",
+    "fin": "2026-12-14",
+    "prioridad": "alta",
+    "etiquetas": [
+     "Procesal II",
+     "Evaluación"
+    ],
+    "descripcion": "Necesita antes las clases de la unidad 2 resumidas.",
+    "subtareas": [
+     "Resúmenes por clase",
+     "Hoja de repaso",
+     "Tarjetas",
+     "Simulacro"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Civil II · Clases de la unidad 2: ver, descargar y resumir",
+    "etapa": "Civil II",
+    "inicio": "2026-12-04",
+    "fin": "2026-12-11",
+    "prioridad": "alta",
+    "etiquetas": [
+     "Civil II",
+     "Clases"
+    ],
+    "descripcion": "Enlaces de los anuncios del EVA:\n- Semana 9, dominio o propiedad: https://youtube.com/live/rU9jOqfp38c\n\nGuardar transcripciones y diapositivas en entrada/guias/DerechoCivilII/ para generar resúmenes, tarjetas y simulacro. La guía de la materia está adjunta.",
+    "subtareas": [
+     "Semana 9, dominio o propiedad",
+     "Tutoría de la semana 11",
+     "Pedir resúmenes al asistente"
+    ],
+    "adjuntos": [
+     "C:\\Users\\jhonn\\OneDrive\\Documentos\\Universidad\\Derecho\\AsistenteAcademicoJuridico\\entrada\\guias\\DerechoCivilII\\Guia_Derecho_Civil_II.pdf"
+    ]
+   },
+   {
+    "titulo": "Civil II · Repasar para la evaluación de la unidad 2",
+    "etapa": "Civil II",
+    "inicio": "2026-12-09",
+    "fin": "2026-12-13",
+    "prioridad": "alta",
+    "etiquetas": [
+     "Civil II",
+     "Evaluación"
+    ],
+    "descripcion": "Necesita antes las clases de la unidad 2 resumidas.",
+    "subtareas": [
+     "Resúmenes por clase",
+     "Hoja de repaso",
+     "Tarjetas",
+     "Simulacro"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Civil II · Evaluación de la unidad 2",
+    "etapa": "Civil II",
+    "inicio": "2026-12-14",
+    "fin": "2026-12-14",
+    "hito": true,
+    "prioridad": "critica",
+    "etiquetas": [
+     "Civil II",
+     "Evaluación"
+    ],
+    "descripcion": "3,5 puntos. Civil II: entre el 14 y el 16 de diciembre; confirma día y hora en el EVA.",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Penal · Evaluación de la unidad 2",
+    "etapa": "Penal",
+    "inicio": "2026-12-15",
+    "fin": "2026-12-15",
+    "hito": true,
+    "prioridad": "critica",
+    "etiquetas": [
+     "Penal",
+     "Evaluación"
+    ],
+    "descripcion": "3,5 puntos. Presencial, 15 o 16 de diciembre; confirma día y hora.",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Procesal II · Evaluación de la unidad 2",
+    "etapa": "Procesal II",
+    "inicio": "2026-12-15",
+    "fin": "2026-12-15",
+    "hito": true,
+    "prioridad": "critica",
+    "etiquetas": [
+     "Procesal II",
+     "Evaluación"
+    ],
+    "descripcion": "3,5 puntos. Presencial, 15 o 16 de diciembre; confirma día y hora.",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Medicina Legal · Evaluación de la unidad 2",
+    "etapa": "Medicina Legal",
+    "inicio": "2026-12-15",
+    "fin": "2026-12-15",
+    "hito": true,
+    "prioridad": "critica",
+    "etiquetas": [
+     "Medicina Legal",
+     "Evaluación"
+    ],
+    "descripcion": "3,5 puntos. Presencial, 15 o 16 de diciembre; confirma día y hora.",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Trámite · Aclarar mi situación en prácticas preprofesionales",
+    "etapa": "Trámites",
+    "inicio": "2026-12-04",
+    "fin": "2026-12-07",
+    "prioridad": "alta",
+    "etiquetas": [],
+    "descripcion": "Un correo del 9-nov del docente Mazón avisa del retiro del aula por no cargar la carta compromiso y tu dirección está entre los destinatarios. El primer entregable vencía el 15-nov. Confirmar en el EVA si sigues inscrito y si quedó entregado.",
+    "subtareas": [
+     "Revisar el aula de prácticas en el EVA",
+     "Escribir al docente si hace falta"
+    ],
+    "adjuntos": []
+   }
+  ],
+  "riesgos": [
+   [
+    "Cuatro foros vencen el domingo 6 de diciembre",
+    4,
+    5,
+    "Hacer uno por bloque entre viernes y domingo."
+   ],
+   [
+    "Autónomos con fecha 29-nov sin constancia de entrega (Civil II y Procesal II)",
+    3,
+    4,
+    "Revisar el EVA y escribir al docente si cerró."
+   ],
+   [
+    "Casi todo lo demás vence el 13 de diciembre",
+    4,
+    5,
+    "Empezar por los trabajos de 2,5 puntos."
+   ]
+  ]
+ },
+ {
+  "nombre": "Derecho IV · Unidad 3 (4 ene a 21 feb)",
+  "estado": "planificado",
+  "inicio": "2027-01-04",
+  "fin": "2027-02-21",
+  "descripcion": "Actividades según las guías. Semana del estudiante 10-12 feb. Evaluaciones 20-21 feb. Recuperación 8-12 mar.",
+  "tareas": [
+   {
+    "titulo": "Civil II · ACD: foro, protección jurídica del dominio",
+    "etapa": "Civil II",
+    "inicio": "2027-01-04",
+    "fin": "2027-01-31",
+    "prioridad": "media",
+    "etiquetas": [
+     "Civil II",
+     "ACD"
+    ],
+    "descripcion": "ACD · 1 puntos · vence 2027-01-31.\n\nGuía de Civil II, desde la pág. 36 del PDF (texto extraído, puede traer cortes):\nObjetivo: Reconocer las acciones que salvaguardan el dominio para el conocimiento de la protección jurídica de los bienes Tipo de Actividad Foro académico 3 Acompañamiento docente: Virtual asíncrona Participación del estudiante: Individual asíncrona Duración de la actividad: Inicio: Semana 13 Fecha: 4 de enero del 2027 Fin: Semana 16 Fecha: 31 de enero 2027 Tema: Protección jurídica de dominio Procedimiento: Prerrequisitos: - Leer en el texto básico Régimen Jurídico de los Bienes, el tema: Protección jurídica del dominio y los demás derechos reales. Proceso: • Capacidad de análisis: Redacte las diferencias entre poseedor y tenedor. • Capacidad debate: Indique las acciones a las que tiene derecho el poseedor. • Capacidad de síntesis: Puede el tenedor llegar a adquiri r el bien que ocupa por prescripc ión extraordinaria adquisiotiva de dominio. Fundamentarà su respuesta. • Cierre y retroalimentación del docente al foro (participe en el video foro que se desarrollará de manera síncrona). Video foro: Participe en el video foro que se desarrollará de manera síncrona: La posesión. Evaluación: ",
+    "subtareas": [
+     "Leer la consigna y la bibliografía",
+     "Redactar la intervención",
+     "Publicar en el foro del EVA",
+     "Responder a compañeros",
+     "Guardar copia del texto"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Civil II · ACD: video foro, protección del dominio",
+    "etapa": "Civil II",
+    "inicio": "2027-02-01",
+    "fin": "2027-02-07",
+    "prioridad": "media",
+    "etiquetas": [
+     "Civil II",
+     "ACD"
+    ],
+    "descripcion": "ACD · 1 puntos · vence 2027-02-07.\n\nGuía de Civil II, desde la pág. 37 del PDF (texto extraído, puede traer cortes):\nObjetivo: Interpretar las acciones que salvaguardan el dominio para el conocimiento de la protección jurídica de los bienes Tipo de Actividad Video foro Acompañamiento docente: Virtual Participación del estudiante: Individual Duración de la actividad*: Inicio: Semana 17 Fecha: 1 de febrero 2027 Fin: Semana 17 Fecha: 7 de febrero 2027 *De acuerdo con los horarios de conexión síncrona Tema: Protección jurídica de dominio Procedimiento: Prerrequisitos: - Leer en el texto básico Régimen Jurídico de los Bienes, el tema: Protección jurídica del dominio y los demás derechos reales. - Participar en el foro asíncrono, aportando en la primera, segunda y tercera semana. Proceso: 1. El docente presenta una videoconferencia académica con el tema LA POSESION, tendrá una duración de 24 minutos. 2. Luego de la participación del docente; los estudiantes emiten de manera verbal o escrita sus reflexiones en torno al tema de discusión, para lo cual se destinará 12 minutos. 3. Finalmente, en los 12 minutos restantes; el docente realiza el cierre y retroalimentación del tema considerando el resultado de aprendizaje. Evaluación: ",
+    "subtareas": [
+     "Hacer las lecturas previas",
+     "Preparar mi postura con base normativa",
+     "Confirmar día y hora de la sesión",
+     "Conectarme o entregar la alternativa",
+     "Verificar que quedó registrado"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Civil II · AA: mapa conceptual de las acciones posesorias",
+    "etapa": "Civil II",
+    "inicio": "2027-01-04",
+    "fin": "2027-01-24",
+    "prioridad": "media",
+    "etiquetas": [
+     "Civil II",
+     "Autónomo"
+    ],
+    "descripcion": "AA · puntaje según el sílabo · vence 2027-01-24.\n\nGuía de Civil II, desde la pág. 39 del PDF (texto extraído, puede traer cortes):\nObjetivo: Definir las principales características de las acciones posesorias para su correcta aplicación en la práctica profesional. Tipo de Actividad MAPA CONCEPTUAL Duración de la actividad: Inicio: Semana 13 Fecha: 4 de enero 2027 Fin: Semana 15 Fecha: 24 de enero 2027 Acompañamiento docente: Virtual Participación del estudiante: Individual Tema: Concepto, características y prescripción de la acción posesoria Procedimiento: Prerrequisitos: - Leer el tema “Las acciones posesorias” y “Las acciones posesorias especiales” ubicado en el capítulo sexto y séptimo del texto base de estudio “Derecho Patrimonial”. - Leer Código Civil Art 960. - Participar de la videoconferencia síncrona propuesta por el docente, con el tema “Concepto, características y prescripción de la acción posesoria” Proceso: Fase 1: - Buscar fuentes bibliográficas de información (libros, artículos científicos, etc) - Seleccionar la bibliografía que contenga información relacionada con la acción posesoria. Fase 2: - Con la información seleccionada, proceda a construir una mapa conceptual donde indique las diferentes acciones posesorias. Evaluación: ",
+    "subtareas": [
+     "Reunir las fuentes",
+     "Escribir el contenido",
+     "Diseñar la pieza",
+     "Citar en APA 7",
+     "Exportar a PDF y revisar",
+     "Subir al EVA"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Civil II · AA: video sobre las acciones posesorias",
+    "etapa": "Civil II",
+    "inicio": "2027-01-25",
+    "fin": "2027-02-07",
+    "prioridad": "media",
+    "etiquetas": [
+     "Civil II",
+     "Autónomo"
+    ],
+    "descripcion": "AA · puntaje según el sílabo · vence 2027-02-07.\n\nGuía de Civil II, desde la pág. 40 del PDF (texto extraído, puede traer cortes):\nObjetivo: Definir las principales características de las acciones posesorias para su correcta aplicación en la práctica profesional. Tipo de Actividad VIDEO Duración de la actividad: Inicio: Semana 16 Fecha: 25 de enero 2027 Fin: Semana 17 Fecha: 7 de febrero 2027 Acompañamiento docente: Virtual Participación del estudiante: Individual Tema: Concepto, características y prescripción de la acción posesoria Procedimiento: Prerrequisitos: - Leer el tema “Las acciones posesorias” y “Las acciones posesorias especiales” ubicado en el capítulo sexto y séptimo del texto base de estudio “Derecho Patrimonial”. - Leer Código Civil Art 960. - Participar de la videoconferencia síncrona propuesta por el docente, con el tema “Concepto, características y prescripción de la acción posesoria” Proceso: Fase 1: - Buscar fuentes bibliográficas de información (libros, artículos científicos, etc) - Seleccionar la bibliografía que contenga información relacionada con la acción posesoria. Fase 2: - Con la información seleccionada, proceda a elabore un video personal donde usted haga una explicación sobre: 1. - Las clases de posesión. 2. - Los requisitos necesarios e indispensables para que proceda una acción reivindicatoria . Debe referirse a quien tiene derecho a presentar, contra quien, el tiempo para accionar, el trámite, etc. Subir el link al EVA. Evaluación: ",
+    "subtareas": [
+     "Reunir las fuentes",
+     "Escribir el guion",
+     "Grabar",
+     "Revisar audio y duración",
+     "Subir al EVA"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Civil II · APE: demanda de reivindicación",
+    "etapa": "Civil II",
+    "inicio": "2027-01-04",
+    "fin": "2027-02-07",
+    "prioridad": "media",
+    "etiquetas": [
+     "Civil II",
+     "Práctico"
+    ],
+    "descripcion": "APE · puntaje según el sílabo · vence 2027-02-07.\n\nGuía de Civil II, desde la pág. 41 del PDF (texto extraído, puede traer cortes):\nObjetivo: Conocer dentro del plano jurídico como se persigue la posesión de la cosa que le pertenece, a través de la acción reivindicatoria Tipo de Actividad DEMANDA Acompañamiento docente: Virtual Participación del estudiante: Individual Duración de la actividad: Inicio: Semana 16 Fecha: 4 de enero 2027 Fin: Semana 17 Fecha: 7 de febrero 2027 Tema: La acción de reivindicación. Procedimiento: Prerrequisitos: - Leer el tema “La acción reivindicatoria” ubicado en el capítulo decimoctavo del texto base de estudio “Régimen Jurídico de los bienes”. - Preparación de los insumos para la investigación (Fuentes bibliográficas, procesador de texto y EVA) Proceso: Lea el art. 142 del COGEP y art. 933 y ss del Código Civil. Fase 1: - Con la información recopilada, redacte una demanda de acción reivindicatoria. Evaluación: ",
+    "subtareas": [
+     "Leer el caso y las lecturas",
+     "Hacer el esquema",
+     "Redactar el borrador",
+     "Revisar con la rúbrica",
+     "Citar en APA 7",
+     "Exportar a PDF",
+     "Subir al EVA"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Penal · ACD: foro, cumplimiento del deber legal (art. 30.1 COIP)",
+    "etapa": "Penal",
+    "inicio": "2027-01-04",
+    "fin": "2027-01-31",
+    "prioridad": "media",
+    "etiquetas": [
+     "Penal",
+     "ACD"
+    ],
+    "descripcion": "ACD · 1 puntos · vence 2027-01-31.\n\nOJO: los resúmenes de la guía de Penal traen restos de otra materia; confirma la consigna en el EVA.\n\nGuía de Penal, desde la pág. 52 del PDF (texto extraído, puede traer cortes):\nObjetivo: Analizar la normativa referente al cumplimiento del deber legal de la o el servidor de la Policía Nacional y de seguridad penitenciaria, y sus límites constitucionales y convencionales. Tipo de actividad: Foro académico Tema: Cumplimiento del deber legal de la o el servidor de la Policía Nacional y de seguridad penitenciaria (art. 30.1 COIP) Producto acreditable: Intervención de 350 a 450 palabras, réplica argumentada de 150 a 200 palabras y corrección final de 120 a 180 palabras. Acompañamiento docente: Virtual asincrónico, con tutoría de orientación y retroalimentación docente. Participación del estudiante: Individual asincrónica con interacción académica entre pares. Duración de la actividad: Inicio: semana 13, 04 de enero de 2027. Fin: semana 16, 31 de enero de 2027. Procedimiento: Prerrequisitos: consulte los artículos 29, 30 y 30.1 del COIP y los artículos 66.1, 158 y 163 de la Constitución mediante la Biblioteca Virtual UNL, seleccionando JURLEX (LEXIS): https://unl.edu.ec/universidad/biblioteca-virtual. Revise los Principios Básicos sobre el Empleo de la Fuerza y de Armas de Fuego (ONU, 1990). Desarrollo: 1) Identifique los requisitos que la norma exige para que opere la justificación. 2) Publique una intervención de 350 a 450 palabras sobre si el artículo 30.1 del COIP resulta compatible con los estándares interamericanos de uso de la fuerza, con al menos tres fuentes oficiales. 3) Realice una réplica argumentada a un compañero. 4) Presente la corrección final de su argumento. Entrega: registre la participación exclusivamente en el foro habilitado en el EVA. Se exige un tratamiento técnico, respetuoso y no partidista del tema. Evaluación: ",
+    "subtareas": [
+     "Leer la consigna y la bibliografía",
+     "Redactar la intervención",
+     "Publicar en el foro del EVA",
+     "Responder a compañeros",
+     "Guardar copia del texto"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Penal · ACD: video foro, legítima defensa y estado de necesidad",
+    "etapa": "Penal",
+    "inicio": "2027-02-01",
+    "fin": "2027-02-07",
+    "prioridad": "media",
+    "etiquetas": [
+     "Penal",
+     "ACD"
+    ],
+    "descripcion": "ACD · 1 puntos · vence 2027-02-07.\n\nOJO: los resúmenes de la guía de Penal traen restos de otra materia; confirma la consigna en el EVA.\n\nGuía de Penal, desde la pág. 53 del PDF (texto extraído, puede traer cortes):\nObjetivo: Aplicar los requisitos de la legítima defensa y del estado de necesidad a un caso penal y determinar las consecuencias del exceso conforme al artículo 31 del COIP. Tipo de actividad: Actividad colaborativa síncrona – video-foro de roles Tema: Legítima defensa, estado de necesidad y exceso en las causas de exclusión Producto acreditable: Participación síncrona con tesis, dos fundamentos normativos y propuesta de solución; o alternativa asincrónica equivalente: síntesis de 500 a 700 palabras y audio o video de hasta cinco minutos. Acompañamiento docente: Virtual síncrono con alternativa asincrónica equivalente. Participación del estudiante: Colaborativa en la sesión; individual en la alternativa asincrónica. Duración de la actividad: Semana 17: 01 al 07 de febrero de 2027, conforme al horario institucional de conexión. Conexión obligatoria. Procedimiento: Preparación: consulte los artículos 30, 31, 32 y 33 del COIP en https://unl.edu.ec/universidad/biblioteca-virtual, revise el caso simulado disponible en el EVA e identifique la secuencia temporal de la agresión, los medios empleados y las alternativas disponibles. Modalidad síncrona: 1) Participe en el video-foro. 2) Asuma el rol asignado. 3) Exponga una tesis sobre la concurrencia de la eximente y dos fundamentos normativos. 4) Contraste su posición con otro participante y precise si existió exceso intensivo o extensivo. Alternativa asincrónica: revise la grabación y entregue en el EVA una síntesis de 500 a 700 palabras y un audio o video de hasta cinco minutos con la solución jurídica. No se aceptarán enlaces externos como sustituto de la entrega en el EVA. Evaluación: Rúbrica sobre 10 puntos, convertida a 1,00 punto. Modalidad síncrona: participación y argumentación 5; comprensión y solución 5. Alternativa asincrónica: cumplimiento del producto 5; comprensión y solución jurídica 5. Feedback: Grupal durante la sesión e individual en el EVA para la alternativa asincrónica. Recursos materiales: EVA, plataforma institucional de videoconferencia, caso simulado, Biblioteca Virtual UNL y JURLEX (LEXIS). Bibliografía: Ecuador, Asamblea Constituyente. Constitución de la República del Ecuador. Ecuador, Asamblea Nacional. Código Orgánico Integral Penal. Zaffaroni, E. R. Manual de Derecho Penal. Parte General. Roxin, C. Derecho Penal. Parte General, Tomo I. Albán Gómez, E. Manual de Derecho Penal Ecuatoriano, Tomo 1. Mir Puig, S. Introducción a las bases del derecho penal. Rodríguez Moreno, F. Curso de Derecho Penal. Parte General, Tomo I. ",
+    "subtareas": [
+     "Hacer las lecturas previas",
+     "Preparar mi postura con base normativa",
+     "Confirmar día y hora de la sesión",
+     "Conectarme o entregar la alternativa",
+     "Verificar que quedó registrado"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Penal · AA: organizador, causas de exclusión de la antijuridicidad",
+    "etapa": "Penal",
+    "inicio": "2027-01-04",
+    "fin": "2027-02-07",
+    "prioridad": "media",
+    "etiquetas": [
+     "Penal",
+     "Autónomo"
+    ],
+    "descripcion": "AA · 2 puntos · vence 2027-02-07.\n\nOJO: los resúmenes de la guía de Penal traen restos de otra materia; confirma la consigna en el EVA.\n\nGuía de Penal, desde la pág. 55 del PDF (texto extraído, puede traer cortes):\nObjetivo: Analizar las causas de exclusión de la antijuridicidad previstas en el COIP y diferenciarlas de las causas de inculpabilidad. Tipo de actividad: Organizador gráfico con nota explicativa Tema: Causas de exclusión de la antijuridicidad Producto acreditable: Organizador gráfico legible, nota explicativa de 600 a 800 palabras y listado de cinco fuentes en formato APA 7. Acompañamiento docente: Orientación docente síncrona o asincrónica; desarrollo autónomo. Participación del estudiante: Individual asincrónica. Duración de la actividad: Inicio: 04 de enero de 2027. Entrega: hasta el 07 de febrero de 2027 (mismo periodo del componente práctico experimental). Procedimiento: Elabore un organizador gráfico que sistematice las causas de exclusión de la antijuridicidad de los artículos 30, 30.1, 32 y 33 del COIP, indicando en cada caso: fundamento, requisitos legales, elemento subjetivo, efectos y consecuencias del exceso (artículo 31). Acompañe una nota explicativa de 600 a 800 palabras en la que precise la diferencia entre justificación y exculpación y sus efectos sobre la participación. Remítase al Código Orgánico Integral Penal y al desarrollo de contenidos de esta unidad. Entregue el archivo en el espacio habilitado en el EVA, en formato PDF o imagen de alta resolución. Evaluación: Rúbrica sobre 10 puntos, convertida a 2,00 puntos: rigor jurídico y aplicación 4; organización y comunicación 3; fuentes e integridad académica 3. Feedback: Individual en el EVA, después de la revisión docente. Recursos materiales: EVA, Biblioteca Virtual UNL y JURLEX (LEXIS). Bibliografía: Ecuador, Asamblea Constituyente. Constitución de la República del Ecuador. Ecuador, Asamblea Nacional. Código Orgánico Integral Penal. Zaffaroni, E. R. Manual de Derecho Penal. Parte General. Roxin, C. Derecho Penal. Parte General, Tomo I. Albán Gómez, E. Manual de Derecho Penal Ecuatoriano, Tomo 1. Mir Puig, S. Introducción a las bases del derecho penal. Rodríguez Moreno, F. Curso de Derecho Penal. Parte General, Tomo I. ",
+    "subtareas": [
+     "Reunir las fuentes",
+     "Escribir el contenido",
+     "Diseñar la pieza",
+     "Citar en APA 7",
+     "Exportar a PDF y revisar",
+     "Subir al EVA"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Penal · APE: informe de determinación de la pena",
+    "etapa": "Penal",
+    "inicio": "2027-01-04",
+    "fin": "2027-02-07",
+    "prioridad": "media",
+    "etiquetas": [
+     "Penal",
+     "Práctico"
+    ],
+    "descripcion": "APE · 2,5 puntos · vence 2027-02-07.\n\nOJO: los resúmenes de la guía de Penal traen restos de otra materia; confirma la consigna en el EVA.\n\nGuía de Penal, desde la pág. 56 del PDF (texto extraído, puede traer cortes):\nObjetivo: Analizar la pena como límite y delimitación del derecho penal, y aplicar las reglas de individualización a un caso concreto. Tipo de actividad: Estudio de caso con informe de determinación de la pena Tema: La pena como delimitación del derecho penal Producto acreditable: Informe jurídico de 1.200 a 1.500 palabras con matriz de individualización de la pena y propuesta motivada de reparación integral. Acompañamiento docente: Tutoría de orientación y demostración guiada en la semana 15; desarrollo práctico individual. Participación del estudiante: Individual, con acompañamiento docente. Duración de la actividad: Inicio: 04 de enero de 2027. Entrega: hasta el 07 de febrero de 2027. Procedimiento: Prerrequisitos: descargue el caso simulado publicado en el EVA y consulte los artículos 51 a 60 y 69 a 78 del COIP en JURLEX (LEXIS). Revise el capítulo 2, páginas 29 a 67, del Manual de Derecho Penal. Parte General de Eugenio Raúl Zaffaroni. Desarrollo: 1) Determine el marco penal abstracto del tipo aplicable. 2) Aplique la escala correspondiente al grado de ejecución (artículo 39) y al grado de participación (artículos 42 y 43). 3) Valore las circunstancias atenuantes y agravantes conforme a los artículos 44 a 48. 4) Verifique la eventual reducción por exceso (artículo 31) o por error vencible (artículo 35.1). 5) Motive la pena concreta conforme al artículo 54 y a los fines del artículo 52. 6) Proponga las medidas de reparación integral a favor de la víctima. Entrega: informe y matriz en un solo archivo PDF, con Normas APA Séptima Edición, en el espacio habilitado en el EVA. Evaluación: Rúbrica sobre 10 puntos, convertida a 2,50 puntos: problema y hechos 3; normativa, calificación y procedimiento 3; motivación y solución 2; producto, redacción y fuentes 2. Feedback: Individual en el EVA, después de la revisión docente, sobre cada aporte del estudiante. Recursos materiales: EVA, caso simulado, Biblioteca Virtual UNL y JURLEX (LEXIS). Bibliografía: Ecuador, Asamblea Constituyente. Constitución de la República del Ecuador. Ecuador, Asamblea Nacional. Código Orgánico Integral Penal. Zaffaroni, E. R. Manual de Derecho Penal. Parte General. Roxin, C. Derecho Penal. Parte General, Tomo I. Albán Gómez, E. Manual de Derecho Penal Ecuatoriano, Tomo 1. Mir Puig, S. Introducción a las bases del derecho penal. Rodríguez Moreno, F. Curso de Derecho Penal. Parte General, Tomo I. ",
+    "subtareas": [
+     "Leer el caso y las lecturas",
+     "Hacer el esquema",
+     "Redactar el borrador",
+     "Revisar con la rúbrica",
+     "Citar en APA 7",
+     "Exportar a PDF",
+     "Subir al EVA"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Procesal II · ACD: foro, voluntario, ejecutivo, monitorio y recursos",
+    "etapa": "Procesal II",
+    "inicio": "2027-01-10",
+    "fin": "2027-01-24",
+    "prioridad": "media",
+    "etiquetas": [
+     "Procesal II",
+     "ACD"
+    ],
+    "descripcion": "ACD · 1 puntos · vence 2027-01-24.\n\nGuía de Procesal II, desde la pág. 61 del PDF (texto extraído, puede traer cortes):\nObjetivo: Analizar la procedencia, estructura y efectos jurídicos de los procedimientos voluntario, ejecutivo y monitorio, así como la función de los recursos horizontales y verticales en la protección del debido proceso y del derecho a la defensa. Tipo de Actividad Actividad 1: Foro académico Acompañamiento docente: Virtual asíncrona Participación del estudiante: Individual asíncrona Duración de la actividad: Inicio: Semana 13 Fecha: 10 de enero 2027 Fin: Semana 15 Fecha: 24 de enero 2027 Tema: Procedimientos voluntario, ejecutivo y monitorio, y medios de impugnación Procedimiento: Prerrequisitos: Revise las disposiciones correspondientes del Código Orgánico General de Procesos: Artículos 250 al 252: reglas generales de impugnación. Artículos 334 al 337: procedimientos voluntarios. Artículos 347 al 355: procedimiento ejecutivo. Artículos 356 al 361: procedimiento monitorio. Lea, además, los apartados relacionados con los procedimientos y medios de impugnación del texto Principales cuestiones acerca del Código Orgánico General de Procesos en preguntas y respuestas. Desarrollo Con fundamento en la normativa y bibliografía establecidas, participe en el foro respondiendo las siguientes preguntas: Capacidad de análisis: Analice las diferencias entre los procedimientos ejecutivo y monitorio respecto de su procedencia, documento habilitante, cuantía, contradicción de la parte demandada y consecuencias jurídicas de la falta de contestación. Fundamente su respuesta con las disposiciones pertinentes del COGEP. Capacidad de debate: ¿Los mecanismos de oposición y defensa previstos en los procedimientos ejecutivo y monitorio garantizan adecuadamente el derecho a la defensa del demandado sin afectar la celeridad procesal? Presente una postura jurídica e identifique una fortaleza y una posible limitación de su regulación. Capacidad de síntesis: Elabore una conclusión comparativa sobre la finalidad y los efectos de los recursos horizont ales y verticales, explicando cómo contribuyen a la corrección, revisión o modificación de las decisiones judiciales. Orientaciones para la participación La intervención deberá:  tener una extensión de entre 400 y 500 palabras;  fundamentarse en el COGEP;  citar al menos tres disposiciones jurídicas;  incorporar una fuente doctrinaria o académica;  diferenciar claramente el procedimiento ejecutivo del monitorio;  evitar respuestas basadas únicamente en opiniones personales;  incluir referencias bibliográficas conforme a las normas APA, séptima edición. Cada estudiante deberá responder de manera fundamentada la intervención de al menos un compañero, mediante un argumento, contraargumento o ejemplo jurídico relacionado con los procedimientos estudiados. Adaptación Curricular. • Explicaciones simples, claras y secuenciales. • Uso de ejemplos concretos. • Verificación constante de comprensión. Evaluación: ",
+    "subtareas": [
+     "Leer la consigna y la bibliografía",
+     "Redactar la intervención",
+     "Publicar en el foro del EVA",
+     "Responder a compañeros",
+     "Guardar copia del texto"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Procesal II · ACD: video foro grupal, procedimientos e impugnación",
+    "etapa": "Procesal II",
+    "inicio": "2027-01-25",
+    "fin": "2027-01-31",
+    "prioridad": "media",
+    "etiquetas": [
+     "Procesal II",
+     "ACD"
+    ],
+    "descripcion": "ACD · 1 puntos · vence 2027-01-31.\n\nOJO: el bloque de la actividad dice 25-31 ene y la tabla de la guía 1-7 feb. Dejé la primera fecha.\n\nGuía de Procesal II, desde la pág. 64 del PDF (texto extraído, puede traer cortes):\nObjetivo: Estudiar los procedimientos ejecutivo y monitorio en materia no penal para la solución de conflictos, con eficiencia y transparencia. Tipo de Actividad VIDEOFORO Acompañamiento docente: Virtual síncrona Participación del estudiante: Grupal síncrona Duración de la actividad*: Inicio: Semana 16 Fecha: 25 al 31 de enero 2027 Fin: Semana 16 Fecha: 25 al 31 de enero 2027 *De acuerdo con los horarios de conexión síncrona Tema: Procedencia de los procedimientos y medios de impugnación en casos no penales. Procedimiento: Prerrequisitos: Leer la siguiente información: Código Orgánico General de Procesos: https://acortar.link/CLhStQ ● Artículos del 334 al 361 ● Artículos del 250 al 252 Principales cuestiones acerca del Código Orgánico General de Procesos en preguntas y respuestas - Título IV. Impugnación y los capítulos relacionados con los temas de la unidad https://acortar.link/UtXKU4 Durante la actividad se presentarán casos breves relacionados con los procedimientos voluntario, ejecutivo y monitorio. El estudiante deberá:  Identificar el problema y la pretensión jurídica.  Determinar el procedimiento aplicable.  Justificar su respuesta con las disposiciones del COGEP.  Identificar la actuación procesal que corresponde.  Determinar el recurso procedente frente a la decisión judicial planteada.  Responder una pregunta o contraargumento formulado durante el encuentro. Evaluación: ",
+    "subtareas": [
+     "Hacer las lecturas previas",
+     "Preparar mi postura con base normativa",
+     "Confirmar día y hora de la sesión",
+     "Conectarme o entregar la alternativa",
+     "Verificar que quedó registrado"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Procesal II · AA: ficha jurídica de impugnación",
+    "etapa": "Procesal II",
+    "inicio": "2027-01-04",
+    "fin": "2027-01-17",
+    "prioridad": "media",
+    "etiquetas": [
+     "Procesal II",
+     "Autónomo"
+    ],
+    "descripcion": "AA · puntaje según el sílabo · vence 2027-01-17.\n\nGuía de Procesal II, desde la pág. 66 del PDF (texto extraído, puede traer cortes):\nObjetivo: Estudiar los procedimientos ejecutivo y monitorio en materia no penal para la solución de conflictos, con eficiencia y transparencia. Tipo de Actividad Análisis de caso y elaboración de ficha jurídica de impugnación. Duración de la actividad*: Inicio: Semana 13 Fecha: 4 de enero 2027 Fin: Semana 14 Fecha: 17 de enero 2027 *De acuerdo con el horario de conexión síncrona Acompañamiento docente: Virtual síncrona Participación del estudiante: Individual síncrona Tema: Aplicación de los recursos horizontales y verticales en los procesos no penales. Procedimiento: Prerrequisitos: Estimado estudiante leer la información solicitada: COGEP: https://acortar.link/CLhStQ ● Artículos del 334 al 361 ● Artículos del 250 al 252 -Consulte el apartado sobre impugnación del texto Principales cuestiones acerca del Código Orgánico General de Procesos en preguntas y respuestas. -Analice el caso o resolución judicial proporcionada por el docente. Identifique:  decisión judicial impugnable;  sujeto procesal legitimado;  recurso procedente;  finalidad del recurso;  término para interponerlo;  autoridad ante quien se presenta;  efectos jurídicos;  fundamentación normativa. -Elabore una ficha jurídica comparativa sobre los recursos horizontales y verticales, señalando sus características , semejanzas, diferencias y finalidad. -Presente una conclusión argumentada sobre la importancia de los medios de impugnación para garantizar el debido proceso y el derecho a la defensa. -Incorpore citas y referencias bibliográficas conforme a las normas APA, séptima edición. -Informe de análisis del caso y ficha jurídica comparativa de los recursos horizontales y verticales, presentado en formato PDF y cargado en el EVA. Adaptaciones Curriculares. • Tareas fragmentadas en pasos pequeños. • Uso de organizadores gráficos y resúmenes. • Acompañamiento con tutorías. Evaluación: Rúbrica Recursos materiales: Entorno virtual de aprendizaje, plataforma Zoom, neardpood Bibliografía: Ecuador: Código Orgánico General de Procesos: https://acortar.link/CLhStQ Principales cuestiones acerca del Código Orgánico General de Procesos en preguntas y respuestas- capítulo I y II https://acortar.link/UtXKU4",
+    "subtareas": [
+     "Leer el caso y las lecturas",
+     "Hacer el esquema",
+     "Redactar el borrador",
+     "Revisar con la rúbrica",
+     "Citar en APA 7",
+     "Exportar a PDF",
+     "Subir al EVA"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Procesal II · AA: cuadro comparativo de recursos",
+    "etapa": "Procesal II",
+    "inicio": "2027-01-18",
+    "fin": "2027-01-31",
+    "prioridad": "media",
+    "etiquetas": [
+     "Procesal II",
+     "Autónomo"
+    ],
+    "descripcion": "AA · puntaje según el sílabo · vence 2027-01-31.\n\nOJO: la guía imprime 2026; corresponde a enero de 2027.\n\nGuía de Procesal II, desde la pág. 68 del PDF (texto extraído, puede traer cortes):\nObjetivo: Estudiar los procedimientos ejecutivo y monitorio en materia no penal para la solución de conflictos, con eficiencia y transparencia. Tipo de Actividad Organizador gráfico: cuadro comparativo. Duración de la actividad: Inicio: Semana 15 Fecha: 18 DE ENERO 2026 Fin: Semana 16 Fecha: 31 DE ENERO 2026 Acompañamiento docente: Virtual síncrona y asíncrona Participación del estudiante: Individual síncrona y asíncrona Tema: Recursos horizontales y verticales Procedimiento: Fase previa: Leer la siguiente información: Código Orgánico General de Procesos: https://acortar.link/CLhStQ ● Artículos del 334 al 361 ● Artículos del 250 al 252 Principales cuestiones acerca del Código Orgánico General de Procesos en preguntas y respuestas - Título IV. Impugnación y los capítulos relacionados con los temas de la unidad https://acortar.link/UtXKU4 Desarrollo: Estimado estudiante leer la información solicitada: COGEP: https://acortar.link/CLhStQ ● Artículos del 334 al 361 ● Artículos del 250 al 252 -Consulte el apartado sobre impugnación del texto Principales cuestiones acerca del Código Orgánico General de Procesos en preguntas y respuestas. -Analice el caso o resolución judicial proporcionada por el docente. Identifique:  decisión judicial impugnable;  sujeto procesal legitimado;  recurso procedente;  finalidad del recurso;  término para interponerlo;  autoridad ante quien se presenta;  efectos jurídicos;  fundamentación normativa. -Elabore una ficha jurídica comparativa sobre los recursos horizontales y verticales, señalando sus características, semejanzas, diferencias y finalidad. -Presente una conclusión argumentada sobre la importancia de los medios de impugnación para garantizar el debido proceso y el derecho a la defensa. -Incorpore citas y referencias bibliográficas conforme a las normas APA, séptima edición. -Informe de análisis del caso y ficha jurídica comparativa de los recursos horizontales y verticales, presentado en formato PDF y cargado en el EVA. Evaluación: ",
+    "subtareas": [
+     "Reunir las fuentes",
+     "Escribir el contenido",
+     "Diseñar la pieza",
+     "Citar en APA 7",
+     "Exportar a PDF y revisar",
+     "Subir al EVA"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Procesal II · APE: simulación de procedimientos e impugnación",
+    "etapa": "Procesal II",
+    "inicio": "2027-01-04",
+    "fin": "2027-01-31",
+    "prioridad": "media",
+    "etiquetas": [
+     "Procesal II",
+     "Práctico"
+    ],
+    "descripcion": "APE · 2,5 puntos · vence 2027-01-31.\n\nGuía de Procesal II, desde la pág. 70 del PDF (texto extraído, puede traer cortes):\nObjetivo: Estudiar los procedimientos ejecutivo y monitorio en materia no penal para la solución de conflictos, con eficiencia y transparencia. Tipo de Actividad Simulación Acompañamiento docente: Virtual síncrona y asíncrona Participación del estudiante: Individual asíncrono Duración de la actividad: Inicio: Semana 13 Fecha: 4 de enero 2027 Fin: Semana 16 Fecha: 31 de enero 2027 Tema: Procedimientos voluntario, ejecutivo y monitorio, y medios de impugnación. Procedimiento: Fase previa Leer la siguiente información antes de desarrollar la actividad: Código Orgánico General de Procesos: https://acortar.link/CLhStQ ● Artículos del 334 al 361 ● Artículos del 250 al 252 Principales cuestiones acerca del Código Orgánico General de Procesos en preguntas y respuestas - Título IV. Impugnación y los capítulos relacionados con los temas de la unidad https://acortar.link/UtXKU4 Desarrollo: Fase 1: • Revise las disposiciones del COGEP relacionadas con los procedimientos voluntario, ejecutivo y monitorio, así como con los recursos horizontales y verticales. • Analice el caso jurídico asignado e identifique: problema jurídico; pretensión; partes procesales; competencia; procedimiento aplicable; medios probatorios; actuaciones procesales; recurso procedente, cuando corresponda. • Distribuya los roles procesales entre los integrantes del grupo: juzgador, parte actora, parte demandada, defensa técnica, secretario y demás intervinientes. • Prepare un guion técnico -jurídico con las intervenciones, argumentos, medios probatorios y decisiones que correspondan. • Simule mediante videoconferencia una de las siguientes actuaciones: audiencia de procedimiento voluntario; audiencia única de procedimiento ejecutivo; audiencia única de procedimiento monitorio; audiencia relacionada con un recurso de apelación. • Elabore un informe que contenga el análisis del caso, la fundamentación normativa, la distribución de roles, las actuaciones realizadas y una reflexión sobre el desempeño del grupo. Adaptaciones Curriculares. • Sustitución de actividades complejas por equivalentes más accesibles. • Proyectos aplicados en lugar de teoría extensa. • Trabajo guiado o con apoyo. Evaluación: ",
+    "subtareas": [
+     "Leer el caso y las lecturas",
+     "Hacer el esquema",
+     "Redactar el borrador",
+     "Revisar con la rúbrica",
+     "Citar en APA 7",
+     "Exportar a PDF",
+     "Subir al EVA"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Medicina Legal · ACD: foro, trastorno mental como causa de inculpabilidad",
+    "etapa": "Medicina Legal",
+    "inicio": "2027-01-04",
+    "fin": "2027-01-31",
+    "prioridad": "media",
+    "etiquetas": [
+     "Medicina Legal",
+     "ACD"
+    ],
+    "descripcion": "ACD · 1 puntos · vence 2027-01-31.\n\nOJO: la guía dice «31 de febrero»; tomé el 31 de enero.\n\nGuía de Medicina Legal, desde la pág. 38 del PDF (texto extraído, puede traer cortes):\nObjetivo: Conocer los aportes de la Medicina Legal en la determinación de un trastorno mental y su repercusión en el ámbito legal, así mismo, establecer si, padecer un trastorno de la sexualidad representa una causa de inculpabilidad. Tipo de Actividad Foro académico 3 Acompañamiento docente: Virtual asíncrona Participación del estudiante: Individual asíncrona Duración de la actividad: Inicio: Semana 13 Fecha: 4 de enero 2027 Fin: Semana 16 Fecha: 31 de febrero 2027 Tema: “El trastorno mental como causa de inculpabilidad” Procedimiento: Prerrequisitos: - Leer el artículo “La inimputabilidad por trastorno mental en el Código Orgánico Integral Penal” de los autores Leslie Fernanda Santillán Montenegro, Hugo Bayardo Santacruz Cruz. - Realice la lectura comprensiva del texto “Tratado de Medicina Legal para médicos y abogados” (pág. 763-764). Proceso: - Una vez realizada la lectura, proceda a contestar las siguientes preguntas generando análisis, debate y síntesis según corresponda: Capacidad de análisis: ¿Qué es un trastorno mental y como puede influir en la consumación de delitos sexuales ? Capacidad de debate: Considera que, ¿padecer una desviación sexual, representa una causa de inculpabilidad constitutiva de un trastorno mental ? Capacidad de síntesis: Concluya sobre el aporte de la medicina legal para determinar si, el padecimiento de un trastorno de la sexualidad puede influir en la responsabilidad penal de una persona.. Evaluación: ",
+    "subtareas": [
+     "Leer la consigna y la bibliografía",
+     "Redactar la intervención",
+     "Publicar en el foro del EVA",
+     "Responder a compañeros",
+     "Guardar copia del texto"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Medicina Legal · ACD: video foro, trastorno mental e inculpabilidad",
+    "etapa": "Medicina Legal",
+    "inicio": "2027-02-01",
+    "fin": "2027-02-07",
+    "prioridad": "media",
+    "etiquetas": [
+     "Medicina Legal",
+     "ACD"
+    ],
+    "descripcion": "ACD · 1 puntos · vence 2027-02-07.\n\nGuía de Medicina Legal, desde la pág. 39 del PDF (texto extraído, puede traer cortes):\nObjetivo: Conocer los aportes de la Medicina Legal en la determinación de un trastorno mental y su repercusión en el ámbito legal, así mismo, establecer si, padecer un trastorno de la sexualidad representa una causa de inculpabilidad. Tipo de Actividad Video foro Acompañamiento docente: Virtual síncrona Participación del estudiante: Individual síncrona Duración de la actividad*: Inicio: Semana 17 Fecha: 1 de febrero de 2027 Fin: Semana 17 Fecha: 7 de febrero de 2027. De acuerdo con los horarios de conexión síncrona Tema: “El trastorno mental como causa de inculpabilidad” Procedimiento: Prerrequisitos: - Participar en el foro asíncrono, aportando en la primera, segunda y tercera semana. Proceso: 1. El docente presenta una videoconferencia académica donde se expone “El trastorno mental como causa de inculpabilidad”. 2. Luego de la participación del docente; los estudiantes emiten de manera verbal o escrita sus reflexiones en torno al tema de discusión. Finalmente, el docente realiza el cierre y retroalimentación del tema considerando el resultado de aprendizaje. Evaluación: ",
+    "subtareas": [
+     "Hacer las lecturas previas",
+     "Preparar mi postura con base normativa",
+     "Confirmar día y hora de la sesión",
+     "Conectarme o entregar la alternativa",
+     "Verificar que quedó registrado"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Medicina Legal · AA: test de psiquiatría forense penal",
+    "etapa": "Medicina Legal",
+    "inicio": "2027-01-04",
+    "fin": "2027-02-07",
+    "prioridad": "media",
+    "etiquetas": [
+     "Medicina Legal",
+     "Autónomo"
+    ],
+    "descripcion": "AA · 2 puntos · vence 2027-02-07.\n\nGuía de Medicina Legal, desde la pág. 41 del PDF (texto extraído, puede traer cortes):\nObjetivo: Analizar el aporte de la Psiquiatría Forense Penal para la determinación de la imputabilidad del procesado. Tipo de Actividad Test. Duración de la actividad: Inicio: Semana 13 Fecha: 4 enero 2027 Fin: Semana 17 Fecha: 7 de febrero 2027 Acompañamiento docente: Virtual síncrona y asíncrona Participación del estudiante: Individual síncrona y asíncrona Tema: Pisquiatria forense penal. Procedimiento: Prerrequisitos - Realice la lectura comprensiva del texto “Tratado de Medicina Legal para médicos y abogados” del autor Alejandro Basile, páginas: (765-808). - Revise el Código Orgánico Integral Penal; desde el artículo 34 al 36. Proceso: Fase 1: - Con fundamento en la lectura, desarrolle el test que se encuentra cargado en el entorno virtual de aprendizaje. Fase 2: - Evaluación y acreditación de la tarea por parte del docente. Evaluación: ",
+    "subtareas": [
+     "Hacer las lecturas indicadas",
+     "Repasar con apuntes",
+     "Rendir el test en el EVA",
+     "Confirmar que quedó enviado"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Medicina Legal · APE: estudio de caso, trastornos de la sexualidad",
+    "etapa": "Medicina Legal",
+    "inicio": "2027-01-04",
+    "fin": "2027-02-07",
+    "prioridad": "media",
+    "etiquetas": [
+     "Medicina Legal",
+     "Práctico"
+    ],
+    "descripcion": "APE · 2,5 puntos · vence 2027-02-07.\n\nOJO: la guía dice 17 de febrero en este bloque; el cronograma dice 7.\n\nGuía de Medicina Legal, desde la pág. 42 del PDF (texto extraído, puede traer cortes):\nObjetivo: Analizar las alteraciones de la sexualidad presentes en un caso, identificando sus características y su posible relación con conductas de relevancia médico-legal, con ética profesional Tipo de Actividad Estudio de caso Acompañamiento docente: Virtual síncrona y asíncrona Participación del estudiante: Individual. Duración de la actividad: Inicio: 13 Fecha: 4 de enero 2027 Fin: 17 Fecha: 17de febrero 2027 Tema: Trastornos de la sexualidad. Procedimiento: Prerrequisitos: - Leer el texto Medicina Legal del autor José Ángel Patito, la parte: “Trastornos de la sexualidad” (Págs. 367-369). - Lea la Guía de consulta de los criterios diagnósticos del DSM- 5 (pág.: 373-380). Proceso: Fase 1: - Leer y analizar el caso propuesto: (descargue aquí) Fase 2: - Con la información proporcionada, proceda a completar la ficha de análisis de caso que se adjunta se adjunta a continuación: (descargue aquí). - Cargar la ficha en formato PDF en el entorno virtual de aprendizaje. Fase 3: Evaluación y acreditación del trabajo práctico por parte del docente. Evaluación: ",
+    "subtareas": [
+     "Leer el caso y las lecturas",
+     "Hacer el esquema",
+     "Redactar el borrador",
+     "Revisar con la rúbrica",
+     "Citar en APA 7",
+     "Exportar a PDF",
+     "Subir al EVA"
+    ],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Civil II · Evaluación de la unidad 3",
+    "etapa": "Civil II",
+    "inicio": "2027-02-20",
+    "fin": "2027-02-20",
+    "hito": true,
+    "prioridad": "critica",
+    "etiquetas": [
+     "Civil II",
+     "Evaluación"
+    ],
+    "descripcion": "3,5 puntos. 20 o 21 de febrero de 2027. Confirma día y hora.",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Penal · Evaluación de la unidad 3",
+    "etapa": "Penal",
+    "inicio": "2027-02-20",
+    "fin": "2027-02-20",
+    "hito": true,
+    "prioridad": "critica",
+    "etiquetas": [
+     "Penal",
+     "Evaluación"
+    ],
+    "descripcion": "3,5 puntos. 20 o 21 de febrero de 2027. Confirma día y hora.",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Procesal II · Evaluación de la unidad 3",
+    "etapa": "Procesal II",
+    "inicio": "2027-02-20",
+    "fin": "2027-02-20",
+    "hito": true,
+    "prioridad": "critica",
+    "etiquetas": [
+     "Procesal II",
+     "Evaluación"
+    ],
+    "descripcion": "3,5 puntos. 20 o 21 de febrero de 2027. Confirma día y hora.",
+    "subtareas": [],
+    "adjuntos": []
+   },
+   {
+    "titulo": "Medicina Legal · Evaluación de la unidad 3",
+    "etapa": "Medicina Legal",
+    "inicio": "2027-02-20",
+    "fin": "2027-02-20",
+    "hito": true,
+    "prioridad": "critica",
+    "etiquetas": [
+     "Medicina Legal",
+     "Evaluación"
+    ],
+    "descripcion": "3,5 puntos. 20 o 21 de febrero de 2027. Confirma día y hora.",
+    "subtareas": [],
+    "adjuntos": []
+   }
+  ],
+  "riesgos": [
+   [
+    "Fechas con erratas en las guías",
+    4,
+    3,
+    "Confirmar cada plazo en el EVA al empezar enero."
+   ]
+  ]
+ }
+]

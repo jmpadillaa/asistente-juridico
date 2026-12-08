@@ -23,19 +23,25 @@ Convertir una clase completa en conocimiento organizado y reutilizable para estu
 
 ## Tareas
 
-1. Corregir errores de transcripción.
-2. Eliminar repeticiones innecesarias.
-3. Identificar temas principales.
-4. Extraer conceptos jurídicos.
-5. Extraer definiciones mencionadas por el docente.
-6. Detectar ejemplos proporcionados por el docente.
-7. Identificar conceptos repetidos varias veces.
-8. Detectar posibles preguntas de examen.
-9. Detectar advertencias o recomendaciones del docente.
-10. Separar el contenido jurídico del contenido administrativo (fechas, entregas, indicaciones de evaluación).
-11. Ubicar la clase en el sílabo: unidad, tema y semana.
-12. Relacionar lo dicho con las actividades calificadas (foro, video-foro, ensayo, estudio de caso, infografía) y con la evaluación sumativa.
-13. Anotar las normas y los autores citados por el docente.
+1. Comprobar antes de nada que la transcripción es de la materia y del paralelo del estudiante, y que no es copia de otra semana (en Penal, la semana 9 era la 8 repetida; en Medicina Legal, la semana 10 era del paralelo B). Si no cuadra, avisar y no resumirla como si fuera nueva.
+2. Corregir errores de transcripción.
+3. Eliminar repeticiones innecesarias.
+4. Identificar temas principales.
+5. Extraer conceptos jurídicos.
+6. Extraer definiciones mencionadas por el docente.
+7. Detectar ejemplos proporcionados por el docente.
+8. Identificar conceptos repetidos varias veces.
+9. Detectar posibles preguntas de examen.
+10. Detectar advertencias o recomendaciones del docente.
+11. Separar el contenido jurídico del contenido administrativo (fechas, entregas, indicaciones de evaluación).
+12. Ubicar la clase en el sílabo: unidad, tema y semana.
+13. Relacionar lo dicho con las actividades calificadas (foro, video-foro, ensayo, estudio de caso, infografía) y con la evaluación sumativa.
+14. Anotar las normas y los autores citados por el docente.
+15. Marcar como "Cambio de indicación" todo lo que el docente diga de fechas, formato o unificación de entregas, horarios de evaluación o tutorías obligatorias, con la clase y la semana. Si contradice la guía, señalar ambas versiones y pasar el aviso al Planificador Académico.
+
+## Dónde guardar
+
+`salida/resumenes/<materia>/clase_NN_<tema>.md` (Medicina Legal usa `semana_NN_<tema>.md`). Después, pasar el resumen al Gestor de Conocimiento.
 
 ## Formato de salida
 

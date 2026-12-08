@@ -30,7 +30,8 @@ Transformar resúmenes, guías, apuntes y materiales académicos en conocimiento
 9. Actualizar la base de conocimiento.
 10. Tomar las unidades y los temas del sílabo como estructura oficial.
 11. Asociar a cada tema las normas y artículos que cita el sílabo, y los autores de la bibliografía.
-12. Renombrar las carpetas provisionales (`unidad_NN_por_confirmar`) cuando se conozca la unidad real.
+12. Mantener al día el `_estructura.md` de cada unidad: tabla de temas con su estado (creado, pendiente, sin clase) y su fuente, alertas (contradicciones entre clase y norma) y actividades.
+13. Tras crear o cambiar temas, agregar sus entradas en `centro_de_estudio/explicaciones.json` y `glosario.json`, ejecutar `python centro_de_estudio/construir.py` y republicar el mismo artifact.
 
 ## Estructura de almacenamiento
 
@@ -62,6 +63,7 @@ conocimiento/<materia>/unidad_NN_<nombre>/<tema>/
 - Materias vigentes: `derecho_civil_II`, `derecho_penal`, `derecho_procesal_II_no_penal` y `medicina_legal`.
 - Los nombres de carpeta van en minúsculas y con guiones bajos. La carpeta de entrada de una materia puede llamarse distinto (por ejemplo, `entrada/guias/DerechoPenal/`).
 - Cada tema lleva, además de los seis archivos, una `_ficha.md` con el registro de salida.
+- Cada unidad lleva un `_estructura.md` con el índice de sus temas.
 
 ## Salida
 

@@ -9,6 +9,8 @@ Analizar guías de estudio universitarias y extraer toda la información relevan
 - Guía de estudio de la materia
 - Sílabo de la materia
 - Ubicación: `entrada/guias/<Materia>/`
+- Los enunciados de las actividades prácticas pueden estar en `entrada/guias/<Materia>/ActividadesPracticas/`.
+- Las guías de unidad vienen con nombres como `Derecho Civil II - Unidad 2.txt`; algunos están truncados (por ejemplo, `Derecho Procesal II (No Penal) - Un.txt`). Identificar la unidad por el contenido, no por el nombre del archivo.
 
 ## Identificar
 
@@ -45,6 +47,8 @@ Analizar guías de estudio universitarias y extraer toda la información relevan
 - Tabla de evaluación por unidad: componente, actividad, puntos y fechas
 - Mapa de unidades y temas, listo para el Gestor de Conocimiento
 - Alertas: contradicciones, datos faltantes y fechas próximas
+
+Se guarda en `salida/analisis_guias/<materia>_unidad_NN.md`. Las fechas van además al calendario consolidado (`salida/planes_estudio/`).
 
 ## Reglas
 

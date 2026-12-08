@@ -1,10 +1,10 @@
 # Guía de elaboración de entregables
 
-**Para qué sirve:** dejar por escrito cómo se hicieron los entregables de la unidad 1 de las cuatro materias, para repetir el método en las unidades 2 y 3 sin empezar de cero. Está escrita a partir de lo que se hizo y se corrigió entre el 28 y el 31 de octubre de 2026.
+**Para qué sirve:** dejar por escrito cómo se hicieron los entregables de las cuatro materias (unidad 1 y, desde el 8 de diciembre, unidad 2), para repetir el método en las unidades 2 y 3 sin empezar de cero. Está escrita a partir de lo que se hizo y se corrigió entre el 28 y el 31 de octubre de 2026.
 
 ## 1. Reglas que ya están acordadas
 
-- Todo en español. Los trabajos de actividad en Word solo si se piden en Word; los APE y AA en **PDF** (la guía lo exige con citación APA 7 y carga al EVA); los foros se **pegan como texto** en el EVA.
+- Todo en español. **Desde la unidad 2:** foros, APE y AA en **Word** (`.docx`), en dos ejemplares con redacción distinta (A y B) para que el estudiante elija; el PDF se saca desde Word cuando se pide (carpeta `PDF/`). En la unidad 1 los APE y AA se hicieron en PDF desde HTML y los foros como texto para pegar; queda como alternativa.
 - El estudiante revisa y aprueba antes de pasar a lo siguiente. Un entregable no se da por cerrado hasta que lo dice.
 - Estilo: sin "crucial", "fundamental", "clave", sin "en conclusión", pocos guiones largos y pocas negritas, sin emojis decorativos. Escribir como escribiría el estudiante: directo, sin cadencia uniforme.
 - **Cuando la norma y la diapositiva difieren, gana el texto de la norma.** Pasó en Procesal (arts. 166 y 168 del COGEP): se responde con la norma, se avisa y se anota la contradicción en `conocimiento/`.
@@ -25,7 +25,7 @@
 1. Esquema contra la rúbrica (cada criterio con su puntaje).
 2. Verificación de normas y citas.
 3. Redacción.
-4. Montaje en el formato (HTML a PDF, o texto para el EVA).
+4. Montaje en el formato (Word A y B desde la unidad 2; HTML a PDF o texto para el EVA si se pide).
 5. **Revisión visual** del PDF página por página (hoja de contactos); revisar desbordes de tablas y cortes de página.
 6. Entrega al estudiante con: dónde está el archivo, qué se supuso, qué no se verificó y qué debe completar.
 7. Correcciones que pida y nueva versión (`_v2`, sin pisar el original si está abierto en Word).
@@ -47,7 +47,7 @@
 
 - **PDF desde HTML:** Node con `playwright` (Chromium), `format: A4` o `width: 420mm; height: 297mm`, `printBackground: true`, `preferCSSPageSize: true`. Se ejecuta con `NODE_PATH="$(npm root -g)"`. Scripts de ejemplo en `documentacion/plantillas_entregables/`.
 - **Unir páginas de distinto tamaño:** hacer cada PDF por separado y unir con `pdfunite` (A3 horizontal con A4 vertical).
-- **Word:** paquete `docx` de Node; un archivo abierto en Word da EBUSY: guardar como `_v2`.
+- **Word:** desde la unidad 2, `python-docx` (en la unidad 1 se usó el paquete `docx` de Node). Para el PDF, Word por COM desde PowerShell dentro de un `Start-Job` (si Word queda colgado, el trabajo se puede cortar). Un archivo abierto en Word da EBUSY: guardar como `_v2`.
 - **LaTeX:** el estudiante lo usa para el video foro con su plantilla (`Documentos\Universidad\Derecho\latex`). Para lo demás pidió HTML a PDF; no mezclar sin que lo pida.
 - **OCR:** el motor de Windows (`ocr.ps1`) lee los PDF escaneados y las diapositivas que son imágenes; tarda varios minutos por documento y conviene dejarlo en segundo plano.
 - **pdftotext:** usar `-enc UTF-8`. En Git Bash, `sed` y los heredocs de Python pueden comerse las barras invertidas: para LaTeX o JavaScript con `\`, editar con la herramienta de edición.

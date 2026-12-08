@@ -1,15 +1,18 @@
 # Unidad 2 · Pericia médico forense
 
-Estructura del sílabo. Aún no hay clases (semanas 7–12, 9 nov – 16 dic 2026).
+Estructura del sílabo (semanas 7–12, 9 nov – 16 dic 2026). Actualizado el 8-dic-2026.
 
-## Temas (carpetas por crear cuando haya clase)
+## Temas
 
-- `medicina_forense_materno_infantil_y_sexologica`
-- `maltrato_infantil` (foro: definición, relevancia para el abogado)
-- `investigacion_medicolegal_de_la_muerte` (Vázquez Fanego)
-- `pericias_forenses_en_delitos_sexuales` (Basile págs. 579-594; Resolución 073-FGE-2014)
-- `pediatria_y_obstetricia_medicolegal` (Basile págs. 605-607, 614-615, 625-642; COIP arts. 147 a 150)
+| Carpeta | Estado | Clase |
+|---|---|---|
+| `maltrato_infantil` | Creado | Semana 8 |
+| `pericias_forenses_en_delitos_sexuales` | Creado | Semana 9 |
+| `pediatria_y_obstetricia_medicolegal` | Creado (aborto, docimasias) | Semana 10 |
+| `investigacion_medicolegal_de_la_muerte` (Vázquez Fanego, foro) | Sin crear: no hubo clase (la lectura de Vázquez Fanego está en la carpeta) | — |
 
-## Actividades (sílabo)
+`medicina_forense_materno_infantil_y_sexologica` era el nombre del contenido general; quedó repartido en los tres temas.
 
-Foro, video foro (cámara encendida según el sílabo), estudio de caso con ficha de análisis, test. Visita opcional al Centro de Investigación Forense. Evaluación: 15 y 16 dic 2026.
+## Actividades
+
+Foro (hecho el 6-dic), video foro (semana 11), estudio de caso con ficha (APE, hecho el 7-dic), test en el EVA (AA). **Evaluación: lunes 14 de diciembre, 18:00 (paralelo D; dicho en la semana 9).** El docente anunció que el examen sale de la diapositiva del aborto (semana 10).

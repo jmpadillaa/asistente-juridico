@@ -1,18 +1,16 @@
 # Unidad 2 · Procedimientos ordinario y sumario
 
-Estructura del sílabo. Aún no hay clases de esta unidad (semanas 7 a 11, 9 nov a 13 dic 2026; evaluación 15 y 16 dic).
+Estructura del sílabo (semanas 7 a 11, 9 nov a 13 dic 2026). Actualizado el 8-dic-2026.
 
-## Temas (carpetas por crear cuando haya clase)
+## Temas
 
-- `aplicacion_y_diferencias_entre_procedimiento_ordinario_y_sumario` (COGEP arts. 289 a 298 el ordinario; 332 y 333 el sumario)
-- `etapas_y_audiencias_de_los_procedimientos_ordinario_y_sumario`
+| Carpeta | Estado | Clase |
+|---|---|---|
+| `aplicacion_y_diferencias_entre_procedimiento_ordinario_y_sumario` | Creado | Semanas 7 y 9 |
+| `etapas_y_audiencias_de_los_procedimientos_ordinario_y_sumario` | Creado (incluye citación) | Semanas 7 y 9 |
 
-## Actividades (sílabo)
+La semana 8 no tuvo tutoría.
 
-- ACD: foro (400 a 500 palabras, mínimo tres disposiciones del COGEP, una fuente doctrinaria, comentar a un compañero) y video foro sobre la determinación del procedimiento aplicable.
-- APE: estudio comparativo de casos y piezas procesales (dos demandas, una por procedimiento, con al menos dos instituciones como diligencia preparatoria o providencia preventiva) y portafolio jurídico.
-- AA: storyboard jurídico comparativo de las etapas, términos y audiencias.
+## Actividades
 
-## Lo que ya se sabe
-
-Del sumario (art. 333): no se reforma la demanda, solo reconvención conexa, contestación en 15 días, audiencia única en dos fases dentro de 30 días de la contestación, resoluciones apelables. Las acciones posesorias se tramitan por sumario (art. 332.2).
+Foro (hecho), video foro (semana 11, cuestionario de 10 minutos), storyboard AA (hecho el 7-dic; la docente lo dejó abierto hasta el 16-dic), portafolio APE (hecho el 7-dic). **Evaluación: la docente pidió reservar el 19 y 20 de diciembre (semana 7); la guía y la carrera dicen 14-16. Sin confirmar.**

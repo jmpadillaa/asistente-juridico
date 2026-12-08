@@ -1,24 +1,22 @@
 # Unidad 2 · El dominio y los modos de adquirir la propiedad
 
-Estructura del sílabo. Aún no hay clases de esta unidad (semanas 7–12, 9 nov – 16 dic 2026).
+Estructura del sílabo (semanas 7–12, 9 nov – 16 dic 2026). Actualizado el 8-dic-2026.
 
-## Temas (carpetas por crear cuando haya clase)
+## Temas
 
-- `propiedad_o_dominio` (concepto, etimología, características)
-- `modos_de_adquirir_el_dominio` (título y modo; originarios: ocupación, accesión, prescripción; derivativos: tradición, sucesión por causa de muerte; prescripción ordinaria y extraordinaria)
-- `limitaciones_al_dominio`
-- `tipos_de_posesion` (el sílabo los pide en el foro)
+| Carpeta | Estado | Fuente |
+|---|---|---|
+| `propiedad_o_dominio` | Creado | Semana 9 |
+| `modos_de_adquirir_el_dominio` | Creado desde guía y Código Civil (sin clase; video foro en semana 11) | Foro y APE |
+| `tipos_de_posesion` | Creado desde Código Civil | Foro |
+| `limitaciones_al_dominio` | Creado desde Código Civil | AA |
 
-## Lo que ya dice la guía
+Semana 7 sin tutoría; semana 8 solo bienvenida.
 
-- Todo dominio tiene dos causas: la próxima (modo, la tradición) y la remota (el título, el contrato de compra). [José María Álvarez]
-- Los modos de adquirir son las formas como nace el dominio. [Ernesto González]
-- Propiedad deriva de *proprius*; dominio de *dominium* (de *domus*: señor o dueño). [Peña Guzmán, González 2012]
+## Alerta
+
+En la semana 9 la docente invirtió usufructo y nuda propiedad; la base sigue el art. 599.
 
 ## Actividades
 
-Foro, video foro (conexión obligatoria), mapa conceptual de las limitaciones, video, y demanda de prescripción extraordinaria adquisitiva de dominio. Evaluación: 14–16 dic 2026.
-
-## Bibliografía
-
-González Pesantes (2012) y Guzmán Brito (2015), *La tradición como modo de adquirir el dominio en el derecho romano*.
+Foro (hecho el 6-dic), video foro (semana 11), mapa y video en una sola entrega hasta el 13-dic (mapa hecho; falta grabar el video), APE demanda de prescripción extraordinaria (hecho el 7-dic). **Tutoría obligatoria el 9-dic para decidir el examen (14, 15 o 16-dic).**

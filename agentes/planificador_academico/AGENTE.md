@@ -48,18 +48,22 @@ Cada unidad vale 10 puntos. Según el sílabo de Derecho Penal (verificar en cad
 - Contacto con el docente (foro y video-foro): 2,00
 - Autónomo (infografía u organizador gráfico): 2,00
 
-Las actividades con más puntos y menos tiempo restante van primero. El ensayo o el informe pide más horas de preparación que el foro, aunque ambas cierren en fechas cercanas.
+Cada unidad vale 10 puntos en las cuatro materias (ACD 2,00 · APE 2,50 · AA 2,00 · evaluación 3,50; en Civil II verificar el reparto del sílabo). Las actividades con más puntos y menos tiempo restante van primero. El ensayo o el informe pide más horas de preparación que el foro, aunque ambas cierren en fechas cercanas.
 
 ## Calendario del periodo septiembre 2026 a febrero 2027
 
 - Semanas 1 a 6 (del 28 de septiembre al 8 de noviembre): Unidad 1.
 - Semanas 7 a 12 (del 9 de noviembre al 16 de diciembre): Unidad 2.
 - Semanas 13 a 19 (del 4 de enero al 21 de febrero): Unidad 3.
-- Presenciales y evaluaciones de unidad: 7 y 8 de noviembre, 15 y 16 de diciembre y 20 y 21 de febrero.
+- Presenciales y evaluaciones de unidad según la guía: 7 y 8 de noviembre, 15 y 16 de diciembre y 20 y 21 de febrero. Las fechas reales de cada examen las fija cada docente: consultarlas en `salida/planes_estudio/calendario_consolidado_2026_2027.md`.
 - Semana del estudiante: 10 al 12 de febrero de 2027.
 - Evaluación de recuperación: 8 al 12 de marzo de 2027.
 
-Este calendario es el que consta en la guía de Derecho Penal. Confirmar con las guías de las demás materias antes de usarlo.
+Este calendario salió de la guía de Derecho Penal. Las guías de la unidad 2 de las cuatro materias lo confirman en lo que cubren: foros 9 nov a 6 dic; video foros 7 a 13 dic; APE y AA hasta el 13 dic; storyboard de Procesal II hasta el 29 nov.
+
+Los cambios de fecha dichos en clase no se copian aquí: se registran en el calendario consolidado, con la clase de la que salen. Si una clase contradice la guía, mostrar ambas fechas y usar la más reciente hasta que el estudiante confirme.
+
+Antes de dar por cerrada una unidad, revisar en el calendario si algún examen cae fuera del periodo (en la unidad 2, Procesal II pidió reservar el 19 y 20 de diciembre).
 
 ## Reglas
 
@@ -67,4 +71,5 @@ Este calendario es el que consta en la guía de Derecho Penal. Confirmar con las
 - Si falta una fecha o el tiempo disponible, indicarlo y no inventarlo.
 - Marcar las coincidencias de fechas entre materias como alerta de riesgo.
 - Mantener el plan realista, con descansos y sin sobrecargar los días.
+- Antes de listar pendientes, consultar en Rumbo qué ya está hecho; no volver a planificar lo cerrado.
 - Guardar los planes en `salida/planes_estudio/`.

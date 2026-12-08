@@ -1,7 +1,7 @@
 # Calendario consolidado · Civil II, Penal y Medicina Legal
 
 **Agente:** Planificador Académico · **Fecha del plan:** 28 de octubre de 2026 · **Fuentes:** guías y sílabos de las tres materias (ver `salida/analisis_guias/`)
-Derecho Procesal II (No Penal) no está incluida: falta su guía y su sílabo.
+Derecho Procesal II (No Penal) no figuraba en este plan inicial; su guía y su sílabo ya están en `entrada/guias/DerechoProcesalIINoPenal/`, y sus fechas de la unidad 2 coinciden con las de las demás materias.
 
 ## Calendario común
 
@@ -12,7 +12,13 @@ Derecho Procesal II (No Penal) no está incluida: falta su guía y su sílabo.
 | Receso académico | 17 dic 2026 – 3 ene 2027 (según el docente de Medicina Legal) |
 | Unidad 3 | semanas 13–19 · 4 ene – 21 feb 2027 |
 | Evaluación de la unidad 1 | **7 y 8 de noviembre 2026**. Horario establecido (6 nov): sáb 7 · Penal 8h00 a 10h00; Procesal II 10h00 a 12h00; Civil II 14h00 a 16h00. Dom 8 · Medicina Legal 13h00 a 14h00 |
-| Evaluación de la unidad 2 | 15 y 16 de diciembre 2026 (Civil II: 14–16 dic en el calendario general) |
+| Evaluación de la unidad 2 (guía) | 15 y 16 de diciembre 2026. Cada docente fijó la suya (actualizado el 8-dic): |
+| Medicina Legal, examen U2 | **Lunes 14 de diciembre, 18h00** (paralelo D, semana 9). La grabación de la semana 10 era del paralelo B y decía 20h00: no aplica. El docente dijo que sale sobre todo de la diapositiva de aborto |
+| Derecho Penal, examen U2 | **Miércoles 16 de diciembre, en la tutoría** (19h00 retroalimentación, luego unos 30 min de evaluación). Culpabilidad se ve el 9-dic |
+| Civil II, examen U2 | 14, 15 o 16 de diciembre; se decide en la tutoría obligatoria del 9-dic |
+| Procesal II, examen U2 | La docente pidió reservar el **19 y 20 de diciembre** (contradice la guía, 15-16; **sin confirmar**). Foro y storyboard abiertos hasta el 16-dic según la docente |
+| Civil II, tutoría obligatoria | **9 de diciembre 2026** (semana 9, `Clases/Semana_09.txt`). La docente pide que se conecten todos para decidir cómo se rinde el examen; este se hará lun 14, mar 15 y mié 16, con directrices que darían al día siguiente de esa clase. Todo el año fiscal cierra el 16 |
+| Civil II, mapa y video conceptual | **Una sola entrega, el 13 de diciembre** (antes, el video y el mapa tenían entregas distintas; la docente los unificó en la clase y recomendó adelantarla) |
 | Semana del estudiante | 10, 11 y 12 de febrero 2027 |
 | Evaluación de la unidad 3 | 20 y 21 de febrero 2027 |
 | Recuperación | 8–12 de marzo 2027 |
