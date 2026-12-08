@@ -2,6 +2,6 @@
 
 Actúa como el Preparador de Exámenes (`agentes/preparador_examenes/AGENTE.md`).
 Materia: <materia>, unidad <n>. Base: `conocimiento/` y el texto de las normas. Entrega:
-1. `salida/examenes/<materia>_simulacro_unidad_NN.md`: preguntas de memoria, comprensión, aplicación, casos y alta probabilidad, con respuestas fundamentadas. Marca [Clase], [Guía] o [Propia]. No supongas el formato de la evaluación.
-2. `salida/flashcards/<materia>_unidad_NN.csv` (pregunta;respuesta) y su versión `.md`.
-Si el docente anunció cómo evalúa (casos, aplicación), inclúyelo en el encabezado y adapta las preguntas.
+1. `salida/examenes/<materia>_simulacro_unidad_NN.md` con el formato del agente (memoria, comprensión, casos y `## Respuestas sugeridas` al final). Marca [Clase], [Diap.], la norma, [Guía] o [Propia]. Pon en el encabezado el formato y la fecha del examen si constan en el calendario.
+2. `salida/flashcards/<materia>_unidad_NN.csv` (pregunta;respuesta, todo entre comillas, sin encabezado) y su versión `.md`.
+Después avisa al Gestor para que el centro de estudio apunte al simulacro y a las flashcards nuevas.
